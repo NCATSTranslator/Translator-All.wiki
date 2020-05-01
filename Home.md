@@ -7,3 +7,5 @@ Feel free to add a page for your tools with informations such as:
 * Git repository URLs
 * links to access the available APIs
 * documentation how to deploy the tool
+
+> Find the homepage of the Translator tools Wiki at https://ncatstranslator.github.io
