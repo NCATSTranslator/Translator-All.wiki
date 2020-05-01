@@ -1,3 +1,5 @@
+## BioThings Explorer
+
 Federated querying of BioThings APIs, done in 2 steps:
 
 * Build a query path plan defining APIs relevant to answer the query
