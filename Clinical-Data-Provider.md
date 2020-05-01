@@ -1,3 +1,5 @@
+See the [Clinical Data Provider prototype Kick-off presentation PDF](https://github.com/NCATSTranslator/NCATSTranslator.github.io/raw/master/presentations/Translator_2020_Kick-Off_Presentation-Clinical_Data_Services.pdf).
+
 # Tools
 
 ### Columbia Open Health Data (COHD)
