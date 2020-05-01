@@ -1,6 +1,4 @@
-Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translator) Wiki.
-
-The Translator API registry can be found at https://github.com/NCATS-Tangerine/translator-api-registry
+Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translator) tools Wiki.
 
 Documentation pages for the tools deployed by the Translator members can be found here
 
