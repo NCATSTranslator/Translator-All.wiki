@@ -1,4 +1,4 @@
-#### Knowledge Providers
+#### Knowledge Providers (KP)
 * [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
 * [Connections Hypothesis Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Connections-Hypothesis-Provider)
 * [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
@@ -8,5 +8,11 @@
 * [Text Mining Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Text-Mining-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
 
-#### Autonomous Relay Agent
+#### Autonomous Relay Agent (ARA)
 * [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent)
+* [(Im)proving Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/(Im)proving-Agent)
+* [Explanatory Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Explanatory-Agent)
+* [Exploring Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exploring-Agent)
+* [Team Expander Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Team-Expander-Agent)
+
+#### [Standard Reasoner Implementations (SRI)](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Standard-Reasoner-Implementations-(SRI))
