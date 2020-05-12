@@ -2,7 +2,7 @@ Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translat
 
 The Autonomous Relay System (ARS) for NCATS Biomedical Data Translator
 
-The ARS is built by NCATS staff and relays translator queries from the user to the autonomous reasoning agents (ARAs) using an iterative process to generate results in the form of a knowledge graph that is then provided to the user.
+The ARS is built by NCATS staff and relays translator queries from the user to the autonomous relay agents (ARAs) using an iterative process to generate results in the form of a knowledge graph that is then provided to the user.
 
 The ARS:​
 
