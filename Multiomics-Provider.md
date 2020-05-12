@@ -6,5 +6,5 @@
 
 [![DOCKET multiomics provider](https://img.shields.io/github/stars/PriceLab/DOCKET?label=DOCKET&style=social)](https://github.com/PriceLab/DOCKET)
 
-* Reasoner API: http://biggim.ncats.io/api
+* Big GIM and Big CLAM: http://biggim.ncats.io/api
 * [Running instructions](https://drive.google.com/drive/u/0/folders/19CT2bu1kzVnXgORhgIQijJd7x8O8Ez6D)
