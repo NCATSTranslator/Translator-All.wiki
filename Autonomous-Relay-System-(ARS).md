@@ -13,5 +13,3 @@ The ARS:​
 
 Documentation pages for the Autonomous Relay System (ARS) can be found here:
 https://github.com/NCATSTranslator/Relay
-
-> Find the homepage of the Translator tools Wiki at https://ncatstranslator.github.io
