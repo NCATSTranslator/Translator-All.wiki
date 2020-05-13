@@ -13,3 +13,5 @@ The ARS:​
 
 Documentation pages for the Autonomous Relay System (ARS) can be found here:
 https://github.com/NCATSTranslator/Relay
+
+Access the public deployment at https://ars.transltr.io
