@@ -2,6 +2,8 @@ Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translat
 
 Documentation pages for the tools deployed by the Translator members can be found here
 
+The Biolink Model can be found [here](https://biolink.github.io/biolink-model/)
+
 Feel free to add a page for your tools with informations such as:
 * short human-readable description of the tool
 * Git repository URLs
