@@ -6,3 +6,30 @@ A tool to curate genetic associations for complex diseases, interpret their biol
 ##### Access
 
 * Reasoner API: https://translator.broadinstitute.org/genetics_data_provider/query
+
+* Sample input:
+{
+  "message": {
+    "query_graph": {
+      "edges": [
+        {
+          "id": "e00",
+          "source_id": "n00",
+          "target_id": "n01",
+          "type": "associated"
+        }
+      ],
+      "nodes": [
+        {
+          "curie": "NCBIGene:169026",
+          "id": "n00",
+          "type": "gene"
+        },
+        {
+          "id": "n01",
+          "type": "disease"
+        }
+      ]
+    }
+  }
+}
