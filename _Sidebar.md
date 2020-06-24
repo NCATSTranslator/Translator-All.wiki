@@ -18,4 +18,4 @@
 #### Autonomous Relay System (ARS)
 * [Link Brokers](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Autonomous-Relay-System-(ARS))
 
-#### [Standards and Reference Implementation (SRI)](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Standard-Reasoner-Implementations-(SRI))
+#### [Standards and Reference Implementation (SRI)](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Standards-and-Reference-Implementation-(SRI))
