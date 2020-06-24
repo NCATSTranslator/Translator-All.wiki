@@ -9,7 +9,8 @@ A tool to curate genetic associations for complex diseases, interpret their biol
   * Predicate: https://translator.broadinstitute.org/genetics_data_provider/predicates
   * Query: https://translator.broadinstitute.org/genetics_data_provider/query
 
-* Sample input:
+* Sample query POST input:
+'''
 {
   "message": {
     "query_graph": {
@@ -35,3 +36,4 @@ A tool to curate genetic associations for complex diseases, interpret their biol
     }
   }
 }
+'''
