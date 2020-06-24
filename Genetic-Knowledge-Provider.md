@@ -6,8 +6,8 @@ A tool to curate genetic associations for complex diseases, interpret their biol
 ##### Access
 
 * Reasoner API: 
-  ** PredicateL https://translator.broadinstitute.org/genetics_data_provider/predicates
-  ** Query: https://translator.broadinstitute.org/genetics_data_provider/query
+  * Predicate: https://translator.broadinstitute.org/genetics_data_provider/predicates
+  * Query: https://translator.broadinstitute.org/genetics_data_provider/query
 
 * Sample input:
 {
