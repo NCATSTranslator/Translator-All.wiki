@@ -11,3 +11,5 @@ Feel free to add a page for your tools with informations such as:
 * documentation how to deploy the tool
 
 For ARA (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARA-Template).
+
+For KP (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/KP-Template).
