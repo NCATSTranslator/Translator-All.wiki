@@ -9,3 +9,5 @@ Feel free to add a page for your tools with informations such as:
 * Git repository URLs
 * links to access the available APIs
 * documentation how to deploy the tool
+
+For ARA (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARA-Template).
