@@ -10,6 +10,8 @@ Feel free to add a page for your tools with informations such as:
 * links to access the available APIs
 * documentation how to deploy the tool
 
+For team pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Team-Template).
+
 For ARA (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARA-Template).
 
 For KP (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/KP-Template).
