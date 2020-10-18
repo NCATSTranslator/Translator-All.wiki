@@ -25,7 +25,7 @@ T.B.A.
 
 * [![RTX](https://img.shields.io/github/stars/RTXteam/RTX?label=RTX&style=social)](https://github.com/RTXteam/RTX)
 * [ARAX](https://github.com/RTXteam/RTX/tree/master/code/ARAX)
-* [KG2](https://github.com/RTXteam/RTX/tree/demo/code/kg2)
+* [KG2](https://github.com/RTXteam/RTX/#rtx-kg2)
 
 # External Documentation
 
