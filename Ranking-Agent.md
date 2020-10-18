@@ -1,6 +1,6 @@
-# ARAGORN
+# Description
 
-**Autonomous Relay Agent for Generation Of Ranked Networks**
+## Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
 
 A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers relevant to user-specified questions
 
@@ -8,18 +8,37 @@ A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers r
 * bridge the precision mismatch between data specificity in KPs and more abstract level of user queries
 * generalize answer ranking
 
-## Tools
+# Translator Reasoner API
 
-* Question Augmentation
-  * Open API: https://questionaugmentation.renci.org/apidocs
-  * GitHub: https://github.com/ranking-agent/QuestionRewrite
-  * Example Notebooks:
-    * https://github.com/ranking-agent/QuestionRewrite/blob/master/documentation/QuestionAugmentationSimilarity_strider.ipynb
-    * https://github.com/ranking-agent/QuestionRewrite/blob/master/documentation/QuestionAugmentationEdges.ipynb
+<!--
+Should be a Reasoner API vX.X.X
+-->
+T.B.A.
 
-* Answer Coalescence
-  * Open API: https://answercoalesce.renci.org/apidocs/
-  * GitHub: https://github.com/ranking-agent/AnswerCoalesce
-  * Example Notebook: https://github.com/ranking-agent/AnswerCoalesce/blob/master/documentation/AnswerCoalescence.ipynb
+## Supporting APIs
 
-* ReasonerStdAPI Message Jupyter Notebook visualizer: https://github.com/ranking-agent/gamma-viewer
+* **Question Augmentation:** https://questionaugmentation.renci.org/apidocs
+* **Answer Coalescence:** https://answercoalesce.renci.org/apidocs/
+
+# Knowledge Providers Accessed
+
+<!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
+
+T.B.A.
+
+# Source Code
+
+* **Question Augmentation:** https://github.com/ranking-agent/QuestionRewrite
+* **Answer Coalescence:** https://github.com/ranking-agent/AnswerCoalesce
+* **ReasonerStdAPI Message Jupyter Notebook visualizer:** https://github.com/ranking-agent/gamma-viewer
+
+# External Documentation
+
+## Example Notebooks:
+
+* **Question Augmentation:**
+  * https://github.com/ranking-agent/QuestionRewrite/blob/master/documentation/QuestionAugmentationSimilarity_strider.ipynb
+  * https://github.com/ranking-agent/QuestionRewrite/blob/master/documentation/QuestionAugmentationEdges.ipynb
+
+* **Answer Coalescence:**
+  * https://github.com/ranking-agent/AnswerCoalesce/blob/master/documentation/AnswerCoalescence.ipynb
