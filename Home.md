@@ -1,6 +1,6 @@
-Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translator) tools Wiki.
+Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translator) Architecture Documentation Wiki.
 
-Documentation pages for the tools deployed by the Translator members can be found here
+Documentation pages for the components deployed by the Translator members can be found here
 
 The Biolink Model can be found [here](https://biolink.github.io/biolink-model/)
 
