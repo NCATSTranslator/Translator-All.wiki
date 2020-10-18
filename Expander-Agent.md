@@ -21,6 +21,11 @@ T.B.A.
 # Knowledge Providers Accessed
 
 <!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
+
+* [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
+* [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
+* [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
+* [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
 * [RTX-KG2 (Neo4j UI)](https://tiny.cc/arax-kg2-neo4j)
 
 # Source Code
