@@ -1,3 +1,5 @@
+# Description
+
 ICEES+ KP Exposure Provider
 * Patient data + environmental exposures data
 * Integrated at patient- and visit-level
@@ -5,9 +7,7 @@ ICEES+ KP Exposure Provider
 * Observational EHR data, EPR survey data, SNP data, exposures data 
 * Available for years 2010 – 2016 (years 2017 - 2019 will be available in August 2020)
 
-[![ICEES+ KP Exposure Provider](https://img.shields.io/github/stars/NCATS-Tangerine/icees-api?label=icees-api&style=social)](https://github.com/NCATS-Tangerine/icees-api)
-
-##### Access
+# Interfaces
 
 * ICEES+ Open APIs
   * API KP: http://icees.renci.org:16339/apidocs
@@ -19,17 +19,21 @@ ICEES+ KP Exposure Provider
   * API Duke: https://icees.renci.org:16337/apidocs (dummy data for developing SMC algorithm)
   * Prototype ICEES+ Wireframe UI: http://robokop.renci.org:3001
 
-* Components
-  * CAMP FHIR: https://github.com/NCTraCSIDSci/camp-fhir
-  * FHIR-PIT: https://github.com/NCATS-Tangerine/FHIR-PIT
-  * Secure Multiparty Computation: https://github.com/RENCI-NRIG/impact-smc
-  * Machine learning: https://github.com/NCATS-Tangerine/iceesnn
-  * TranQL: 
-    * Web UI: https://tranql.renci.org
-    * Sample TranQL queries: https://github.com/NCATS-Tangerine/tranql/blob/master/tranql/queries/ICEES+EPR_sample_query
-  * CAM/AOP KP: under development
+# Knowledge Sources
 
-##### Deploy
+# Source Code
+
+
+* CAMP FHIR: https://github.com/NCTraCSIDSci/camp-fhir
+* FHIR-PIT: https://github.com/NCATS-Tangerine/FHIR-PIT
+* Secure Multiparty Computation: https://github.com/RENCI-NRIG/impact-smc
+* Machine learning: https://github.com/NCATS-Tangerine/iceesnn
+* TranQL: 
+  * Web UI: https://tranql.renci.org
+  * Sample TranQL queries: https://github.com/NCATS-Tangerine/tranql/blob/master/tranql/queries/ICEES+EPR_sample_query
+* CAM/AOP KP: under development
+
+## Deployment
 
 ```shell
 git clone https://github.com/NCATS-Tangerine/icees-api.git
@@ -37,3 +41,5 @@ cd icees-api
 # Edit .env
 docker-compose up --build
 ```
+
+# External Documentation
