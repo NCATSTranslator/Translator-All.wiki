@@ -6,6 +6,8 @@ Each section is marked and filled with an example. Headings outside of the demar
 
 <!-- Tool name as Page Title -------------------------------------------------------------------------------------------------------->
 
+[**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
+
 # Description
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
