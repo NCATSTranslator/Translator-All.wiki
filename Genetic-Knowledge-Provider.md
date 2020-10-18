@@ -1,9 +1,20 @@
+# Description
+
 A tool to curate genetic associations for complex diseases, interpret their biological effects, and make these data available to the Translator.
 
+# Interfaces
 
-[![Genetic Knowledge Provider](https://img.shields.io/github/stars/broadinstitute/genetics-kp-dev?label=genetics-kp-dev&style=social)](https://github.com/broadinstitute/genetics-kp-dev)
 
-##### Access
+<!-- List of interfaces ----------------------------------------------------------------------------------------------->
+
+<!--
+Each item must be one of:
+- Reasoner API vX.X.X
+- [SmartAPI]({url of the form https://smart-api.info/ui/*})
+    - [Bespoke OpenAPI - should be SmartAPI Registered]({url to Swagger UI, ReDoc, or OpenAPI schema})
+- [KGX-Formatted Knowledge Graph Files](https://kgx.readthedocs.io/en/latest/)
+All three are not required, though at least one is recommended :)
+-->
 
 * Reasoner API: 
   * Predicate: https://translator.broadinstitute.org/genetics_data_provider/predicates
