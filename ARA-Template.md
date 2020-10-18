@@ -24,34 +24,17 @@ TIARA answers questions. It is:
 <!--------------------------------------------------------------------------------------------------------------------->
 
 
-
-## Interfaces
-
-
-
-<!-- List of interfaces ----------------------------------------------------------------------------------------------->
+# Translator Reasoner API
 
 <!--
-Each item must be one of:
-- Reasoner API vX.X.X
-- [SmartAPI]({url of the form https://smart-api.info/ui/*})
-- [OpenAPI]({url to Swagger UI, ReDoc, or OpenAPI schema})
-All three are not required, though at least one is recommended :)
+Should be an implementation of the Translator Reasoner API vX.X.X
 -->
 
-* Reasoner API v0.9.2
-* [SmartAPI](https://smart-api.info/ui/67932b75e2c51d1e1da2bf8263e59f0a)
-* [OpenAPI](https://mygene.info/v3/api)
+[TIARA TRAPI Interface](https://github.com/NCATSTranslator/ReasonerAPI)
 
-<!--------------------------------------------------------------------------------------------------------------------->
+# Knowledge Providers Accessed
 
-
-
-## Dependencies
-
-
-
-<!-- List of KPs consulted -------------------------------------------------------------------------------------------->
+<!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
 
 <!--
 Must be links within this wiki.
@@ -62,11 +45,7 @@ Must be links within this wiki.
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
-
-
 ## Source Code
-
-
 
 <!-- List of urls for repositories ------------------------------------------------------------------------------------>
 
