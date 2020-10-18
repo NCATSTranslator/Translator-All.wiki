@@ -4,23 +4,12 @@ A tool to curate genetic associations for complex diseases, interpret their biol
 
 # Interfaces
 
+## Translator Reasoner API
 
-<!-- List of interfaces ----------------------------------------------------------------------------------------------->
+https://translator.broadinstitute.org/genetics_data_provider
 
-<!--
-Each item must be one of:
-- Reasoner API vX.X.X
-- [SmartAPI]({url of the form https://smart-api.info/ui/*})
-    - [Bespoke OpenAPI - should be SmartAPI Registered]({url to Swagger UI, ReDoc, or OpenAPI schema})
-- [KGX-Formatted Knowledge Graph Files](https://kgx.readthedocs.io/en/latest/)
-All three are not required, though at least one is recommended :)
--->
+### Sample query POST input
 
-* Reasoner API: 
-  * Predicate: https://translator.broadinstitute.org/genetics_data_provider/predicates
-  * Query: https://translator.broadinstitute.org/genetics_data_provider/query
-
-* Sample query POST input:
 ```
 {
   "message": {
@@ -48,3 +37,11 @@ All three are not required, though at least one is recommended :)
   }
 }
 ```
+
+# Knowledge Sources
+
+T.B.A.
+
+# Source Code
+
+[![Genetic Knowledge Provider](https://img.shields.io/github/stars/broadinstitute/genetics-kp-dev?label=genetics-kp-dev&style=social)](https://github.com/broadinstitute/genetics-kp-dev)
