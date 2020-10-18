@@ -33,7 +33,7 @@ Diverse Public 3rd Party API's indexed in SmartAPI.
 
 * BioThings Studio
 
-https://github.com/biothings/biothings_studio
+  * https://github.com/biothings/biothings_studio
 
 # External Documentation
 
