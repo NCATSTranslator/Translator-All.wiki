@@ -4,16 +4,16 @@ The Text Mining Provider aims to provide an up-to-date, Biolink-compatible, know
 
 # Interfaces
 
-See [associated-code-repositories](https://github.com/NCATSTranslator/Text-Mining-Provider-Roadmap/blob/master/README.md#available-knowledge-graphs).
+See [Available Knowledge Graphs](https://github.com/NCATSTranslator/Text-Mining-Provider-Roadmap/blob/master/README.md#available-knowledge-graphs).
 
 # Knowledge Sources
 
 * Public biomedical literature archives (like PubMed).
-* See also [associated-code-repositories](https://github.com/NCATSTranslator/Text-Mining-Provider-Roadmap/blob/master/README.md#concept-recognition).
+* See also [Concept Recognition](https://github.com/NCATSTranslator/Text-Mining-Provider-Roadmap/blob/master/README.md#concept-recognition).
 
 # Source Code
 
-See [associated-code-repositories](https://github.com/NCATSTranslator/Text-Mining-Provider-Roadmap/blob/master/README.md#associated-code-repositories).
+See [Associated Code Repositories](https://github.com/NCATSTranslator/Text-Mining-Provider-Roadmap/blob/master/README.md#associated-code-repositories).
 
 # External Documentation
 
