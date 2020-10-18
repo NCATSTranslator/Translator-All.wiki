@@ -4,8 +4,6 @@ _\*Click "Edit" (right of the page title) for the fully annotated template.\*_
 Each section is marked and filled with an example. Headings outside of the demarcated sections are required elements.
 -->
 
-
-
 <!-- Tool name as Page Title -------------------------------------------------------------------------------------------------------->
 
 # Description
@@ -18,8 +16,6 @@ My KP provides knowledge. It is:
 * mine
 
 <!--------------------------------------------------------------------------------------------------------------------->
-
-
 
 # Interfaces
 
@@ -41,7 +37,7 @@ All three are not required, though at least one is recommended :)
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
-# Dependencies
+# Knowledge Sources
 
 <!-- List of data sources consulted ----------------------------------------------------------------------------------->
 
