@@ -9,21 +9,24 @@ ICEES+ KP Exposure Provider
 
 # Interfaces
 
-* ICEES+ Open APIs
-  * API KP: http://icees.renci.org:16339/apidocs
-  * 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
-  * One-hop KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_one_hop 
-  * Overlay KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_overlay
-  * API UNC: https://icees.renci.org:16335/apidocs (dummy data for developing SMC algorithm)
-  * API NIEHS: https://icees.renci.org:16336/apidocs (dummy data for developing SMC algorithm)
-  * API Duke: https://icees.renci.org:16337/apidocs (dummy data for developing SMC algorithm)
-  * Prototype ICEES+ Wireframe UI: http://robokop.renci.org:3001
+## ICEES+ Open APIs
+
+* API KP: http://icees.renci.org:16339/apidocs
+* 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
+* One-hop KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_one_hop 
+* Overlay KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_overlay
+* API UNC: https://icees.renci.org:16335/apidocs (dummy data for developing SMC algorithm)
+* API NIEHS: https://icees.renci.org:16336/apidocs (dummy data for developing SMC algorithm)
+* API Duke: https://icees.renci.org:16337/apidocs (dummy data for developing SMC algorithm)
+* Prototype ICEES+ Wireframe UI: http://robokop.renci.org:3001
 
 # Knowledge Sources
 
+See description above.
+
 # Source Code
 
-
+* [![ICEES+ KP Exposure Provider](https://img.shields.io/github/stars/NCATS-Tangerine/icees-api?label=icees-api&style=social)](https://github.com/NCATS-Tangerine/icees-api)
 * CAMP FHIR: https://github.com/NCTraCSIDSci/camp-fhir
 * FHIR-PIT: https://github.com/NCATS-Tangerine/FHIR-PIT
 * Secure Multiparty Computation: https://github.com/RENCI-NRIG/impact-smc
@@ -43,3 +46,5 @@ docker-compose up --build
 ```
 
 # External Documentation
+
+None (yet)
