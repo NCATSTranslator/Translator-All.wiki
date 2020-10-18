@@ -1,3 +1,5 @@
+[**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
+
 # Description
 
 The Text Mining Provider aims to provide an up-to-date, Biolink-compatible, knowledge graph composed of assertions mined from the available full-text biomedical literature. 
