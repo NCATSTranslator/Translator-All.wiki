@@ -4,19 +4,11 @@ _\*Click "Edit" (right of the page title) for the fully annotated template.\*_
 Each section is marked and filled with an example. Headings outside of the demarcated sections are required elements.
 -->
 
-
-
-<!-- Tool name -------------------------------------------------------------------------------------------------------->
-
-# The Incredible ARA (TIARA)
-
-<!--------------------------------------------------------------------------------------------------------------------->
-
-
+# Description
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
-TIARA answers questions. It is:
+The Incredible ARA (TIARA) answers questions. It is:
 * lightweight
 * shiny
 * regal
