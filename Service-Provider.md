@@ -12,6 +12,10 @@ Builds and deploys BioThings APIs from flat data files.
 * [Translator KP API Powered by BioThings SDK](https://biothings.ncats.io)
 * [Live Translator 'Meta' Knowledge Graph](https://smart-api.info/registry/translator/meta-kg)
 
+# Knowledge Sources
+
+Diverse Public 3rd Party API's indexed in SmartAPI.
+
 # Source Code
 
 * BioThings SDK
@@ -35,5 +39,3 @@ https://github.com/biothings/biothings_studio
 
 * [Service KP Milestone Dashboard](https://github.com/orgs/biothings/projects/5)
 * [BioLink Studio documentation](https://docs.biothings.io/en/latest/doc/studio.html)
-
-
