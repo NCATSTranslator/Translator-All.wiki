@@ -4,6 +4,8 @@
 
 Services to explore and validate implementations against the Translator standards.
 
+## Team Contact:
+
 ## Tools
 
 ### NodeNormalization Service
