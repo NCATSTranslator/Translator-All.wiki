@@ -2,6 +2,8 @@
 
 # Description
 
+## Team Contact:
+
 ## mediKanren 2.0
 
 Based on the [miniKanren](http://minikanren.org/) logic programming language for reasoning over Knowledge Graphs.
