@@ -13,7 +13,15 @@ The ARS:​
 * Decides which ARAs to invoke​
 * Ranks and scores answers as being most correct/relevant to the user's query​
 
+## Team Contact:
+
+# Interface
+
+Access the public deployment at https://ars.transltr.io
+
+# External Documentation
+
 Documentation pages for the Autonomous Relay System (ARS) can be found here:
 https://github.com/NCATSTranslator/Relay
 
-Access the public deployment at https://ars.transltr.io
+
