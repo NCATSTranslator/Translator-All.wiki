@@ -10,6 +10,8 @@ A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers r
 * bridge the precision mismatch between data specificity in KPs and more abstract level of user queries
 * generalize answer ranking
 
+## Team Contact:
+
 # Translator Reasoner API
 
 <!--
