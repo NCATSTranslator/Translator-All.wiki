@@ -9,6 +9,8 @@ Federated querying of BioThings APIs, done in 2 steps:
 * Build a query path plan defining APIs relevant to answer the query
 * Execute the query path plan to retrieve data from the different APIs.
 
+## Team Contact:
+
 # Translator Reasoner API
 
 <!--
