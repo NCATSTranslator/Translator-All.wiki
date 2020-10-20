@@ -5,6 +5,8 @@
 Team Expander Agent: *A tool for enhancing query graphs*. ARAX exposes all graph reasoning capabilities within a domain specific language: **ARAXi**.
 ARAX is a tool for querying, manipulating, filtering, learning on, and exploring biomedical knowledge graphs.
 
+## Team Contact:
+
 # Translator Reasoner API
 
 <!--
