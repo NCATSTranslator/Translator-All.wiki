@@ -13,6 +13,8 @@
 
 * Open-world learning
 
+## Team Contact:
+
 # Translator Reasoner API
 
 <!--
