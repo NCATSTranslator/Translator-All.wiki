@@ -4,6 +4,8 @@
 
 A tool to curate genetic associations for complex diseases, interpret their biological effects, and make these data available to the Translator.
 
+## Team Contact:
+
 # Interfaces
 
 ## Translator Reasoner API
