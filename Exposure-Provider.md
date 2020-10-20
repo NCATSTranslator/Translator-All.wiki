@@ -10,6 +10,8 @@
 * Observational EHR data, EPR survey data, SNP data, exposures data 
 * Available for years 2010 – 2016 (years 2017 - 2019 will be available in August 2020)
 
+## Team Contact:
+
 # Interfaces
 
 ## ICEES+ Open APIs
