@@ -6,6 +6,8 @@
 
 A biomedical knowledge metagraph (~25 sources), reasoning to support facts from empirical evidences (Electronic Health Records, multi-omics studies)
 
+## Team Contact:
+
 # Translator Reasoner API
 
 <!--
