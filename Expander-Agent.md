@@ -11,12 +11,12 @@ ARAX is a tool for querying, manipulating, filtering, learning on, and exploring
 Should be a Reasoner API vX.X.X
 -->
 
-T.B.A.
+Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/rtx/v1/ui/
 
 ## Supporting Bespoke APIs
 
-* [ARAX API](https://tiny.cc/arax-api-docs)
-* [ARAX GUI](https://arax.rtx.ai/)
+* [ARAX API](https://arax.ncats.io/api/rtx/v1/ui/)
+* [ARAX GUI](https://arax.ncats.io/)
 
 # Knowledge Providers Accessed
 
@@ -26,7 +26,7 @@ T.B.A.
 * [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
-* [RTX-KG2 (Neo4j UI)](https://tiny.cc/arax-kg2-neo4j)
+* [RTX-KG2.3.4 (Neo4j UI)](http://kg2endpoint-kg2-3-4.rtx.ai:7474/browser/)
 
 # Source Code
 
