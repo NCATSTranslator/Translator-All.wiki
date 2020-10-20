@@ -4,6 +4,8 @@
 
 The Text Mining Provider aims to provide an up-to-date, Biolink-compatible, knowledge graph composed of assertions mined from the available full-text biomedical literature. 
 
+## Team Contact:
+
 # Interfaces
 
 See [Available Knowledge Graphs](https://github.com/NCATSTranslator/Text-Mining-Provider-Roadmap/blob/master/README.md#available-knowledge-graphs).
