@@ -10,6 +10,9 @@ Federated querying of BioThings APIs, done in 2 steps:
 * Execute the query path plan to retrieve data from the different APIs.
 
 ## Team Contact:
+* Kevin Xin
+* Chunlei Wu
+* Andrew Su
 
 # Translator Reasoner API
 
@@ -34,6 +37,7 @@ Should be a Reasoner API vX.X.X
 * [Multiomics Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Multiomics-Provider)
 * [Text Mining Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Text-Mining-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
+   * All services in the [SmartAPI MetaKG](https://smart-api.info/portal/translator/metakg)
 
 # Source Code
 
