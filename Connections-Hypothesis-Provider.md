@@ -25,7 +25,7 @@ All three are not required, though at least one is recommended :)
 -->
 
 ## Translator Reasoner API
-TBA
+0.92
 
 # Knowledge Sources
 TCGA-BRCA from GDC: https://portal.gdc.cancer.gov/
