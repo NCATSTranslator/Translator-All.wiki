@@ -2,7 +2,7 @@
 
 # Description
 
-## ICEES+ KP Exposure Provider
+## Integrated Clinical and Environmental Exposures (ICEES+) Exposures Provider
 
 * Patient data + environmental exposures data (airborne pollutant exposure, major roadway/highway exposure, socio-economic exposures, CAFO exposure)
 * Integrated at patient- and visit-level
@@ -52,4 +52,4 @@ docker-compose up --build
 
 # External Documentation
 
-None (yet)
+https://researchsoftwareinstitute.github.io/data-translator/
