@@ -4,11 +4,11 @@
 
 ## ICEES+ KP Exposure Provider
 
-* Patient data + environmental exposures data
+* Patient data + environmental exposures data (airborne pollutant exposure, major roadway/highway exposure, socio-economic exposures, CAFO exposure)
 * Integrated at patient- and visit-level
 * UNC Health Care System (UNCHCS) + NIEHS Environmental Polymorphisms Registry (EPR) - use case focus is asthma and related respiratory conditions; additional use cases under development include drug-induced livery injury, primary ciliary dyskenesia, COVID-19
 * Observational EHR data, EPR survey data, SNP data, exposures data 
-* Available for years 2010 – 2016 (years 2017 - 2019 will be available in August 2020)
+* Available for years 2010 – 2016 (years 2017 - 2019 will be available in November 2020)
 
 ## Team Contact:
 
@@ -16,7 +16,7 @@
 
 ## ICEES+ Open APIs
 
-* API KP: http://icees.renci.org:16339/apidocs
+* API KP: http://icees.renci.org:16340/apidocs
 * 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
 * One-hop KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_one_hop 
 * Overlay KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_overlay
