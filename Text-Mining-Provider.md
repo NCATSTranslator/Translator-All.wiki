@@ -2,9 +2,12 @@
 
 # Description
 
-The Text Mining Provider aims to provide an up-to-date, Biolink-compatible, knowledge graph composed of assertions mined from the available full-text biomedical literature. 
+The Text Mining Provider aims to provide an up-to-date, Biolink-compatible, knowledge graphs (KGs) composed of assertions mined from the available biomedical literature. Two flavors of KGs are provided:
+1. A concept cooccurrence KG where nodes are ontology concepts and links between nodes reflect the cooccurrence of the concepts in text, e.g. in the same sentence or abstract. Edges are scored using the Normalized Google Distance metric.
+2. A KG composed of text-mined assertions where the nodes are ontology concepts and the edges represent explicitly defined BioLink relations between the two concepts.
 
 ## Team Contact:
+Bill Baumgartner
 
 # Interfaces
 
