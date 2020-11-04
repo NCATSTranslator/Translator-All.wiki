@@ -16,10 +16,7 @@ Patrick Wang ( patrick@covar.com )
 
 # Translator Reasoner API
 
-<!--
-Should be a Reasoner API vX.X.X
--->
-T.B.A.
+* http://robokop.renci.org:5781/query
 
 ## Supporting APIs
 
