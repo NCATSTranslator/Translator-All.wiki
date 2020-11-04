@@ -16,7 +16,7 @@ Patrick Wang ( patrick@covar.com )
 
 # Translator Reasoner API
 
-* http://robokop.renci.org:5781/query
+Swagger UI: http://robokop.renci.org:5781/docs
 
 ## Supporting APIs
 
