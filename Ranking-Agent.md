@@ -40,6 +40,8 @@ Patrick Wang ( patrick@covar.com )
 * **Question Augmentation:** https://github.com/ranking-agent/QuestionRewrite
 * **Answer Coalescence:** https://github.com/ranking-agent/AnswerCoalesce
 * **ReasonerStdAPI Message Jupyter Notebook visualizer:** https://github.com/ranking-agent/gamma-viewer
+* **Ranker:** https://github.com/ranking-agent/aragorn-ranker
+* **Strider:** https://github.com/ranking-agent/strider
 
 # External Documentation
 
