@@ -12,6 +12,8 @@ A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers r
 
 ## Team Contact:
 
+Patrick Wang ( patrick@covar.com )
+
 # Translator Reasoner API
 
 <!--
