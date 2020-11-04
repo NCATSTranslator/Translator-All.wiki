@@ -22,6 +22,7 @@ Patrick Wang ( patrick@covar.com )
 
 * **Question Augmentation:** https://questionaugmentation.renci.org/apidocs
 * **Answer Coalescence:** https://answercoalesce.renci.org/apidocs/
+* **Ranking Services:** https://aragorn-ranker.renci.org/docs
 
 # Knowledge Providers Accessed
 
