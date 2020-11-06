@@ -9,13 +9,10 @@
   * Explanatory evidence via other methods
   * Explaining information vs. explaining decisions
 
-* Visualization of biomedical context
-
-* Open-world learning
 
 # Team Contact:
-Rosina Weber
-Eugene Hinderer
+* Rosina Weber
+* Eugene Hinderer
 
 # Translator Reasoner API
 
