@@ -15,10 +15,7 @@
 * Eugene Hinderer
 
 # Translator Reasoner API
-
-<!--
-Should be a Reasoner API vX.X.X
--->
+* [TRAPI Compatible Link](http://explanatory-agent.azurewebsites.net/)
 
 T.B.A.
 
@@ -34,7 +31,7 @@ T.B.A.
 
 # Source Code
 
-T.B.A.
+* [Jupyter Notebook Implementation](https://github.com/NCATSTranslator/Explanatory-Agent)
 
 # External Documentation
 
