@@ -17,8 +17,6 @@
 # Translator Reasoner API
 * [TRAPI Compatible Link](http://explanatory-agent.azurewebsites.net/)
 
-T.B.A.
-
 # Knowledge Providers Accessed
 
 <!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
