@@ -13,7 +13,9 @@
 
 * Open-world learning
 
-## Team Contact:
+# Team Contact:
+Rosina Weber
+Eugene Hinderer
 
 # Translator Reasoner API
 
@@ -31,6 +33,7 @@ T.B.A.
 
 * [Genetic Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Genetic-Knowledge-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
+* [Clinical Data Provider](https://github.com/WengLab-InformaticsResearch/cohd_api)
 
 # Source Code
 
