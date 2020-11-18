@@ -8,6 +8,7 @@
 * [Text Mining Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Text-Mining-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
 * [SRI Shared Knowledge Graphs](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Standards-and-Reference-Implementation-(SRI)#shared-knowledge-graphs)
+* [CAM KP](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/CAM-KP)
 
 #### Autonomous Relay Agent (ARA)
 * [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent)
