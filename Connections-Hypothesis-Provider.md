@@ -35,5 +35,8 @@ Django Endpoint: https://github.com/di2ag/ConnectionsHypothesisProviderAPI
 
 Query Engine: https://github.com/di2ag/bkb-pathway-provider
 
+CHP python client: https://github.com/di2ag/chp_client
+
 # External Documentation
-TBA
+CHP API: https://github.com/di2ag/chp_api
+CHP client: https://github.com/di2ag/chp_client
