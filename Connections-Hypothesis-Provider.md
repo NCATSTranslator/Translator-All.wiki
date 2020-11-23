@@ -39,4 +39,5 @@ CHP python client: https://github.com/di2ag/chp_client
 
 # External Documentation
 CHP API: https://github.com/di2ag/chp_api
+
 CHP client: https://github.com/di2ag/chp_client
