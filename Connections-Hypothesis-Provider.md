@@ -10,9 +10,7 @@
 * Actionable Information
 
 ## Team Contact:
-- Dr. Eugene Santos
-
-eugene.santos.jr@dartmouth.edu
+- Dr. Eugene Santos eugene.santos.jr@dartmouth.edu
 # Interfaces
 
 <!-- List of interfaces ----------------------------------------------------------------------------------------------->
