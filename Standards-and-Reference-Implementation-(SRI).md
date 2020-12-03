@@ -26,7 +26,7 @@ Services to explore and validate implementations against the Translator standard
 
 [![NameResolution](https://img.shields.io/github/stars/TranslatorIIPrototypes/NameResolution?label=NameResolution&style=social)](https://github.com/TranslatorIIPrototypes/NameResolution)
 
-* Open API: http://robokop.renci.org:2434/docs
+* Open API: https://name-resolution-sri.renci.org/docs
 * [NameResolution Jupyter Notebook](https://github.com/TranslatorIIPrototypes/NameResolution/blob/master/documentation/NameResolution.ipynb) for documentation
 
 ### BioLink Model Lookup service
