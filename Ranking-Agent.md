@@ -58,3 +58,6 @@ Swagger UI: https://aragorn.renci.org/docs
 
 * **Answer Coalescence:**
   * https://github.com/ranking-agent/AnswerCoalesce/blob/master/documentation/AnswerCoalescence.ipynb
+
+* **Ecosystem Usage:**
+  * https://github.com/ranking-agent/robogallery
