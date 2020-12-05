@@ -16,10 +16,11 @@ Patrick Wang ( patrick@covar.com )
 
 # Translator Reasoner API
 
-Swagger UI: http://robokop.renci.org:5781/docs
+Swagger UI: https://aragorn.renci.org/docs
 
 ## Supporting APIs
 
+* **Strider:** http://robokop.renci.org:5781/docs
 * **Question Augmentation:** https://questionaugmentation.renci.org/apidocs
 * **Answer Coalescence:** https://answercoalesce.renci.org/apidocs/
 * **Ranking Services:** https://aragorn-ranker.renci.org/docs
@@ -43,6 +44,9 @@ Swagger UI: http://robokop.renci.org:5781/docs
 * **ReasonerStdAPI Message Jupyter Notebook visualizer:** https://github.com/ranking-agent/gamma-viewer
 * **Ranker:** https://github.com/ranking-agent/aragorn-ranker
 * **Strider:** https://github.com/ranking-agent/strider
+* **Aragorn:** https://github.com/ranking-agent/aragorn
+* **Reasoner (TRAPI->cypher transpiler):** https://github.com/ranking-agent/reasoner
+* **KP Registry:** https://github.com/ranking-agent/kp_registry
 
 # External Documentation
 
