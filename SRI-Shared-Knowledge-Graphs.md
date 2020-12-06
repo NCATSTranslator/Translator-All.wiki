@@ -1,0 +1,1 @@
+* [Semantic Medline Database KGX KG (June 2020 Release)](https://github.com/NCATSTranslator/semmeddb-biolink-kg)
