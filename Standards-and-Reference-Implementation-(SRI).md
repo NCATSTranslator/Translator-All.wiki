@@ -43,3 +43,7 @@ Services to explore and validate implementations against the Translator standard
 * Open API: https://monarch-sandbox.cgrb.oregonstate.edu/docs
 * [BLCompliance Jupyter Notebook](https://github.com/TranslatorIIPrototypes/BLComplianceService/blob/master/documentation/BLCompliance.ipynb) for documentation
 
+### TRAPI conversion
+
+[Reasoner Converter](https://github.com/TranslatorSRI/reasoner-converter)
+
