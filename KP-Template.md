@@ -8,30 +8,34 @@ Each section is marked and filled with an example. Headings outside of the demar
 
 # Description
 
-<!-- Brief tool description ------------------------------------------------------------------------------------------->
+<!-- Brief knowledge source description ------------------------------------------------------------------------------------------->
 
-The Knowledge All Provider (KnowAll) imports the world's knowledge into Translator. It is:
-* astonishing
-* insightful
-* boastful
+My KP provides knowledge. It is:
+
+- knowledgeable
+- provisional?
+- mine
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
-
-# Translator Reasoner API
+# Modes of Access
 
 <!--
-Should be an implementation of the Translator Reasoner API vX.X.X
+Should be an implementation of the Translator Reasoner API vX.X.X, 
+a SmartAPI registered "Bespoke" API or a KGX formatted file archive.
 -->
 
-[TIARA TRAPI Interface](https://github.com/NCATSTranslator/ReasonerAPI)
+- [Reasoner API v#.#.#](https://github.com/NCATSTranslator/ReasonerAPI/)
+- [SmartAPI](https://smart-api.info/ui/67932b75e2c51d1e1da2bf8263e59f0a)
+    - [Bespoke OpenAPI (SmartAPI Registered)](https://mygene.info/v3/api)
+- [KGX-Formatted Knowledge Graph](https://kgx.readthedocs.io/en/latest/)
 
 # Knowledge Sources Accessed
 
-<!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
+<!-- List of Knowledge Sources Accessed --------------------------------------------->
 
-* [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
-* [Connections Hypothesis Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Connections-Hypothesis-Provider)
+- [BigGIM and BigCLAM](http://biggim.ncats.io/api/)
+- [Columbia Open Health Data](http://cohd.io)
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
@@ -39,15 +43,11 @@ Should be an implementation of the Translator Reasoner API vX.X.X
 
 <!-- List of urls for repositories ------------------------------------------------------------------------------------>
 
-* <https://github.com/NCATSTranslator/reasoner-validator>
+- https://github.com/NCATSTranslator/reasoner-validator
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
-
-
 ## External Documentation
-
-
 
 <!-- List of urls for documentation sites ----------------------------------------------------------------------------->
 
