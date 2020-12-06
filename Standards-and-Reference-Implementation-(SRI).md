@@ -47,3 +47,6 @@ Services to explore and validate implementations against the Translator standard
 
 [Reasoner Converter](https://github.com/TranslatorSRI/reasoner-converter)
 
+### Plater
+
+[Plater](https://github.com/TranslatorSRI/Plater)
