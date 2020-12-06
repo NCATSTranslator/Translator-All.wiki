@@ -43,6 +43,3 @@ Services to explore and validate implementations against the Translator standard
 * Open API: https://monarch-sandbox.cgrb.oregonstate.edu/docs
 * [BLCompliance Jupyter Notebook](https://github.com/TranslatorIIPrototypes/BLComplianceService/blob/master/documentation/BLCompliance.ipynb) for documentation
 
-### Shared Knowledge Graphs
-
-* [Semantic Medline Database KGX KG (June 2020 Release)](https://github.com/NCATSTranslator/semmeddb-biolink-kg)
