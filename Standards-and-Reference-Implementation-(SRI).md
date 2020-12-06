@@ -50,3 +50,7 @@ Services to explore and validate implementations against the Translator standard
 ### Plater
 
 [Plater](https://github.com/TranslatorSRI/Plater)
+
+### Pydantic Models
+
+[Reasoner Pydantic](https://github.com/TranslatorSRI/reasoner-pydantic)
