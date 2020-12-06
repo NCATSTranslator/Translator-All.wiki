@@ -53,7 +53,7 @@ Add rows as necessary.
 * [HGNC Gene Families](https://automat.renci.org/#/hgnc)
 * [UniProt Viral Proteome](https://automat.renci.org/#/viral-proteome)
 * [Panther Gene Families](https://automat.renci.org/#/panther)
-* [Chembio] (https://automat.renci.org/#/chembio)
+* [Chembio](https://automat.renci.org/#/chembio)
 * [FooDB](https://automat.renci.org/#/foodb)
 * [EBI IntAct](https://automat.renci.org/#/intact)
 * [GTEx](https://automat.renci.org/#/gtex)
@@ -78,6 +78,5 @@ Add rows as necessary.
 
 <!-- List of urls for documentation sites ----------------------------------------------------------------------------->
 
-* <https://reasoner-validator.readthedocs.io/en/latest/>
 
 <!--------------------------------------------------------------------------------------------------------------------->
