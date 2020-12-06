@@ -24,6 +24,6 @@
 * [Link Brokers](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Autonomous-Relay-System-(ARS))
 
 #### Utilities
-* [Node Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Node-Normalization)
-* [Edge Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Edge-Normalization)
+* [Node Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Node-Normalizer)
+* [Edge Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Edge-Normalizer)
 * [Plater](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Plater)
