@@ -4,14 +4,14 @@
 
 # Description
 
-Automat is a set of KP's created by the Ranking Agent team.
+Automat is a set of KP's created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team.
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
-My KP provides knowledge. It is:
-* knowledgeable
-* provisional?
-* mine
+Each knowledge source ingested into automat is 
+* Normalized using [Node Normalization](https://nodenormalization-sri.renci.org/apidocs/) and [Edge Normalization](https://edgenormalization-sri.renci.org/apidocs/).
+* Loaded into its own independent neo4j, so that it can be independently updated and maintained.
+* Exposed using the SRI's [Plater](https://github.com/TranslatorSRI/Plater) tool, which stands up the following interfaces automatically given the neo4j.
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
@@ -19,19 +19,10 @@ My KP provides knowledge. It is:
 
 <!-- List of interfaces ----------------------------------------------------------------------------------------------->
 
-<!--
-Each item must be one of:
-- Reasoner API vX.X.X
-- [SmartAPI]({url of the form https://smart-api.info/ui/*})
-    - [Bespoke OpenAPI - should be SmartAPI Registered]({url to Swagger UI, ReDoc, or OpenAPI schema})
-- [KGX-Formatted Knowledge Graph Files](https://kgx.readthedocs.io/en/latest/)
-All three are not required, though at least one is recommended :)
--->
-
-* Reasoner API v0.9.2
-* [SmartAPI](https://smart-api.info/ui/67932b75e2c51d1e1da2bf8263e59f0a)
-    * [Bespoke OpenAPI (SmartAPI Registered)](https://mygene.info/v3/api)
-* [KGX-Formatted Knowledge Graph](https://kgx.readthedocs.io/en/latest/)
+* Reasoner API v0.9.2 query
+* Reasoner API v0.9.2 overlay
+* SmartAPI-style one-hop queries
+* Cypher via a HTTP POST.
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
@@ -44,8 +35,28 @@ Must be names/URLs from columns A and B here: https://docs.google.com/spreadshee
 Add rows as necessary.
 -->
 
-* [BigGIM and BigCLAM](http://biggim.ncats.io/api/)
-* [Columbia Open Health Data](http://cohd.io)
+* [Chemical Normalization](https://automat.renci.org/#/chemical-normalization): Constructed by the Ranking-agent team to enable answers that can traverse similar chemicals.
+* [KEGG](https://automat.renci.org/#/kegg)
+* [HMDB](https://automat.renci.org/#/hmdb)
+* [GOA Gene Annotations](https://automat.renci.org/#/human-goa)
+* [Pharos](https://automat.renci.org/#/pharos)
+* [Mychem](https://automat.renci.org/#/mychem) Specifically Aeolus and drugbank
+* [CTD](https://automat.renci.org/#/ctd)
+* [Covid Phenotypes](https://automat.renci.org/#/covid-phenotypes): A hand curated list of covid phenotypes
+* [Covid-19 Scibite](https://automat.renci.org/#/cord19-scibite): Literature co-occurence based on the NER of Cord19 from SciBite.
+* [Covid-19 Scigraph](https://automat.renci.org/#/cord19-scigraph): Literature co-occurence of covid with other topics in the Cord19 paper set.
+* [gtopdb](https://automat.renci.org/#/gtopdb)
+* [hetio](https://automat.renci.org/#/hetio)
+* [MonarchAPI](https://automat.renci.org/#/biolink)
+* [UberonGraph](https://automat.renci.org/#/uberongraph)
+* [TextMiningKP](https://automat.renci.org/#/textminingkp)
+* [HGNC Gene Families](https://automat.renci.org/#/hgnc)
+* [UniProt Viral Proteome](https://automat.renci.org/#/viral-proteome)
+* [Panther Gene Families](https://automat.renci.org/#/panther)
+* [Chembio] (https://automat.renci.org/#/chembio)
+* [FooDB](https://automat.renci.org/#/foodb)
+* [EBI IntAct](https://automat.renci.org/#/intact)
+* [GTEx](https://automat.renci.org/#/gtex)
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
@@ -55,7 +66,9 @@ Add rows as necessary.
 
 <!-- List of urls for repositories ------------------------------------------------------------------------------------>
 
-* <https://github.com/NCATSTranslator/reasoner-validator>
+* <https://github.com/TranslatorSRI/Plater>
+* <https://github.com/ranking-agent/reasoner>
+* <https://github.com/RENCI-AUTOMAT/>
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
