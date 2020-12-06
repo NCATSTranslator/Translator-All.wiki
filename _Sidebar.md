@@ -23,4 +23,7 @@
 #### Autonomous Relay System (ARS)
 * [Link Brokers](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Autonomous-Relay-System-(ARS))
 
-#### [Standards and Reference Implementation (SRI)](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Standards-and-Reference-Implementation-(SRI))
+#### Utilities
+* [Node Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Node-Normalization)
+* [Edge Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Edge-Normalization)
+* [Plater](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Plater)
