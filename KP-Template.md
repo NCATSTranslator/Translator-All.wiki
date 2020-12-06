@@ -10,10 +10,10 @@ Each section is marked and filled with an example. Headings outside of the demar
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
-The Incredible ARA (TIARA) answers questions. It is:
-* lightweight
-* shiny
-* regal
+The Knowledge All Provider (KnowAll) imports the world's knowledge into Translator. It is:
+* astonishing
+* insightful
+* boastful
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
@@ -26,13 +26,9 @@ Should be an implementation of the Translator Reasoner API vX.X.X
 
 [TIARA TRAPI Interface](https://github.com/NCATSTranslator/ReasonerAPI)
 
-# Knowledge Providers Accessed
+# Knowledge Sources Accessed
 
 <!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
-
-<!--
-Must be links within this wiki.
--->
 
 * [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
 * [Connections Hypothesis Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Connections-Hypothesis-Provider)
