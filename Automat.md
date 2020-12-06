@@ -4,6 +4,8 @@
 
 # Description
 
+Automat is a set of KP's created by the Ranking Agent team.
+
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
 My KP provides knowledge. It is:
