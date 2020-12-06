@@ -1,9 +1,3 @@
-_\*Click "Edit" (right of the page title) for the fully annotated template.\*_
-
-<!--
-Each section is marked and filled with an example. Headings outside of the demarcated sections are required elements.
--->
-
 <!-- Tool name as Page Title -------------------------------------------------------------------------------------------------------->
 
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
