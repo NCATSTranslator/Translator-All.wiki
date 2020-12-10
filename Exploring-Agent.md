@@ -32,6 +32,8 @@ Should be a Reasoner API vX.X.X
 
 <!-- Current list extracted from https://docs.google.com/spreadsheets/d/1mLrtcS_7G3-dZk131psKmgf_vch5MQFqM1mUkrsP968/edit?pli=1#gid=166879927 -->
 
+* [Clinical Data Services Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
+* [Connection Hypothesis Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Connections-Hypothesis-Provider)
 * [Genetic Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Genetic-Knowledge-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
 * [Multiomics Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Multiomics-Provider)
@@ -47,6 +49,7 @@ Should be a Reasoner API vX.X.X
 * https://github.com/biothings/bte_schema_web_react - Web application for a demo BioThings Explorer instance (instance available at https://biothings.io/explorer) 
 * https://github.com/biothings/BioThings_Explorer_TRAPI - Node application to perform single-hop queries using TRAPI interface
 * https://github.com/wikipathways/pathway-figure-ocr - code for PFOCR and the shiny app.
+* https://github.com/SuLab/DrugMechDB – Database of Drug Mechanisms
 
 # External Documentation
 
