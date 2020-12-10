@@ -41,7 +41,12 @@ Should be a Reasoner API vX.X.X
 
 # Source Code
 
-* [Jupyter Notebooks on gitHub](https://github.com/biothings/biothings_explorer/tree/master/jupyter%20notebooks)
+* https://github.com/biothings/biothings_explorer - Primary python library for BioThings Explorer
+* https://github.com/biothings/biothings_resolver - Entity normalization library
+* https://github.com/biothings/biothings_explorer_graphql - Exploratory implementation of BioThings Explorer using Node.js
+* https://github.com/biothings/bte_schema_web_react - Web application for a demo BioThings Explorer instance (instance available at https://biothings.io/explorer) 
+* https://github.com/biothings/BioThings_Explorer_TRAPI - Node application to perform single-hop queries using TRAPI interface
+* https://github.com/wikipathways/pathway-figure-ocr - code for PFOCR and the shiny app.
 
 # External Documentation
 
