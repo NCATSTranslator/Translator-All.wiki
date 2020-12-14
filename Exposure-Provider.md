@@ -4,11 +4,15 @@
 
 ## Integrated Clinical and Environmental Exposures (ICEES+) Exposures Provider
 
-* Patient data + environmental exposures data (airborne pollutant exposure, major roadway/highway exposure, socio-economic exposures, CAFO exposure)
+* Patient data + environmental exposures data (airborne pollutant exposures, major roadway/highway exposures, socio-economic exposures, CAFO exposures, landfill exposures)
 * Integrated at patient- and visit-level
-* UNC Health Care System (UNCHCS) + NIEHS Environmental Polymorphisms Registry (EPR) - use case focus is asthma and related respiratory conditions; additional use cases under development include drug-induced livery injury, primary ciliary dyskenesia, COVID-19
-* Observational EHR data, EPR survey data, SNP data, exposures data 
-* Available for years 2010 – 2016 (years 2017 - 2019 will be available in November 2020)
+* Available for years 2010 - 2019
+* Use cases:
+  * UNC Health asthma and related common respiratory disorders (UNC Health EHR data, exposures data)
+  * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, SNP data, exposures data)
+  * Drug-induced liver injury cohort (DILI) (DILI Network survey data, SNP data, UNC Health EHR data and exposures data on subset)
+  * Rare respiratory disorders: primary ciliary dyskenesia, cystic fibrosis, idiopathic bronchiecstasis (UNC PCD registry survey data, UNC Health EHR data, exposures data)
+  * COVID-19 (UNC Health EHR data, exposures data)
 
 ## Team Contact:
 Kara Fecho
@@ -40,7 +44,7 @@ See description above.
 * TranQL: 
   * Web UI: https://tranql.renci.org
   * Sample TranQL queries: https://github.com/NCATS-Tangerine/tranql/blob/master/tranql/queries/ICEES+EPR_sample_query
-* CAM/AOP KP: under development
+* CAM/AOP KP: see wiki page [here](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/CAM-KP)
 
 ## Deployment
 
@@ -51,6 +55,15 @@ cd icees-api
 docker-compose up --build
 ```
 
+##GitHub Repositories, APIs, and other resources:
+ 
+Relevant links can be found [here](https://docs.google.com/document/d/1I___VrabSDFyb1DyRojVM-Hyk5hVkOUY7P3GRoxIFzU/edit?usp=sharing).
+
+Human-readable documentation on ICEES+ can be found [here](https://github.com/NCATS-Tangerine/icees-api/tree/master/docs).
+
+Machine-readable documentation on ICEES+ can be found [here](https://github.com/NCATS-Tangerine/icees-api/tree/master/config).
+
 # External Documentation
 
 https://researchsoftwareinstitute.github.io/data-translator/
+
