@@ -23,6 +23,7 @@ Gustavo Glusman
 
 ## Clinical Risk KP
 * https://biothings.ncats.io/clinical_risk_kp
+* COVID KP
 
 # Knowledge Sources
 
