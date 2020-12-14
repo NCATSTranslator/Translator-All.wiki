@@ -9,7 +9,7 @@
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
 ## Team Contact:
-Gustavo Glusman
+Gustavo Glusman (Gustavo@isbscience.org)
 
 # Interfaces
 
