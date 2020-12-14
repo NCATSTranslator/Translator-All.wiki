@@ -30,6 +30,7 @@
 # Source Code
 
 * [Jupyter Notebook Implementation](https://github.com/NCATSTranslator/Explanatory-Agent)
+* [Explanatory Agent](https://github.com/NCATSTranslator/Explanatory-Agent/tree/master/Agent)
 
 # External Documentation
 
