@@ -30,11 +30,11 @@ Kara Fecho
 * API Duke: https://icees.renci.org:16337/apidocs (dummy data for developing SMC algorithm)
 * Prototype ICEES+ Wireframe UI: http://robokop.renci.org:3001
 
-# Knowledge Sources
+## Knowledge Sources
 
 See description above.
 
-# Source Code
+## Source Code
 
 * [![ICEES+ KP Exposure Provider](https://img.shields.io/github/stars/NCATS-Tangerine/icees-api?label=icees-api&style=social)](https://github.com/NCATS-Tangerine/icees-api)
 * CAMP FHIR: https://github.com/NCTraCSIDSci/camp-fhir
@@ -55,7 +55,7 @@ cd icees-api
 docker-compose up --build
 ```
 
-##GitHub Repositories, APIs, and other resources:
+# GitHub Repositories, APIs, and other resources:
  
 Relevant links can be found [here](https://docs.google.com/document/d/1I___VrabSDFyb1DyRojVM-Hyk5hVkOUY7P3GRoxIFzU/edit?usp=sharing).
 
