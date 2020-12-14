@@ -11,8 +11,8 @@
 
 
 # Team Contact:
-* Rosina Weber
-* Eugene Hinderer
+* Rosina Weber (rw37@drexel.edu)
+* Eugene Hinderer (ehinderer@tuftsmedicalcenter.org)
 
 # Translator Reasoner API
 * [TRAPI Compatible Link](http://explanatory-agent.azurewebsites.net/)
