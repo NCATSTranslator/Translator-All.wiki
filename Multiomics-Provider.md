@@ -14,15 +14,15 @@ Gustavo Glusman
 # Interfaces
 
 ## Big GIM II
-http://biggim.ncats.io/api
-https://biothings.ncats.io/drug_response_kp
-https://biothings.ncats.io/tcga_mut_freq_kp
+* http://biggim.ncats.io/api
+* https://biothings.ncats.io/drug_response_kp
+* https://biothings.ncats.io/tcga_mut_freq_kp
 
 ## Multiomics Wellness KP
-https://biothings.ncats.io/multiomics_wellness_kp
+* https://biothings.ncats.io/multiomics_wellness_kp
 
 ## Clinical Risk KP
-https://biothings.ncats.io/clinical_risk_kp
+* https://biothings.ncats.io/clinical_risk_kp
 
 # Knowledge Sources
 
