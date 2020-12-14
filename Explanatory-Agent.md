@@ -9,7 +9,7 @@
   * Explanatory evidence via other methods
   * Explaining information vs. explaining decisions
 
-* User-centered working group(https://drive.google.com/drive/folders/1Yq9UGmiH1pY74jhKxM40z2nR6WGU3Ykv?usp=sharing)
+* [User-centered working group](https://drive.google.com/drive/folders/1Yq9UGmiH1pY74jhKxM40z2nR6WGU3Ykv?usp=sharing)
 
 
 # Team Contact:
