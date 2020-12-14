@@ -10,8 +10,8 @@
 * Use cases:
   * UNC Health asthma and related common respiratory disorders (UNC Health EHR data, exposures data)
   * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, SNP data, exposures data)
-  * Drug-induced liver injury cohort (DILI) (DILI Network survey data, SNP data, UNC Health EHR data and exposures data on subset)
-  * Rare respiratory disorders: primary ciliary dyskenesia, cystic fibrosis, idiopathic bronchiecstasis (UNC PCD registry survey data, UNC Health EHR data, exposures data)
+  * Drug-induced liver injury cohort (DILI) (DILI Network survey data, SNP data, UNC Health EHR data and exposures data on subset) [under development]
+  * Rare respiratory disorders: primary ciliary dyskenesia, cystic fibrosis, idiopathic bronchiecstasis (UNC PCD registry survey data, UNC Health EHR data, exposures data) [under development]
   * COVID-19 (UNC Health EHR data, exposures data)
 
 ## Team Contact:
