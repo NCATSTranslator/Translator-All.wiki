@@ -11,7 +11,7 @@
 
 
 # Team Contact:
-* Rosina Weber (rw37@drexel.edu)
+* Rosina Weber (rosina.weber@drexel.edu)
 * Eugene Hinderer (ehinderer@tuftsmedicalcenter.org)
 
 # Translator Reasoner API
