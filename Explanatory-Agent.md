@@ -10,6 +10,7 @@
   * Explaining information vs. explaining decisions
 
 * [User-centered working group](https://drive.google.com/drive/folders/1Yq9UGmiH1pY74jhKxM40z2nR6WGU3Ykv?usp=sharing)
+  *[Translator Quality Management System (QMS)](https://drive.google.com/file/d/1GfpJWG_TLShshbZRf-cnHCNTrehHS2qA/view?usp=sharing)
 
 
 # Team Contact:
