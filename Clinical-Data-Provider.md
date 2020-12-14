@@ -2,56 +2,55 @@
 
 # Description
 
-See the [Clinical Data Provider prototype Kick-off presentation PDF](https://github.com/NCATSTranslator/NCATSTranslator.github.io/raw/master/presentations/Translator_2020_Kick-Off_Presentation-Clinical_Data_Services.pdf).
+The Clinical Data KP provides Clinical data from various sources:
+
+- [Columbia Open Health Data](http://cohd.io)
+  - Clinical associations mined from observational EHR data
+  - Conditions, drugs, procedures, gender, race, ethnicity
+  - EHR prevalence and Co-occurrence count
+  - Associations calculated from EHR prevalence and co-occurrence count
+  - Privacy protection measures
+- Predicted data: predictions from KP embeddings, such as COHD, and drug action annotations from DailyMed with OpenPredict
+- Published claims: drug action and drug-disease associations claims signed and published in the Nanopubublications network.
+
+> See the [Clinical Data Provider prototype Kick-off presentation PDF](https://github.com/NCATSTranslator/NCATSTranslator.github.io/raw/master/presentations/Translator_2020_Kick-Off_Presentation-Clinical_Data_Services.pdf).
 
 ## Team Contact:
 
-# Interfaces
+* Casey Ta (Columbia Open Health Data)
 
-## Translator Reasoner API
+* Vincent Emonet (OpenPredict and Knowledge Collaboratory)
 
-* COHD Reasoner API at http://cohd.io/api
-* COHD Reasoner API on Smart API at http://cohd.smart-api.info/
-* Reasoner API for Data2Services (see below) over BioLink RDF at http://api.trek.semanticscience.org (see on [GitHub](https://github.com/MaastrichtU-IDS/d2s-api))
+# Modes of Access
 
-## Data2Services
+### Columbia Open Health Data
 
-* Into-the-graph web UI to browse a BioLink RDF triplestore leveraging metadata and services at http://trek.semanticscience.org
+- Translator Reasoner API v0.9.3, registered as a [SmartAPI](http://cohd.smart-api.info/), at [http://cohd.smart-api.info](http://cohd.smart-api.info)
+- Bespoke [OpenAPI](http://cohd.io/api) at [http://cohd.io/api](http://cohd.io/api)
 
-# Knowledge Sources
+### OpenPredict
 
-## Columbia Open Health Data (COHD)
+* Translator Reasoner API v0.9.2, registered as a [SmartAPI](https://smart-api.info/ui/e9f69b81e755e163fdf6c41a2b5e07c0)
+* Bespoke [OpenAPI](https://openpredict.semanticscience.org) at [https://openpredict.semanticscience.org](https://openpredict.semanticscience.org)
 
-[![COHD](https://img.shields.io/github/stars/WengLab-InformaticsResearch/cohd_api?label=cohd-api&style=social)](https://github.com/WengLab-InformaticsResearch/cohd_api)
+### Knowledge Collaboratory
 
-* Clinical associations mined from observational EHR data
-* Conditions, drugs, procedures, gender, race, ethnicity
-* EHR prevalence and Co-occurrence count
-* Associations calculated from EHR prevalence and co-occurrence count
-* Privacy protection measures
+* Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](https://smart-api.info/registry?q=Collaboratory)
+* Bespoke [OpenAPI](http://api.collaboratory.semanticscience.org/) at [http://api.collaboratory.semanticscience.org](http://api.collaboratory.semanticscience.org)
+* Retrieve the Knowledge Collaboratory as files in the KGX format using the [`/kgx`](http://api.collaboratory.semanticscience.org/kgx) call (in development)
 
-# Source Code
+# Knowledge Sources Accessed
 
-## Data2Services
+- [Columbia Open Health Data](http://cohd.io)
+- [SRI Name Resolution API](https://name-resolution-sri.renci.org/docs) to suggests relevant identifiers when a user publish a claim using the Knowledge Collaboratory web UI.
+- The [Nanopublications network](http://nanopub.org/wordpress/) to store claims for the Knowledge Collaboratory
 
-* GitHub repositories for Data2Services [project template](https://github.com/MaastrichtU-IDS/d2s-transform-template) and [command line interface](https://github.com/MaastrichtU-IDS/d2s-cli).
-* A framework and Command Line Interface for building and deploying Translator data and services in a reproducible manner.
-* Documentation and tools to transform your data to a BioLink-compliant RDF knowledge graph
-* Automatically deploy a Reasoner API over a [BioLink-compliant](https://biolink.github.io/biolink-model/docs/) RDF triplestore
-* Deploy additional interfaces to explore the knowledge graph
+## Source Code
 
-### Deployment
+- COHD API: [https://github.com/WengLab-InformaticsResearch/cohd_api](https://github.com/WengLab-InformaticsResearch/cohd_api)
+- OpenPredict API: [https://github.com/MaastrichtU-IDS/translator-openpredict](https://github.com/MaastrichtU-IDS/translator-openpredict)
+- Knowledge Collaboratory API: [https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api](https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api)
 
-```shell
-pip install d2s cwlref-runner
-d2s init my-project
-```
+## External Documentation
 
-> Docker must be installed.
-
-# External Documentation
-
-## Data2Services
-
-* Data2Services documentation at https://d2s.semanticscience.org and
- [![Data2Services documentation](https://img.shields.io/github/stars/MaastrichtU-IDS/d2s-documentation?label=d2s-documentation&style=social)](https://github.com/MaastrichtU-IDS/d2s-documentation)
+Refer to the OpenAPI documentation for each API, and to their respective `README.md` to run the APIs locally.
