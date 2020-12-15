@@ -7,10 +7,12 @@ imProving Agent is Autonomous Reasoning Agent built on top of [Scalable Precisio
 A biomedical knowledge metagraph (~25 sources), reasoning to support facts from empirical evidences (electronic Health Records, multi-omics studies)
 
 # Team Contact:
-Overall: Sui Huang
-SPOKE: Sergio Baranzini
-Data Modeling: Karthik Soman
-Technical: Brett Smith
+Overall: Sui Huang  
+SPOKE: Sergio Baranzini  
+Project Management: Jennifer Dougherty  
+Data Modeling: Karthik Soman  
+Technical: Brett Smith  
+
 
 # Translator Reasoner API
 
@@ -26,7 +28,7 @@ Supports TRAPI 0.9.2 with 1.0.0 support in the works
 # Source Code
 
 ## imProving Agent
-[imProving Agent](https://github.com/suihuanglab/improving-agent)
+https://github.com/suihuanglab/improving-agent
 * Takes query from ARS and extracts a graph q (output graph) from its internal Knowledge Network (SPOKE)
 * Queries KPs for relevant edge metadata that can be used in ranking, e.g. EHR co-occurrence
 * Checks empirical evidence from raw data of cohorts (EHR and multi-omics studies)
