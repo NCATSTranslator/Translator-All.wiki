@@ -35,7 +35,7 @@ The Clinical Data KP provides Clinical data from various sources:
 
 ### Knowledge Collaboratory
 
-* Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](https://smart-api.info/registry?q=Collaboratory)
+* Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](http://smart-api.info/ui/ff8e602615d19577fa3759240dcce951)
 * Bespoke [OpenAPI](http://api.collaboratory.semanticscience.org/) at [http://api.collaboratory.semanticscience.org](http://api.collaboratory.semanticscience.org)
 * Retrieve the Knowledge Collaboratory as files in the KGX format using the [`/kgx`](http://api.collaboratory.semanticscience.org/kgx) call (in development)
 
