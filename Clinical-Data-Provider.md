@@ -4,12 +4,18 @@
 
 The Clinical Data KP provides Clinical data from various sources:
 
-- [Columbia Open Health Data](http://cohd.io)
+- [Columbia Open Health Data (COHD)](http://cohd.io)
   - Clinical associations mined from observational EHR data
   - Conditions, drugs, procedures, gender, race, ethnicity
   - EHR prevalence and Co-occurrence count
   - Associations calculated from EHR prevalence and co-occurrence count
   - Privacy protection measures
+- [COHD for COVID-19 Research (COHD-COVID)](http://covid.cohd.io)
+  - COHD applied on three cohorts:
+    - hospitalized patients with COVID-19
+      - stratified by sex and age (18-64 and 65+)
+    - hospitalized patients with influenza
+    - hospitalized patients
 - Predicted data: predictions from KP embeddings, such as COHD, and drug action annotations from DailyMed with OpenPredict
 - Published claims: drug action and drug-disease associations claims signed and published in the Nanopubublications network.
 
@@ -28,6 +34,11 @@ The Clinical Data KP provides Clinical data from various sources:
 - Translator Reasoner API v0.9.3, registered as a [SmartAPI](http://cohd.smart-api.info/), at [http://cohd.smart-api.info](http://cohd.smart-api.info)
 - Bespoke [OpenAPI](http://cohd.io/api) at [http://cohd.io/api](http://cohd.io/api)
 
+### Columbia Open Health Data for COVID-19 Research
+
+- Translator Reasoner API v0.9.3, registered as a [SmartAPI](http://cohdcovid.smart-api.info/), at [http://cohdcovid.smart-api.info](http://cohdcovid.smart-api.info)
+- Bespoke [OpenAPI](http://covid.cohd.io/api) at [http://covid.cohd.io/api](http://covid.cohd.io/api)
+
 ### OpenPredict
 
 * Translator Reasoner API v0.9.2, registered as a [SmartAPI](https://smart-api.info/ui/e9f69b81e755e163fdf6c41a2b5e07c0)
@@ -36,18 +47,20 @@ The Clinical Data KP provides Clinical data from various sources:
 ### Knowledge Collaboratory
 
 * Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](http://smart-api.info/ui/ff8e602615d19577fa3759240dcce951)
-* Bespoke [OpenAPI](http://api.collaboratory.semanticscience.org/) at [http://api.collaboratory.semanticscience.org](http://api.collaboratory.semanticscience.org)
+* Bespoke [OpenAPI](http://api.collaboratory.semanticscience.org) at [http://api.collaboratory.semanticscience.org](http://api.collaboratory.semanticscience.org)
 * Retrieve the Knowledge Collaboratory as files in the KGX format using the [`/kgx`](http://api.collaboratory.semanticscience.org/kgx) call (in development)
 
 # Knowledge Sources Accessed
 
 - [Columbia Open Health Data](http://cohd.io)
+- [Columbia Open Health Data for COVID-19 Research](http://covid.cohd.io)
 - [SRI Name Resolution API](https://name-resolution-sri.renci.org/docs) to suggests relevant identifiers when a user publish a claim using the Knowledge Collaboratory web UI.
 - The [Nanopublications network](http://nanopub.org/wordpress/) to store claims for the Knowledge Collaboratory
 
 ## Source Code
 
 - COHD API: [https://github.com/WengLab-InformaticsResearch/cohd_api](https://github.com/WengLab-InformaticsResearch/cohd_api)
+- COHD-COVID API (branch of COHD API): [https://github.com/WengLab-InformaticsResearch/cohd_api/tree/cohd_covid](https://github.com/WengLab-InformaticsResearch/cohd_api/tree/cohd_covid)
 - OpenPredict API: [https://github.com/MaastrichtU-IDS/translator-openpredict](https://github.com/MaastrichtU-IDS/translator-openpredict)
 - Knowledge Collaboratory API: [https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api](https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api)
 
