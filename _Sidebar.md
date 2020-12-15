@@ -14,7 +14,7 @@
 
 #### Autonomous Relay Agent (ARA)
 * [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent)
-* [(Im)proving Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/(Im)proving-Agent)
+* [imProving Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/imProving-Agent)
 * [Explanatory Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Explanatory-Agent)
 * [Exploring Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exploring-Agent)
 * [Expander Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Expander-Agent)
