@@ -2,12 +2,10 @@
 
 # Description
 
-* Access Heterogeneous Data
-   * Researcher clinical data
-   * Knowledge captured in the Biomedical Data Translator project
-* Automate Source Selection
-* Effective Question-Response Ranking
-* Actionable Information
+Connections Hypothesis Provider is an service built by Dartmouth College in collaboration with Tufts University and IOMICS. 
+Through our bayesian knowledge base we aim to provide probabilistic insight into the survival time for cancer patients given their known genetic profile and drug treatments.
+We currently only support this insight into breast cancer though we do plan to expand into other cancer types.
+Other future developments include the ability to expand our service such that ARAs may provide a wider range of evidence features. Possible features include tumor staging, expression, copy number, age of diagnosis, and more.
 
 ## Team Contact:
 - Dr. Eugene Santos eugene.santos.jr@dartmouth.edu
