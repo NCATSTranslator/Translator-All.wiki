@@ -16,8 +16,23 @@ The Clinical Data KP provides Clinical data from various sources:
       - stratified by sex and age (18-64 and 65+)
     - hospitalized patients with influenza
     - hospitalized patients
-- Predicted data: predictions from KP embeddings, such as COHD, and drug action annotations from DailyMed with OpenPredict
-- Published claims: drug action and drug-disease associations claims signed and published in the Nanopubublications network.
+- [OpenPredict](https://openpredict.semanticscience.org/)
+  - The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions
+ predictions from graphs embeddings
+  - The current model include embeddings from:
+    - DrugBank-OMIM [Predict reference dataset](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3159979/)
+    - The [NeuroDKG](https://github.com/MaastrichtU-IDS/neuro_dkg), a curated database of neurological diseases and the drugs that can be used to treat them
+  - New embeddings can be easily added in `JSON` format via the [OpenPredict API ](https://openpredict.semanticscience.org/)
+  - Work in progress:
+    - Integrate COHD embeddings, and other KPs data
+    - Curated drug indication dataset from DailyMed.
+    - A curated database of repositioned drugs used off-label curated from the literature
+- [The Knowledge Collaboratory](https://api.collaboratory.semanticscience.org/)
+  - A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublication network](http://nanopub.org/wordpress/)
+  - A Translator Reasoner API `v1.0.0` to query the published claimed, and available `KGX` dumps.
+  - Currently includes data signed and published in the Nanopublications network:
+    - Drug actions with their medical context
+    - Drug-disease associations claims
 
 > See the [Clinical Data Provider prototype Kick-off presentation PDF](https://github.com/NCATSTranslator/NCATSTranslator.github.io/raw/master/presentations/Translator_2020_Kick-Off_Presentation-Clinical_Data_Services.pdf).
 
@@ -46,8 +61,8 @@ The Clinical Data KP provides Clinical data from various sources:
 
 ### Knowledge Collaboratory
 
-* Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](http://smart-api.info/ui/ff8e602615d19577fa3759240dcce951)
-* Bespoke [OpenAPI](http://api.collaboratory.semanticscience.org) at [http://api.collaboratory.semanticscience.org](http://api.collaboratory.semanticscience.org)
+* Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](https://smart-api.info/ui/89054eff6ee6d91641d278d9ffdb3993)
+* Bespoke [OpenAPI](https://api.collaboratory.semanticscience.org) at [https://api.collaboratory.semanticscience.org](https://api.collaboratory.semanticscience.org)
 * Retrieve the Knowledge Collaboratory as files in the KGX format using the [`/kgx`](http://api.collaboratory.semanticscience.org/kgx) call (in development)
 
 # Knowledge Sources Accessed
