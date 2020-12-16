@@ -28,8 +28,8 @@ The Clinical Data KP provides Clinical data from various sources:
     - Curated drug indication dataset from DailyMed.
     - A curated database of repositioned drugs used off-label curated from the literature
 - [The Knowledge Collaboratory](https://api.collaboratory.semanticscience.org/)
-  - A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublication network](http://nanopub.org/wordpress/)
-  - A Translator Reasoner API `v1.0.0` to query the published claimed, and available `KGX` dumps.
+  - A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublication network](http://nanopub.org/wordpress/), such as drug indications with their medical context.
+  - A [Translator Reasoner API](https://api.collaboratory.semanticscience.org/) `v1.0.0` to query the published claimed, and available `KGX` dumps.
   - Currently includes data signed and published in the Nanopublications network:
     - Drug actions with their medical context
     - Drug-disease associations claims
