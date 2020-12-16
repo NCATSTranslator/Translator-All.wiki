@@ -39,5 +39,5 @@ See description above.
 
 # External Documentation
 
-T.B.A.
+It should be all here! If something is missing, please contact us.
 
