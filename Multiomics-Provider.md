@@ -18,13 +18,10 @@ Gustavo Glusman (Gustavo@isbscience.org)
 # Interfaces
 
 ## Big GIM II
-* Big GIM I KP (old version): http://biggim.ncats.io/api
-* Big GIM I KP (new version): https://biothings.ncats.io/biggim
-* Drug Response KP: https://biothings.ncats.io/drug_response_kp
-* Tumor gene mutation KP: https://biothings.ncats.io/tcga_mut_freq_kp
-
-* https://biothings.ncats.io/drug_response_kp
-* https://biothings.ncats.io/tcga_mut_freq_kp
+* http://biggim.ncats.io/api (Big GIM I KP (old version))
+* https://biothings.ncats.io/biggim (Big GIM I KP (new version))
+* https://biothings.ncats.io/drug_response_kp (Drug Response KP)
+* https://biothings.ncats.io/tcga_mut_freq_kp (Tumor gene mutation KP)
 
 ## Multiomics Wellness KP
 * https://biothings.ncats.io/multiomics_wellness_kp
