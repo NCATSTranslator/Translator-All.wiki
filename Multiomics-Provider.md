@@ -16,6 +16,8 @@ Multiomics Provider extracts knowledge graphs from public datasets, ISB-internal
 
 * Wellness KP: Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
+* Clinical Risk KP: Patient-centered outcome predictions based on electronic health records. Node types include diseases, medications, labs, vital signs, and exposures and the edge association is “potential risk factor for”.
+
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
 ## Team Contact:
