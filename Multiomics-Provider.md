@@ -14,7 +14,7 @@ Multiomics Provider extracts knowledge graphs from public datasets, ISB-internal
 
 * Big GIM II: Tumor gene mutation KP, presents the highly frequent mutated genes in different tumor types using the TCGA datasets in ISB-CGC. It reflects the gene - disease by analyzing the mutation frequency of each association.
 
-* Wellness KP: It presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
+* Wellness KP: Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
