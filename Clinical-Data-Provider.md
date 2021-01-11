@@ -56,7 +56,7 @@ The Clinical Data KP provides Clinical data from various sources:
 
 ### OpenPredict
 
-* Translator Reasoner API v0.9.2, registered as a [SmartAPI](https://smart-api.info/ui/e9f69b81e755e163fdf6c41a2b5e07c0)
+* Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](https://smart-api.info/ui/e9f69b81e755e163fdf6c41a2b5e07c0)
 * Bespoke [OpenAPI](https://openpredict.semanticscience.org) at [https://openpredict.semanticscience.org](https://openpredict.semanticscience.org)
 
 ### Knowledge Collaboratory
