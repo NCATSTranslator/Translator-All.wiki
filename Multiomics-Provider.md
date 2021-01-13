@@ -21,17 +21,18 @@ Gustavo Glusman (Gustavo@isbscience.org)
 
 # Interfaces
 
-## Big GIM
-* Big GIM I, old version
-  * Smart API: http://biggim.ncats.io/api
-* Big GIM I KP
-  * Smart API: https://biothings.ncats.io/biggim
+## Big GIM II (Gene Interaction Miner)
 * Big GIM II: Drug Response KP
   * Smart API: https://biothings.ncats.io/drug_response_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/adf20dd6ff23dfe18e8e012bde686e31/query
 * Big GIM II: Tumor gene mutation KP
   * Smart API: https://biothings.ncats.io/tcga_mut_freq_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/5219cefb9d2b8d5df08c3a956fdd20f3/query
+## Legacy
+* Big GIM I, old version
+  * Smart API: http://biggim.ncats.io/api
+* Big GIM I KP
+  * Smart API: https://biothings.ncats.io/biggim
 
 ## Wellness
 * Multiomics Wellness KP
@@ -41,11 +42,9 @@ Gustavo Glusman (Gustavo@isbscience.org)
 * Clinical Risk KP
   * Smart API: https://biothings.ncats.io/clinical_risk_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/5076f09382b38d56a77e376416b634ca/query
-* COVID KP
 
-## Legacy API
-
-* Big GIM (Gene Interaction Miner), function interaction data for all pairs of genes.  Functional interaction data are available from four different sources: 1) tissue-specific gene expression correlations from healthy tissue samples (GTEx), 2) tissue-specific gene expression correlations from  cancer samples (TCGA), 3) tissue-specific probabilities of function interaction (GIANT), and 4) direct interactions (BioGRID).
+## Legacy APIs
+* Big GIM I function interaction data for all pairs of genes.  Functional interaction data are available from four different sources: 1) tissue-specific gene expression correlations from healthy tissue samples (GTEx), 2) tissue-specific gene expression correlations from  cancer samples (TCGA), 3) tissue-specific probabilities of function interaction (GIANT), and 4) direct interactions (BioGRID).
 
 * Big CLAM (Cell Line Association Miner), integrates large-scale high-quality data of various cell line  resources to uncover associations between genomic and molecular features of cell lines, drug response measurements and gene knockdown viability  scores. The cell line data comes from five different sources: 1) CCLE -  Cancer Cell Line Encyclopedia, 2) GDSC - Genomics of Drug Sensitivity in Cancer, 3) CTRP - Cancer Therapeutics Response Portal, 4) CMap -  Connectivity Map, and 5) CDM - Cancer Dependency Map.
 
