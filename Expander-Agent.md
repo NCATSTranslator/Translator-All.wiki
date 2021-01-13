@@ -6,9 +6,13 @@ Team Expander Agent: *A tool for enhancing query graphs*. ARAX exposes all graph
 ARAX is a tool for querying, manipulating, filtering, learning on, and exploring biomedical knowledge graphs.
 
 ## Team Contact:
+
 expander.agent@gmail.com
+
 Steve Ramsey: stephen.ramsey@oregonstate.edu
+
 Eric Deutsch: edeutsch@systemsbiology.org
+
 David Koslicki: dmk333@psu.edu
 
 # Translator Reasoner API
