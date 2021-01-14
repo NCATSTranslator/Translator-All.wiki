@@ -31,7 +31,7 @@ Kara Fecho
 * API Duke: https://icees.renci.org:16337/apidocs (dummy data for developing SMC algorithm)
 * Prototype ICEES+ Wireframe UI: http://robokop.renci.org:3001
 
-##Subject-predicate-object associations
+## Subject-predicate-object associations
 
 * Biolink node options (subject or object):
   * disease
