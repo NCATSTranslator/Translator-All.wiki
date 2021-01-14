@@ -25,11 +25,11 @@ Kara Fecho
 * API KP: http://icees.renci.org:16340/apidocs
 * 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
 * One-hop KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_one_hop 
-* Overlay KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_overlay
+* Overlay KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_overlay *under repair*
 * API UNC: https://icees.renci.org:16335/apidocs (dummy data for developing SMC algorithm)
 * API NIEHS: https://icees.renci.org:16336/apidocs (dummy data for developing SMC algorithm)
 * API Duke: https://icees.renci.org:16337/apidocs (dummy data for developing SMC algorithm)
-* Prototype ICEES+ Wireframe UI: http://robokop.renci.org:3001
+* ICEES+ UI: http://robokop.renci.org:11633
 
 ## Subject-predicate-object associations
 
@@ -45,7 +45,7 @@ Kara Fecho
   * biolink:sequence_variant
 
 * Biolink predicate options:
-  * biolink:is_associated_with (to be confirmed with Biolink HELP team)
+  * biolink:is_associated_with *to be confirmed with Biolink HELP team*
 
 ## Knowledge Sources
 
