@@ -34,17 +34,17 @@ Kara Fecho
 ## Subject-predicate-object associations
 
 * Biolink node options (subject or object):
-  * disease
-  * phenotypic_feature
-  * chemical_substance
-  * chemical_exposure
-  * drug
-  * activity_or_behavior
-  * environment
-  * sequence_variant
+  * biolink:Disease
+  * biolink:PhenotypicFeature
+  * biolink:ChemicalSubstance
+  * biolink:ChemicalExposure
+  * biolink:Drug
+  * biolink:ActivityAndBehavior
+  * biolink:Environment <!--this is not in biolink-->
+  * biolink:SequenceVariant
 
 * Biolink predicate options:
-  * is_associated_with
+  * biolink:is_associated_with <!--this is not in biolink-->
 
 
 ## Knowledge Sources
