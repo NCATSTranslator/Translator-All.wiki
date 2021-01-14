@@ -4,12 +4,12 @@
 
 ## Integrated Clinical and Environmental Exposures (ICEES+) Exposures Provider
 
-* Patient data + environmental exposures data (airborne pollutant exposures, major roadway/highway exposures, socio-economic exposures, CAFO exposures, landfill exposures)
+* Patient and participant data + environmental exposures data
 * Integrated at patient- and visit-level
 * Available for years 2010 - 2019
 * Use cases:
-  * UNC Health asthma and related common respiratory disorders (UNC Health EHR data, exposures data)
-  * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, SNP data, exposures data)
+  * UNC Health asthma and related common respiratory disorders (UNC Health electronic health record [EHR] data, exposures data)
+  * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, EPR SNP data, exposures data)
   * Drug-induced liver injury cohort (DILI) (DILI Network survey data, SNP data, UNC Health EHR data and exposures data on subset) [under development]
   * Rare respiratory disorders: primary ciliary dyskenesia, cystic fibrosis, idiopathic bronchiecstasis (UNC PCD registry survey data, UNC Health EHR data, exposures data) [under development]
   * COVID-19 (UNC Health EHR data, exposures data)
@@ -21,6 +21,7 @@ Kara Fecho
 
 ## ICEES+ Open APIs
 
+* [Example queries](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
 * API KP: http://icees.renci.org:16340/apidocs
 * 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
 * One-hop KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_one_hop 
@@ -30,13 +31,37 @@ Kara Fecho
 * API Duke: https://icees.renci.org:16337/apidocs (dummy data for developing SMC algorithm)
 * Prototype ICEES+ Wireframe UI: http://robokop.renci.org:3001
 
+##Subject-predicate-object associations
+
+* Biolink node options (subject or object):
+  * disease
+  * phenotypic_feature
+  * chemical_substance
+  * chemical_exposure
+  * drug
+  * activity_or_behavior
+  * environment
+  * sequence_variant
+
+* Biolink predicate options:
+  * is_associated_with
+
+
 ## Knowledge Sources
 
-See description above.
+* UNC Health electronic health record system data
+* NIEHS EPR participant data
+* US Environmental Protection Agency airborne pollutant exposures data
+* US Department of Transportation major roadway/highway exposures data
+* US Census Bureau American Community Survey socio-economic exposures data
+* NC Department of Environmental Quality concentrated animal farming operations (CAF) exposures data
+* NC Department of Environmental Quality landfill exposures data
+* National Center for Education Statistics public school exposures data [not yet integrated]
 
 ## Source Code
 
 * [![ICEES+ KP Exposure Provider](https://img.shields.io/github/stars/NCATS-Tangerine/icees-api?label=icees-api&style=social)](https://github.com/NCATS-Tangerine/icees-api)
+* [ICEES+ UI](http://robokop.renci.org:11633/)
 * CAMP FHIR: https://github.com/NCTraCSIDSci/camp-fhir
 * FHIR-PIT: https://github.com/NCATS-Tangerine/FHIR-PIT
 * Secure Multiparty Computation: https://github.com/RENCI-NRIG/impact-smc
