@@ -6,7 +6,7 @@
 
 * Patient and participant data + environmental exposures data
 * Integrated at patient- and visit-level
-* Available for years 2010 - 2019
+* Available for years 2010 - 2020, *with exception for certain use cases*
 * Use cases:
   * UNC Health asthma and related common respiratory disorders (UNC Health electronic health record [EHR] data, exposures data)
   * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, EPR SNP data, exposures data)
