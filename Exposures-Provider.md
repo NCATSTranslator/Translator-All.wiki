@@ -4,14 +4,14 @@
 
 ## Integrated Clinical and Environmental Exposures (ICEES+) Exposures Provider
 
-* Patient and participant data + environmental exposures data
+* Patient and participant clinical/survey data + environmental exposures data
 * Integrated at patient- and visit-level
 * Available for years 2010 - 2020, *with exception for certain use cases*
 * Use cases:
   * UNC Health asthma and related common respiratory disorders (UNC Health electronic health record [EHR] data, exposures data)
   * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, EPR SNP data, exposures data)
-  * Drug-induced liver injury cohort (DILI) (DILI Network survey data, SNP data, UNC Health EHR data and exposures data on subset) [under development]
-  * Rare respiratory disorders: primary ciliary dyskenesia, cystic fibrosis, idiopathic bronchiecstasis (UNC PCD registry survey data, UNC Health EHR data, exposures data) [under development]
+  * Drug-induced liver injury cohort (DILI) (DILI Network survey data, SNP data, UNC Health EHR data and exposures data on subset) *under development*
+  * Rare respiratory disorders: primary ciliary dyskenesia, cystic fibrosis, idiopathic bronchiecstasis (UNC PCD registry survey data, UNC Health EHR data, exposures data) *under development*
   * Coronavirus infection (UNC Health EHR data, exposures data)
 
 ## Team Contact:
