@@ -45,7 +45,7 @@ Kara Fecho
   * biolink:sequence_variant
 
 * Biolink predicate options:
-  * biolink:association *to be confirmed with Biolink HELP team, may be replaced with is_associated_with or correlated_with*
+  * biolink:correlated_with
 
 ## Knowledge Sources
 
