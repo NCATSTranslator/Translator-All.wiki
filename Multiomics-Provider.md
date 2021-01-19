@@ -37,6 +37,7 @@ Gustavo Glusman (Gustavo@isbscience.org)
 ## Wellness
 * Multiomics Wellness KP
   * Smart API: https://biothings.ncats.io/multiomics_wellness_kp
+  * TRAPI: https://api.bte.ncats.io/v1/smartapi/4974ebbf2c1ae31a25a7a7b2d9e4b0d4/query
 
 ## Clinical Data
 * Clinical Risk KP
