@@ -1,6 +1,6 @@
 This page provides a big picture of the various standards developed and used in the NCATS Biomedical Data Translator project.
 
-What we mean about a **Translator API**: an API developed in the context of the Translator project, by a Knowledge Provider (KP), or an Autonomous Relay Agent (ARA). A Translator API implements Translator standards to query the exposed data, and is described using the OpenAPI specifications.
+What we mean about a **Translator API**: an API developed in the context of the Translator project, by a Knowledge Provider (KP), or an Autonomous Relay Agent (ARA). A Translator API implements Translator standards to query the exposed data, and is described using the [OpenAPI specifications](https://www.openapis.org/).
 
 ## BioLink model
 
@@ -22,7 +22,7 @@ Visit the BioLink model documentation at [https://biolink.github.io/biolink-mode
 
 Also known as "**TRAPI**", or just "Reasoner API"
 
-TRAPI defines standard operations to query a Translator API, described using the [OpenAPI specifications](https://www.openapis.org/) (in an `openapi.yml` file). The TRAPI API operations are implemented in every Translator API, and allow to query the data using the BioLink model and a standard JSON model. It returns the results using a standard JSON message. Note that Translator APIs can also implement their own operations, alongside the TRAPI operations.
+TRAPI defines standard operations to query a Translator API, described using the [OpenAPI specifications](https://www.openapis.org/) (in an YAML file). The TRAPI API operations are implemented in every Translator API, and allow to query the data using the BioLink model and a standard JSON model. It returns the results using a standard JSON message. Note that Translator APIs can also implement their own operations, alongside the TRAPI operations.
 
 See the Translator Reasoner API standard GitHub repository: [https://github.com/NCATSTranslator/ReasonerAPI](https://github.com/NCATSTranslator/ReasonerAPI)
 
