@@ -8,7 +8,7 @@ A high-level semantic model to represent biological and biomedical knowledge.
 
 All Translator data and tools comply with this model: data is annotated using BioLink concepts, and tools can use the BioLink model to query the data.
 
-The [BioLink model is defined in a YAML file](https://github.com/biolink/biolink-model/blob/master/biolink-model.yaml) using the [BioLink modelling language (biolinkml)](https://biolink.github.io/biolinkml/). From the YAML-defined model, `biolinkml` automatically generates all resources required to define the BioLink model:
+The [BioLink model is defined in a YAML file](https://github.com/biolink/biolink-model/blob/master/biolink-model.yaml) using the [BioLink modelling language (biolinkml)](https://biolink.github.io/biolinkml/). From the YAML-defined model, `biolinkml` automatically generates various resources to describe the BioLink model:
 * OWL ontology
 * ShEx shape for data validation
 * JSON-LD context
