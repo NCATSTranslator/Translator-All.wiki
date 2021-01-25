@@ -4,13 +4,13 @@
 
 Multiomics Provider extracts knowledge graphs from public datasets, ISB-internal multiple omics datasets, and clinical information from cancer, wellness and EHR datasets. We focus on gene interactions in different tissues or diseases, extend gene-gene interaction to gene-drug association as well as gene-disease associations, and derive correlations and disease risk associations from wellness data and electronic health records.
 
-# Knowledge Sources
+# Knowledge Providers
 
 * Clinical EHR Risk KP: Patient-centered outcome predictions based on electronic health records. Node types include diseases, medications, labs, vital signs, and exposures and the edge association is “potential risk factor for”.
 
-* Big GIM II: Drug Response KP, presents the associations between the mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
+* Big GIM II KP: Drug Response KP, presents the associations between the mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
 
-* Big GIM II: Tumor gene mutation KP, presents the highly frequent mutated genes in different tumor types using the TCGA datasets in ISB-CGC. It reflects the gene - disease by analyzing the mutation frequency of each association.
+* Big GIM II KP: Tumor gene mutation KP, presents the highly frequent mutated genes in different tumor types using the TCGA datasets in ISB-CGC. It reflects the gene - disease by analyzing the mutation frequency of each association.
 
 * Wellness KP: Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
@@ -21,7 +21,7 @@ Gustavo Glusman (Gustavo@isbscience.org)
 
 # Interfaces
 
-## Clinical Data
+## Clinical EHR Risk Data
 * Clinical EHR Risk KP
   * Smart API: https://biothings.ncats.io/clinical_risk_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/5076f09382b38d56a77e376416b634ca/query
