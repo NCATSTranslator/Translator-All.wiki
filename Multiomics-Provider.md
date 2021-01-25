@@ -6,7 +6,7 @@ Multiomics Provider extracts knowledge graphs from public datasets, ISB-internal
 
 # Knowledge Providers
 
-* Clinical EHR Risk KP: Patient-centered outcome predictions based on electronic health records. Node types include diseases, medications, labs, vital signs, and exposures and the edge association is “potential risk factor for”.
+* Clinical EHR Risk KP: Patient-centered outcome predictions based on electronic health records. Node types include diseases, medications, labs, vital signs, and exposures and the edge association is “potential predictive risk factor for”.
 
 * Big GIM II KP: Drug Response KP, presents the associations between the mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
 
