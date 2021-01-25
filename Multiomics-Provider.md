@@ -6,13 +6,13 @@ Multiomics Provider extracts knowledge graphs from public datasets, ISB-internal
 
 # Knowledge Sources
 
+* Clinical EHR Risk KP: Patient-centered outcome predictions based on electronic health records. Node types include diseases, medications, labs, vital signs, and exposures and the edge association is “potential risk factor for”.
+
 * Big GIM II: Drug Response KP, presents the associations between the mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
 
 * Big GIM II: Tumor gene mutation KP, presents the highly frequent mutated genes in different tumor types using the TCGA datasets in ISB-CGC. It reflects the gene - disease by analyzing the mutation frequency of each association.
 
 * Wellness KP: Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
-
-* Clinical Risk KP: Patient-centered outcome predictions based on electronic health records. Node types include diseases, medications, labs, vital signs, and exposures and the edge association is “potential risk factor for”.
 
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
@@ -20,6 +20,11 @@ Multiomics Provider extracts knowledge graphs from public datasets, ISB-internal
 Gustavo Glusman (Gustavo@isbscience.org)
 
 # Interfaces
+
+## Clinical Data
+* Clinical EHR Risk KP
+  * Smart API: https://biothings.ncats.io/clinical_risk_kp
+  * TRAPI: https://api.bte.ncats.io/v1/smartapi/5076f09382b38d56a77e376416b634ca/query
 
 ## Big GIM II (Gene Interaction Miner)
 * Big GIM II: Drug Response KP
@@ -33,11 +38,6 @@ Gustavo Glusman (Gustavo@isbscience.org)
 * Multiomics Wellness KP
   * Smart API: https://biothings.ncats.io/multiomics_wellness_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/4974ebbf2c1ae31a25a7a7b2d9e4b0d4/query
-
-## Clinical Data
-* Clinical Risk KP
-  * Smart API: https://biothings.ncats.io/clinical_risk_kp
-  * TRAPI: https://api.bte.ncats.io/v1/smartapi/5076f09382b38d56a77e376416b634ca/query
 
 ## Legacy APIs - not for use with TRAPI, but available for other KP teams
 * Big GIM I function interaction data for all pairs of genes.  Functional interaction data are available from four different sources: 1) tissue-specific gene expression correlations from healthy tissue samples (GTEx), 2) tissue-specific gene expression correlations from  cancer samples (TCGA), 3) tissue-specific probabilities of function interaction (GIANT), and 4) direct interactions (BioGRID).
