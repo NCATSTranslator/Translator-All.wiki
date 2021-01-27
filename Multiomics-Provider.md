@@ -49,7 +49,7 @@ Gustavo Glusman (Gustavo@isbscience.org)
 * Big GIM I KP
   * Smart API: https://biothings.ncats.io/biggim
 
-# Try it out! Query examples for TRAPI and Smart API
+# Try it out! Query examples
   * Link to be added
 
 # Source Code
