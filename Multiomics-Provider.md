@@ -49,6 +49,9 @@ Gustavo Glusman (Gustavo@isbscience.org)
 * Big GIM I KP
   * Smart API: https://biothings.ncats.io/biggim
 
+# Query examples
+  * Link to be added
+
 # Source Code
 
 [![DOCKET multiomics provider](https://img.shields.io/github/stars/PriceLab/DOCKET?label=DOCKET&style=social)](https://github.com/PriceLab/DOCKET) 
