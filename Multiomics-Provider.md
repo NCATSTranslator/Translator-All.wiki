@@ -2,7 +2,7 @@
 
 # Description
 
-Multiomics Provider extracts knowledge graphs from public datasets, ISB-internal multiple omics datasets, and clinical information from cancer, wellness and EHR datasets. We focus on gene interactions in different tissues or diseases, extend gene-gene interaction to gene-drug association as well as gene-disease associations, and derive correlations and disease risk associations from wellness data and electronic health records.
+The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs from public datasets, ISB-internal multiple omics datasets, and clinical information from cancer, wellness and EHR datasets. We focus on gene interactions in different tissues or diseases, extend gene-gene interaction to gene-drug association as well as gene-disease associations, and derive correlations and disease risk associations from wellness data and electronic health records.
 
 # Knowledge Providers
 
