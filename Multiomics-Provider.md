@@ -24,7 +24,7 @@ Gustavo Glusman (Gustavo@isbscience.org)
 ## Clinical EHR Risk Data
 * Clinical EHR Risk KP
   * Smart API: https://biothings.ncats.io/clinical_risk_kp
-  * TRAPI: https://api.bte.ncats.io/v1/smartapi/5076f09382b38d56a77e376416b634ca/query
+  * TRAPI: https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query
 
 ## Big GIM II (Gene Interaction Miner)
 * Big GIM II: Drug Response KP
