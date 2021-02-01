@@ -50,7 +50,7 @@ Gustavo Glusman (Gustavo@isbscience.org)
   * Smart API: https://biothings.ncats.io/biggim
 
 # Try it out! TRAPI Query examples
-  * Link to be added
+  https://docs.google.com/document/d/1ti6yOzokQ6lt4GD-fc0yGyFfRXSDQ-UG0mkn26P0ynU/edit
 
 # Source Code
 
