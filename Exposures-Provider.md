@@ -24,8 +24,8 @@ Kara Fecho
 * [Example queries](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
 * API KP: http://icees.renci.org:16340/apidocs
 * 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
-* One-hop KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_one_hop 
-* Overlay KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_overlay *under repair*
+* One-hop KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_one_hop [compliant with TRAPI 1.0]
+* Overlay KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph_overlay [compliant with TRAPI 1.0]
 * API UNC: https://icees.renci.org:16335/apidocs *dummy data for developing SMC algorithm*
 * API NIEHS: https://icees.renci.org:16336/apidocs *dummy data for developing SMC algorithm*
 * API Duke: https://icees.renci.org:16337/apidocs *dummy data for developing SMC algorithm*
