@@ -1,10 +1,10 @@
 Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translator) Architecture Documentation Wiki.
 
-The Translator Architecture itself is generally described on [Translator Architecture site](https://github.com/NCATSTranslator/TranslatorArchitecture) but here are documented all the specific components deployed by funded Translator members.
+The Translator Architecture itself is generally described on [Translator Architecture site](https://github.com/NCATSTranslator/TranslatorArchitecture) but here we document all of the specific components deployed by funded Translator teams.
 
 The Biolink Model can be found [here](https://biolink.github.io/biolink-model/)
 
-Feel free to add a page for your tools with informations such as:
+Feel free to add a page for your tools with information such as:
 * short human-readable description of the tool
 * Git repository URLs
 * links to access the available APIs
