@@ -6,6 +6,8 @@ A Molecular Data Provider translating molecular scale to systems scale through a
 
 ## Team Contact:
 
+translator@broadinstitute.org
+
 # Interfaces
 
 ## 'Transformer' Open API
@@ -14,7 +16,7 @@ https://translator.broadinstitute.org/molecular_data_provider/api
 
 ## Translator Reasoner API
 
-https://translator.broadinstitute.org/molepro_reasoner/predicates
+https://translator.broadinstitute.org/molepro/trapi/v1.0/ui/
 
 # Knowledge Sources
 
