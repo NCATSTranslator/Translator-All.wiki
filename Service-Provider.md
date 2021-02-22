@@ -9,6 +9,8 @@ Builds and deploys BioThings APIs from flat data files.
 * Integrate your API to a meta-KG using Smart API
 
 ## Team Contact:
+ * Kevin Xin
+ * Chunlei Wu
 
 # Interfaces
 
