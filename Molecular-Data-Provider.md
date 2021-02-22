@@ -2,7 +2,7 @@
 
 # Description
 
-A Molecular Data Provider translating molecular scale to systems scale through a Reasoner API.
+A Molecular Data Provider (MolePro) translating molecular scale to systems scale through a Reasoner API.
 
 ## Team Contact:
 
@@ -20,7 +20,7 @@ https://translator.broadinstitute.org/molepro/trapi/v1.0/ui/
 
 # Knowledge Sources
 
-See [Catalog of Producer Transformers](https://translator.broadinstitute.org/molecular_data_provider/transformers) (JSON formatted output).
+See [Catalog of MolePro knowledge sources](https://translator.broadinstitute.org/molecular_data_provider/transformers) (JSON formatted output).
 
 # Source Code
 
@@ -28,4 +28,4 @@ See [Catalog of Producer Transformers](https://translator.broadinstitute.org/mol
 
 # External Documentation
 
-T.B.A.
+[Additional MolePro documentation in GitGub](https://github.com/broadinstitute/molecular-data-provider)
