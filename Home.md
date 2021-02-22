@@ -28,7 +28,7 @@ Table below is a guide to current tools, please add and edit as appropriate with
 |Big GIM II Drug Response KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
 |BigGim II KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
 |BTE|[Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)||
-|CAM|[Exposure Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)||
+|Causal Activity Model (CAM) KP|[Exposure Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)||
 |CHP|[Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)||
 |Clinical EHR Risk KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
 |COHD|[Clinical Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider)||
