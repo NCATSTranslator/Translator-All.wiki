@@ -4,47 +4,43 @@
 
 A tool to curate genetic associations for complex diseases, interpret their biological effects, and make these data available to the Translator.
 
-## Team Contact:
+## Team Contact: Marc Duby, mduby@broadinstitute.org
 
 # Interfaces
 
 ## Translator Reasoner API
 
-https://translator.broadinstitute.org/genetics_data_provider
+https://translator.broadinstitute.org/genetics_provider/trapi/v1.0
 
 ### Sample query POST input
 
 ```
 {
-  "message": {
-    "query_graph": {
-      "edges": [
-        {
-          "id": "e00",
-          "source_id": "n00",
-          "target_id": "n01",
-          "type": "associated"
+    "message": {
+        "query_graph": {
+            "edges": {
+                "e00": {
+                    "subject": "n00",
+                    "object": "n01",
+                    "predicate": "biolink:gene_associated_with_condition"
+                }
+            },
+            "nodes": {
+                "n00": {
+                    "id": "NCBIGene:1803",
+                    "category": "biolink:Gene"
+                },
+                "n01": {
+                    "category": "biolink:Disease"
+                }
+            }
         }
-      ],
-      "nodes": [
-        {
-          "curie": "NCBIGene:169026",
-          "id": "n00",
-          "type": "gene"
-        },
-        {
-          "id": "n01",
-          "type": "disease"
-        }
-      ]
     }
-  }
-}
-```
+}```
 
 # Knowledge Sources
 
-T.B.A.
+Aggregated pValue calculations based on a combination of the datasets listed at https://hugeamp.org:8000/datasets.html
 
 # Source Code
 
