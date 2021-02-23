@@ -10,7 +10,7 @@ A tool to curate genetic associations for complex diseases, interpret their biol
 
 ## Translator Reasoner API
 
-[server](https://translator.broadinstitute.org/genetics_provider/trapi/v1.0)
+https://translator.broadinstitute.org/genetics_provider/trapi/v1.0
 
 ### Sample query POST input
 
@@ -36,7 +36,8 @@ A tool to curate genetic associations for complex diseases, interpret their biol
             }
         }
     }
-}```
+}
+```
 
 # Knowledge Sources
 
