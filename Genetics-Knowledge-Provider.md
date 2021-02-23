@@ -40,7 +40,8 @@ https://translator.broadinstitute.org/genetics_provider/trapi/v1.0
 
 # Knowledge Sources
 
-Aggregated pValue calculations based on a combination of the datasets listed at https://hugeamp.org:8000/datasets.html
+Aggregated pValue calculations based on a combination of the datasets listed at 
+(https://hugeamp.org:8000/datasets.html)
 
 # Source Code
 
