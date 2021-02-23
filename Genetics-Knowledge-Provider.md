@@ -10,7 +10,7 @@ A tool to curate genetic associations for complex diseases, interpret their biol
 
 ## Translator Reasoner API
 
-https://translator.broadinstitute.org/genetics_provider/trapi/v1.0
+[server](https://translator.broadinstitute.org/genetics_provider/trapi/v1.0)
 
 ### Sample query POST input
 
@@ -40,7 +40,8 @@ https://translator.broadinstitute.org/genetics_provider/trapi/v1.0
 
 # Knowledge Sources
 
-Aggregated pValue calculations based on a combination of the [datasets listed](https://hugeamp.org:8000/datasets.html)
+Aggregated pValue calculations based on a combination of the 
+[datasets listed](https://hugeamp.org:8000/datasets.html)
 
 # Source Code
 
