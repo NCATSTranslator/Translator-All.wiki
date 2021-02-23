@@ -46,4 +46,4 @@ Aggregated pValue calculations based on a combination of the
 
 # Source Code
 
-[![Genetic Knowledge Provider](https://img.shields.io/github/stars/broadinstitute/genetics-kp-dev?label=genetics-kp-dev&style=social)](https://github.com/broadinstitute/genetics-kp-dev)
+https://github.com/broadinstitute/genetics-kp-dev
