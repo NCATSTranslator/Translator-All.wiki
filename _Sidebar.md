@@ -7,10 +7,6 @@
 * [Multiomics Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Multiomics-Provider)
 * [Text Mining Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Text-Mining-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
-* [CAM KP](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/CAM-KP)
-* [Automat](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Automat)
-* [SRI Shared Knowledge Graphs](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/SRI-Shared-Knowledge-Graphs)
-* [SRI Ontology Service](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/SRI-Ontology-Service)
 
 #### Autonomous Relay Agent (ARA)
 * [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent)
@@ -25,8 +21,3 @@
 
 #### Standards and Reference Implementation (SRI)
 * [SRI](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI))
-
-#### Utilities
-* [Node Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Node-Normalizer)
-* [Edge Normalizer](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Edge-Normalizer)
-* [Plater](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Plater)
