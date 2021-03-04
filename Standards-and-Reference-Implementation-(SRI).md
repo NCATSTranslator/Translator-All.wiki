@@ -5,8 +5,9 @@
 Services to explore and validate implementations against the Translator standards.
 
 ## Team Contact:
+Melissa Haendel, Chris Bizon, Chris Mungall, Patrick Wang, Harold Solbrig, Nomi Harris, Deepak Unni, Sierra Moxon, Matt Brush, Tom Conlin, Tursynay Issabekova, Kent Shefchek, Anne Thessen, Richard Bruskiewich, Stan Ahalt, Jim Balhoff, Steven Cox, Kara Fecho, Jeremy Zollars. 
 
-## Tools
+## SRI Supported Tools
 
 ### NodeNormalization Service
 
@@ -44,13 +45,10 @@ Services to explore and validate implementations against the Translator standard
 * [BLCompliance Jupyter Notebook](https://github.com/TranslatorIIPrototypes/BLComplianceService/blob/master/documentation/BLCompliance.ipynb) for documentation
 
 ### TRAPI conversion
-
-[Reasoner Converter](https://github.com/TranslatorSRI/reasoner-converter)
+* [Reasoner Converter](https://github.com/TranslatorSRI/reasoner-converter)
 
 ### Plater
-
-[Plater](https://github.com/TranslatorSRI/Plater)
+* [Plater](https://github.com/TranslatorSRI/Plater)
 
 ### Pydantic Models
-
-[Reasoner Pydantic](https://github.com/TranslatorSRI/reasoner-pydantic)
+* [Reasoner Pydantic](https://github.com/TranslatorSRI/reasoner-pydantic)
