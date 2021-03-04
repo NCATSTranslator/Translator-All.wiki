@@ -1,3 +1,4 @@
+<!--Please do not edit, we have KP, ARA, ARS, SRI teams listed for quick access. If you need to list tool or service, refer to the wiki home page.-->
 #### Knowledge Providers (KP)
 * [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
 * [Connections Hypothesis Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Connections-Hypothesis-Provider)
