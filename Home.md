@@ -7,8 +7,8 @@ The Biolink Model can be found [here](https://biolink.github.io/biolink-model/)
 Please add/update a page for your team and your tools with information and instructions specified in the templates below. 
 
 ### Start with this [wiki](https://github.com/NCATSTranslator/Translator-All/wiki/Home) home page:
-* Ensure your tools are listed on the front page table (see below)
-* Ensure there is a wiki page for your teams and tools and it is linked to the table of tools on the front page
+* Ensure your tools are listed on the front page tools and services list (see below)
+* Ensure there is a wiki page for your teams and tools and it is linked to the list of tools on the front page
 * Use the three templates (below) to provide/update your team and tool page details.  
 
 ### For team pages, see [this template](https://github.com/NCATSTranslator/Translator-All/wiki/Team-Introduction-Template) for providing details about your team. 
@@ -20,38 +20,37 @@ Each ARA tool must have its own wiki page. The page provides a description of th
 ### For KP (tool) pages, see [this template](https://github.com/NCATSTranslator/Translator-All/wiki/KP-Tool-Template). 
 Each KP tool must have its own wiki page. The page provides a description of the tool, what it is for, how to use it, technical guidelines, etc. 
 
-## Tools
-Table below is a **guide to current tools**, please add and edit as appropriate with more details and information. 
+## Tools & Services
+List below is a **guide to current tools**, please add and edit as appropriate with more details and information. 
+Include Tool or Service name - the team that provides the tool or the service. Please link to the tool or the service page for ease of access. 
 
-|Tool|Team|Description|
-|--|--|--|
-|(Im)Prove Agent|[(im)Proving Agent](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent)||
-|Aragorn|[Ranking Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)||
-|ARAX|[Expander Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)||
-|ARS|[Link Brokers](https://github.com/NCATSTranslator/Translator-All/wiki/Autonomous-Relay-System-(ARS))||
-|Automate|[Ranking Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)||
-|Big GIM II Drug Response KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
-|BigGim II KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
-|BTE|[Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)||
-|Causal Activity Model (CAM) KP|[Exposure Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)||
-|CHP|[Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)||
-|Clinical EHR Risk KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
-|COHD|[Clinical Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider)||
-|Docket|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
-|Genetics|[Genetics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)||
-|ICEES+|[Exposure Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)||
-|KG2|[Expander Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)||
-|MolePro|[Molecular Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider)||
-|Ontology Concept Cooccurrence KG|[Text Mining Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider)||
-|Ontology Service|[SRI](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI))||
-|OpenPredict|[Clinical Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider)||
-|Personal Knowledge Collaboratory|[Clinical Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider)||
-|PFOCR|[Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)||
-|Shared Knowledge Graphs|[SRI](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI))||
-|SmartAPI|[Service Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Service-Provider)||
-|SPOKE|[(im)Proving Agent](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent)||
-|Targeted Text-Mined Association KG|[Text Mining Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider)||
-|TCGA Mutation Frequency KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
-|Unsecret Agent|[Unsecret Agent](https://github.com/NCATSTranslator/Translator-All/wiki/UnSecret-Agent)||
-|Wellness KP|[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)||
-|xARA|[Explantory Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Explanatory-Agent)||
+* [Aragorn](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent) - Ranking Agent
+* ARAX - Expander Agent
+* ARS - Link Brokers
+* [Automat](https://github.com/NCATSTranslator/Translator-All/wiki/Automat) - Ranking Agent
+* Big GIM II Drug Response KP - Multiomics Provider
+* BigGim II KP - Multiomics Provider
+* BTE - Exploring Agent
+* [(CAM) Causal Activity Model](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP) KP - Exposure Provider
+* CHP - Connections Hypothesis Provider
+* Clinical EHR Risk KP - Multiomics Provider
+* COHD - Clinical Data Provider
+* Docket - Multiomics Provider
+* Genetics - Genetics Provider
+* ICEES+ - Exposure Provider
+* [(Im)Prove Agent](https://github.com/suihuanglab/improving-agent) - (im)Proving Agent
+* KG2 - Expander Agent
+* MolePro - Molecular Data Provider
+* Ontology Concept Cooccurrence KG - Text Mining Provider
+* [Ontology Service](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service) - SRI
+* OpenPredict - Clinical Data Provider
+* Personal Knowledge Collaboratory - Clinical Data Provider
+* PFOCR - Exploring Agent
+* [Shared Knowledge Graphs](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs) - SRI 
+* SmartAPI - Service Provider
+* [SPOKE](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent) - (im)Proving Agent
+* Targeted Text-Mined Association KG - Text Mining Provider
+* TCGA Mutation Frequency KP - Multiomics Provider
+* Unsecret Agent - Unsecret Agent
+* Wellness KP - Multiomics Provider
+* xARA - Explantory Agent
