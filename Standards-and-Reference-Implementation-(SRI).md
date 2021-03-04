@@ -52,3 +52,9 @@ Melissa Haendel, Chris Bizon, Chris Mungall, Patrick Wang, Harold Solbrig, Nomi 
 
 ### Pydantic Models
 * [Reasoner Pydantic](https://github.com/TranslatorSRI/reasoner-pydantic)
+
+### SRI Services
+* [SRI Ontology Services](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service)
+
+### SRI Knowledge Graphs
+* [Semantic Medline Databases KGX KG (June 2020 release)](https://github.com/NCATSTranslator/semmeddb-biolink-kg)
