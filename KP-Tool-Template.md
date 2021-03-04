@@ -22,7 +22,7 @@ Each software component has a standard, permissive software license and is docum
 
 **XXX Provider Tool Description** - (include a few sentences describing your tool, a high level explanation what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below.
 
-_TIARA is KP created/supported/maintained by a Web Service Provider. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki/KP-Template) to view the Web Services Provider page._
+_TIARA is KP created/supported/maintained by a XXX Provider. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki/KP-Template) to view the XXX Provider page._
 _TIARA is a 3-tiered crown worn by the pope, a decorative jeweled or flowered headband or semicircle for formal wear by women._
 
 * _Technical User Guide to TIARA - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)_
