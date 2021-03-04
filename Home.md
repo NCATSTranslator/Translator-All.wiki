@@ -17,7 +17,7 @@ Please add/update a page for your team and your tools with information and instr
 ### For ARA (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARA-Template). 
 Each ARA tool must have its own wiki page. The page provides a description of the tool, what it is for, how to use it, technical guidelines, etc. 
 
-### For KP (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/KP-Template). 
+### For KP (tool) pages, see [this template](https://github.com/NCATSTranslator/Translator-All/wiki/KP-Tool-Template). 
 Each KP tool must have its own wiki page. The page provides a description of the tool, what it is for, how to use it, technical guidelines, etc. 
 
 ## Tools
