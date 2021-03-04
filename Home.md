@@ -1,22 +1,27 @@
-Welcome to the [NCATS Biomedical Data Translator](https://ncats.nih.gov/translator) Architecture Documentation Wiki. This wiki will be used as a central location for Translator tools.
+# Overview
+Welcome to the **[NCATS Biomedical Data Translator](https://ncats.nih.gov/translator) teams and tools documentation** wiki. 
 
-The Translator Architecture itself is generally described on [Translator Architecture site](https://github.com/NCATSTranslator/TranslatorArchitecture) but here we document all of the specific components deployed by funded Translator teams.
-
+This wiki will be used as a central location for Translator tools. The Translator Architecture itself is generally described on [Translator Architecture site](https://github.com/NCATSTranslator/TranslatorArchitecture) but here we document all of the specific components deployed by funded Translator teams. 
 The Biolink Model can be found [here](https://biolink.github.io/biolink-model/)
 
-Please add a page for your tools with information such as:
-* short human-readable description of the tool
-* Git repository URLs
-* links to access the available APIs
-* documentation how to deploy the tool
+Please add/update a page for your team and your tools with information and instructions specified in the templates below. 
 
-For team pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Team-Template).
+### Start with this [wiki](https://github.com/NCATSTranslator/Translator-All/wiki/Home) home page:
+* Ensure your tools are listed on the front page table (see below)
+* Ensure there is a wiki page for your teams and tools and it is linked to the table of tools on the front page
+* Use the three templates (below) to provide/update your team and tool page details.  
 
-For ARA (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARA-Template).
+### For team pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Team-Template) for providing details about your team. 
+* e.g. ARA would use this template to provide details about what the team does, list the tools this team created/supports/maintains. KPs the ARA accesses. 
+* e.g. KP would provide the similar items as ARA (see above), and Knowledge Sources that the KP accesses. 
+### For ARA (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARA-Template). 
+Each ARA tool must have its own wiki page. The page provides a description of the tool, what it is for, how to use it, technical guidelines, etc. 
 
-For KP (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/KP-Template).
+### For KP (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/KP-Template). 
+Each KP tool must have its own wiki page. The page provides a description of the tool, what it is for, how to use it, technical guidelines, etc. 
 
-Table below is a guide to current tools, please add and edit as appropriate with more details and information. 
+## Tools
+Table below is a **guide to current tools**, please add and edit as appropriate with more details and information. 
 
 |Tool|Team|Description|
 |--|--|--|
