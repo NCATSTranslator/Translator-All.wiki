@@ -11,7 +11,7 @@ Please add/update a page for your team and your tools with information and instr
 * Ensure there is a wiki page for your teams and tools and it is linked to the table of tools on the front page
 * Use the three templates (below) to provide/update your team and tool page details.  
 
-### For team pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Team-Template) for providing details about your team. 
+### For team pages, see [this template](https://github.com/NCATSTranslator/Translator-All/wiki/Team-Introduction-Template) for providing details about your team. 
 * e.g. ARA would use this template to provide details about what the team does, list the tools this team created/supports/maintains. KPs the ARA accesses. 
 * e.g. KP would provide the similar items as ARA (see above), and Knowledge Sources that the KP accesses. 
 ### For ARA (tool) pages, see [this template](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARA-Template). 
