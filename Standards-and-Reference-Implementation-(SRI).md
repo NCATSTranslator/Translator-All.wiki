@@ -5,7 +5,9 @@
 Services to explore and validate implementations against the Translator standards.
 
 ## Team Contact:
-Melissa Haendel, Chris Bizon, Chris Mungall, Patrick Wang, Harold Solbrig, Nomi Harris, Deepak Unni, Sierra Moxon, Matt Brush, Tom Conlin, Tursynay Issabekova, Kent Shefchek, Anne Thessen, Richard Bruskiewich, Stan Ahalt, Jim Balhoff, Steven Cox, Kara Fecho, Jeremy Zollars. 
+PIs - Melissa Haendel, Chris Bizon, Chris Mungall.
+ 
+Patrick Wang, Harold Solbrig, Nomi Harris, Deepak Unni, Sierra Moxon, Matt Brush, Tom Conlin, Tursynay Issabekova, Kent Shefchek, Anne Thessen, Richard Bruskiewich, Stan Ahalt, Jim Balhoff, Steven Cox, Kara Fecho, Jeremy Zollars. 
 
 ## SRI Supported Tools
 
