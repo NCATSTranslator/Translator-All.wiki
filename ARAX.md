@@ -1,0 +1,3 @@
+* Please use this template: https://github.com/NCATSTranslator/Translator-All/wiki/ARA-Template
+* Add a link to this page in the wiki home page: https://github.com/NCATSTranslator/Translator-All/wiki
+* Add a link to this page in the Team page under tools section as specified in this template: https://github.com/NCATSTranslator/Translator-All/wiki/Team-Introduction-Template, https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent
