@@ -37,7 +37,7 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * [MyChem.info](https://mychem.info) - Service Provider
 * [MyDisease.info](https://mydisease.info) - Service Provider
 * [Other hosted BioThings KPs](https://biothings.ncats.io) - Service Provider
-* BTE - Exploring Agent
+* [BioThings Explorer (BTE)](https://biothings.io/explorer/) - Exploring Agent
 * [(CAM) Causal Activity Model](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP) KP - Exposure Provider
 * CHP - Connections Hypothesis Provider
 * Clinical EHR Risk KP - Multiomics Provider
