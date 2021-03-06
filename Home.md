@@ -30,6 +30,13 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * [Automat](https://github.com/NCATSTranslator/Translator-All/wiki/Automat) - Ranking Agent
 * Big GIM II Drug Response KP - Multiomics Provider
 * BigGim II KP - Multiomics Provider
+* [SmartAPI](https://smart-api.info) - Service Provider
+* [BioThings SDK](https://biothings.io) - Service Provider
+* [MyGene.info](https://mygene.info) - Service Provider
+* [MyVariant.info](https://myvariant.info) - Service Provider
+* [MyChem.info](https://mychem.info) - Service Provider
+* [MyDisease.info](https://mydisease.info) - Service Provider
+* [Other hosted BioThings KPs](https://biothings.ncats.io) - Service Provider
 * BTE - Exploring Agent
 * [(CAM) Causal Activity Model](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP) KP - Exposure Provider
 * CHP - Connections Hypothesis Provider
@@ -47,7 +54,6 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * Personal Knowledge Collaboratory - Clinical Data Provider
 * PFOCR - Exploring Agent
 * [Shared Knowledge Graphs](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs) - SRI 
-* SmartAPI - Service Provider
 * [SPOKE](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent) - (im)Proving Agent
 * Targeted Text-Mined Association KG - Text Mining Provider
 * TCGA Mutation Frequency KP - Multiomics Provider
