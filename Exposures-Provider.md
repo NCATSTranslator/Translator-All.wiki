@@ -6,7 +6,7 @@
 
 * Patient and participant clinical/survey data + environmental exposures data
 * Integrated at patient- and visit-level
-* Available for years 2010 - 2020, *with exception for certain use cases*
+* Available for years 2010 - 2019, *with exception for certain use cases*
 * Use cases:
   * UNC Health asthma and related common respiratory disorders (UNC Health electronic health record [EHR] data, exposures data)
   * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, EPR SNP data, exposures data)
@@ -22,7 +22,7 @@ Kara Fecho
 ## ICEES+ Open APIs
 
 * [Example queries](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
-* API KP: http://icees.renci.org:16340/apidocs
+* API KP: http://icees.renci.org:16340/apidocs [compliant with TRAPI 1.0]
 * 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
 * One-hop KG API: https://icees.renci.org:16340/apidocs#/reasoner/knowledge_graph_one_hop_query_post [compliant with TRAPI 1.0]
 * Overlay KG API: https://icees.renci.org:16340/apidocs#/default/knowledge_graph_overlay_knowledge_graph_overlay_post [compliant with TRAPI 1.0]
