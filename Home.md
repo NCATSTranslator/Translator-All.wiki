@@ -41,7 +41,7 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * [(CAM) Causal Activity Model](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP) KP - Exposure Provider
 * CHP - Connections Hypothesis Provider
 * Clinical EHR Risk KP - Multiomics Provider
-* COHD - Clinical Data Provider
+* [COHD](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider) - Clinical Data Provider
 * Docket - Multiomics Provider
 * Genetics - Genetics Provider
 * ICEES+ - Exposure Provider
@@ -50,8 +50,8 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * MolePro - Molecular Data Provider
 * Ontology Concept Cooccurrence KG - Text Mining Provider
 * [Ontology Service](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service) - SRI
-* OpenPredict - Clinical Data Provider
-* Personal Knowledge Collaboratory - Clinical Data Provider
+* [OpenPredict](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider) - Clinical Data Provider
+* [Personal Knowledge Collaboratory](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider) - Clinical Data Provider
 * PFOCR - Exploring Agent
 * [Shared Knowledge Graphs](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs) - SRI 
 * [SPOKE](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent) - (im)Proving Agent
