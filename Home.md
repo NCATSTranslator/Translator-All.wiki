@@ -28,8 +28,8 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * ARAX - Expander Agent
 * ARS - Link Brokers
 * [Automat](https://github.com/NCATSTranslator/Translator-All/wiki/Automat) - Ranking Agent
-* Big GIM II Drug Response KP - Multiomics Provider
-* BigGim II KP - Multiomics Provider
+* [Big GIM II Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider#big-gim-ii-gene-interaction-miner) - Multiomics Provider
+* [BigGim II TCGA Mutation Frequency KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider#big-gim-ii-gene-interaction-miner) - Multiomics Provider
 * [SmartAPI](https://smart-api.info) - Service Provider
 * [BioThings SDK](https://biothings.io) - Service Provider
 * [MyGene.info](https://mygene.info) - Service Provider
@@ -40,9 +40,9 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * [BioThings Explorer (BTE)](https://biothings.io/explorer/) - Exploring Agent
 * [(CAM) Causal Activity Model](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP) KP - Exposure Provider
 * CHP - Connections Hypothesis Provider
-* Clinical EHR Risk KP - Multiomics Provider
+* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider#clinical-ehr-risk-data) - Multiomics Provider
 * [COHD](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider) - Clinical Data Provider
-* Docket - Multiomics Provider
+* [Docket](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider#source-code) - Multiomics Provider
 * Genetics - Genetics Provider
 * ICEES+ - Exposure Provider
 * [(Im)Prove Agent](https://github.com/suihuanglab/improving-agent) - (im)Proving Agent
@@ -56,7 +56,6 @@ Include Tool or Service name - the team that provides the tool or the service. P
 * [Shared Knowledge Graphs](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs) - SRI 
 * [SPOKE](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent) - (im)Proving Agent
 * Targeted Text-Mined Association KG - Text Mining Provider
-* TCGA Mutation Frequency KP - Multiomics Provider
 * Unsecret Agent - Unsecret Agent
-* Wellness KP - Multiomics Provider
+* [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider#wellness) - Multiomics Provider
 * xARA - Explantory Agent
