@@ -1,0 +1,1 @@
+Ranking Agent, please provide text for the tool using the ARA tool page template provided on the home page of the wiki
