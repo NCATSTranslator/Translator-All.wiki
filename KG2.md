@@ -1,1 +1,1 @@
-ARA, please provide text
+ARA, please provide text from this doc: https://github.com/RTXteam/RTX/#rtx-kg2 by following the ARA tool template on the homepage of this wiki
