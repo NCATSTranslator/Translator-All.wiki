@@ -15,6 +15,6 @@ The Clinical Data Provider team provides access to clinical associations mined f
 
 **Team Tools**
 
-* [Columbia Open Health Data (COHD)](/Clinical-Data-Providers/COHD-KP) - Clinical associations mined from observational EHR data
-* [OpenPredict](/Clinical-Data-Providers/OpenPredict-KP) - Query a pre-computed set of drug-disease pair predicted from graphs embeddings, such as embeddings generated from COHD.
-* [Knowledge Collaboratory](/Clinical-Data-Providers/Knowledge-Collaboratory-KP) - Publish and query Translator compliant claims, such as clinical drug indications and off-label drug uses
+* [Columbia Open Health Data (COHD)](https://github.com/NCATSTranslator/Translator-All/wiki/COHD-KP) - Clinical associations mined from observational EHR data
+* [OpenPredict](https://github.com/NCATSTranslator/Translator-All/wiki/OpenPredict-KP) - Query a pre-computed set of drug-disease pair predicted from graphs embeddings, such as embeddings generated from COHD.
+* [Knowledge Collaboratory](https://github.com/NCATSTranslator/Translator-All/wiki/Knowledge-Collaboratory-KP) - Publish and query Translator compliant claims, such as clinical drug indications and off-label drug uses
