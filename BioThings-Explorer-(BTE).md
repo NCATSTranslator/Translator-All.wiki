@@ -1,0 +1,1 @@
+Provide a tool details using the ARA tool page template provided on the home page of the wiki
