@@ -13,7 +13,7 @@ The ARS:​
 * Decides which ARAs to invoke​
 * Ranks and scores answers as being most correct/relevant to the user's query​
 
-## Team Contact:
+## Team Contact:  Mark Williams
 
 # Interface
 
