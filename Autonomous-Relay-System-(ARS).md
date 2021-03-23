@@ -66,6 +66,7 @@ The ARAX web interface can also be used to consult the result of your query:
 3. Copy the run ID previously obtained in the text box
 4. Click on **`Load`** to see the detailed results of your query
 
+You can also directly access your query result by providing the run ID with the `id=` URL param: https://arax.ncats.io/?source=ARS&id=YOUR_RUN_ID
 
 # External Documentation
 
