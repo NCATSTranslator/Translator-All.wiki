@@ -47,7 +47,25 @@ curl -X POST "https://ars.transltr.io/ars/api/submit" -H  "accept: application/j
 }"
 ```
 
+The ARS should return your query run ID:
+
+```json
+{
+  "model": "tr_ars.message",
+  "pk": "81a75d1d-1223-4456-8927-734ad6b600fc",
+  "...": ["..."]
+}
+```
+
 Results of the query can be found in the ARS messages: https://ars.transltr.io/ars/api/messages
+
+The ARAX web interface can also be used to consult the result of your query: 
+
+1. Go to https://arax.ncats.io
+2. Go to the **`<id>`** tab (in **Query**)
+3. Copy the run ID previously obtained in the text box
+4. Click on **`Load`** to see the detailed results of your query
+
 
 # External Documentation
 
