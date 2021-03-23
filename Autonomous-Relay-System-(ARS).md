@@ -51,8 +51,9 @@ Results of the query can be found in the ARS messages: https://ars.transltr.io/a
 
 # External Documentation
 
-Documentation pages for the Autonomous Relay System (ARS) can be found here:
+* Documentation pages for the Autonomous Relay System (ARS) can be found here:
 https://github.com/NCATSTranslator/Relay
+* Walk-through to query the ARS and retrieve results using the ARAX web interface: https://docs.google.com/document/d/1_a4gE_lY-2oZTrdFMtaZ_pxqNgd-x_1ZYI7hRGfFjng/edit
 
 # Translator Components Registered with ARS
 - ARAGORN/STRIDER (Ranking Agent)
