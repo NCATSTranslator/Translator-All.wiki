@@ -20,6 +20,35 @@ Mark Williams
 
 Access the public deployment at https://ars.transltr.io
 
+Example query to submit a query to the ARS at https://ars.transltr.io/ars/api/submit:
+
+```
+curl -X POST "https://ars.transltr.io/ars/api/submit" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{
+  \"message\": {
+    \"query_graph\": {
+      \"edges\": {
+        \"e01\": {
+          \"subject\": \"n0\",
+          \"predicate\": \"biolink:treats\",
+          \"object\": \"n1\"
+        }
+      },
+      \"nodes\": {
+        \"n0\": {
+          \"category\": \"biolink:Drug\",
+          \"id\": \"DRUGBANK:DB00394\"
+        },
+        \"n1\": {
+          \"category\": \"biolink:Disease\"
+        }
+      }
+    }
+  }
+}"
+```
+
+Results of the query can be found in the ARS messages: https://ars.transltr.io/ars/api/messages
+
 # External Documentation
 
 Documentation pages for the Autonomous Relay System (ARS) can be found here:
