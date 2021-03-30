@@ -27,74 +27,22 @@ Include Tool or Service name - the team that provides the tool or the service. P
 ### [Link Brokers](https://github.com/NCATSTranslator/Translator-All/wiki/Autonomous-Relay-System-(ARS))
 * [ARS](https://github.com/NCATSTranslator/Translator-All/wiki/Autonomous-Relay-System-(ARS))
 
-### [Expander Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)
-* [ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/ARAX)
-* [KG2](https://github.com/NCATSTranslator/Translator-All/wiki/KG2)
+### ARAs
+|**[Expander Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)**|**[Explantory Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Explanatory-Agent)**|**[Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)**|**[(im)Proving Agent](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent)**|**[Ranking Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)**|**[Unsecret Agent](https://github.com/NCATSTranslator/Translator-All/wiki/UnSecret-Agent)**|
+|:------------|:------------|:-------------|:-----------|:----------|:-----------|
+|<ul><li>[ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/ARAX)</li><li>[KG2](https://github.com/NCATSTranslator/Translator-All/wiki/KG2)</li></ul>|<ul><li>[xARA](https://github.com/NCATSTranslator/Translator-All/wiki/Explanatory-Agent)</li></ul>|<ul><li>[BioThings Explorer (BTE)](https://github.com/NCATSTranslator/Translator-All/wiki/BioThings-Explorer-(BTE))</li><li>[Pathway Figure OCR (PFOCR)](https://github.com/NCATSTranslator/Translator-All/wiki/Pathway-Figure-OCR-(PFOCR))</li></ul>|<ul><li>[SPOKE](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent)</li></ul>|<ul><li>[Aragorn](https://github.com/NCATSTranslator/Translator-All/wiki/ARAGORN)</li><li>[Automat](https://github.com/NCATSTranslator/Translator-All/wiki/Automat)</li></ul>|<ul><li>[Unsecret Agent](https://github.com/NCATSTranslator/Translator-All/wiki/UnSecret-Agent)</li></ul>|
 
-### [Explantory Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Explanatory-Agent)
-* [xARA](https://github.com/NCATSTranslator/Translator-All/wiki/Explanatory-Agent)
 
-### [Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)
-* [BioThings Explorer (BTE)](https://github.com/NCATSTranslator/Translator-All/wiki/BioThings-Explorer-(BTE))
-* [Pathway Figure OCR (PFOCR)](https://github.com/NCATSTranslator/Translator-All/wiki/Pathway-Figure-OCR-(PFOCR))
+### KPs
+|**[Clinical Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider)**|**[Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)**|**[Exposure Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)**|**[Genetics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)**|
+|:-------------------------|:-----------------------|:----------------------------|:----------------------------|
+|<ul><li>[COHD](https://github.com/NCATSTranslator/Translator-All/wiki/COHD-KP)</li><li>[OpenPredict](https://github.com/NCATSTranslator/Translator-All/wiki/OpenPredict-KP)</li><li>[Personal Knowledge Collaboratory](https://github.com/NCATSTranslator/Translator-All/wiki/Knowledge-Collaboratory-KP)</li></ul>|<ul><li>[Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)</li><li>[CHP](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)</li></ul>|<ul><li>[Causal Activity Model (CAM) KP](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP)</li><li>[ICEES+](https://github.com/NCATSTranslator/Translator-All/wiki/ICEES--Exposure-Provider)</li></ul>|<ul><li>[Genetics](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)</li></ul>|
 
-### [(im)Proving Agent](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent)
-* [SPOKE](https://github.com/NCATSTranslator/Translator-All/wiki/imProving-Agent)
+|**[Molecular Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider)**|**[Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)**|**[Service Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Service-Provider)**|**[Text Mining Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider)**|
+|:---|:---|:---|:---|
+|<ul><li>[MolePro](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider)</li></ul>|<ul><li>[Big GIM II Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)</li><li>[BigGim II KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II-(Gene-Interaction-Miner))</li><li>[Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-EHR-Risk-KP)</li><li>[Docket](https://github.com/NCATSTranslator/Translator-All/wiki/Docket)</li><li>[Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP)</li></ul>|<ul><li>[BioThings SDK](https://github.com/NCATSTranslator/Translator-All/wiki/BioThings-SDK)</li><li>[MyChem.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyChem.info)</li><li>[MyDisease.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyDisease.info)</li><li>[MyGene.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyGene.info)</li><li>[MyVariant.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyVariant.info)</li><li>[Other hosted BioThings KPs](https://github.com/NCATSTranslator/Translator-All/wiki/Other-hosted-BioThings-KPs)</li><li>[SmartAPI](https://github.com/NCATSTranslator/Translator-All/wiki/Smart-API)</li></ul>|<ul><li>[Ontology Concept Cooccurrence KG](https://github.com/NCATSTranslator/Translator-All/wiki/Ontology-Concept-Cooccurrence-KG)</li><li>[Targeted Text-Mined Association KG](https://github.com/NCATSTranslator/Translator-All/wiki/Targeted-Text-Mined-Association-KG)</li></ul>|
 
-### [Ranking Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)
-* [Aragorn](https://github.com/NCATSTranslator/Translator-All/wiki/ARAGORN)
-* [Automat](https://github.com/NCATSTranslator/Translator-All/wiki/Automat)
-
-### [Unsecret Agent](https://github.com/NCATSTranslator/Translator-All/wiki/UnSecret-Agent)
-* [Unsecret Agent](https://github.com/NCATSTranslator/Translator-All/wiki/UnSecret-Agent)
-
-### [Clinical Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Data-Provider)
-* [COHD](https://github.com/NCATSTranslator/Translator-All/wiki/COHD-KP)
-* [OpenPredict](https://github.com/NCATSTranslator/Translator-All/wiki/OpenPredict-KP)
-* [Personal Knowledge Collaboratory](https://github.com/NCATSTranslator/Translator-All/wiki/Knowledge-Collaboratory-KP)
-
-### [Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
-* [CHP](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
-
-### [Exposure Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)
-* [Causal Activity Model (CAM) KP](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP)
-* [ICEES+](https://github.com/NCATSTranslator/Translator-All/wiki/ICEES--Exposure-Provider)
-
-### [Genetics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
-* [Genetics](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
-
-### [Molecular Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider)
-* [MolePro](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider)
-
-### [Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)
-* [Big GIM II Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)
-* [BigGim II KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II-(Gene-Interaction-Miner))
-* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-EHR-Risk-KP)
-* [Docket](https://github.com/NCATSTranslator/Translator-All/wiki/Docket)
-* [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP)
-
-### [Service Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Service-Provider)
-* [BioThings SDK](https://github.com/NCATSTranslator/Translator-All/wiki/BioThings-SDK)
-* [MyChem.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyChem.info)
-* [MyDisease.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyDisease.info)
-* [MyGene.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyGene.info)
-* [MyVariant.info](https://github.com/NCATSTranslator/Translator-All/wiki/MyVariant.info)
-* [Other hosted BioThings KPs](https://github.com/NCATSTranslator/Translator-All/wiki/Other-hosted-BioThings-KPs)
-* [SmartAPI](https://github.com/NCATSTranslator/Translator-All/wiki/Smart-API)
-
-### [Text Mining Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider)
-* [Ontology Concept Cooccurrence KG](https://github.com/NCATSTranslator/Translator-All/wiki/Ontology-Concept-Cooccurrence-KG)
-* [Targeted Text-Mined Association KG](https://github.com/NCATSTranslator/Translator-All/wiki/Targeted-Text-Mined-Association-KG)
-
-### [SRI](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI))
-* [Biolink Compliance](https://github.com/NCATSTranslator/Translator-All/wiki/Biolink-Compliance)
-* [Biolink Model Lookup Service](https://github.com/NCATSTranslator/Translator-All/wiki/Biolink-Lookup-Service)
-* [Edge Normalizer](https://github.com/NCATSTranslator/Translator-All/wiki/Edge-Normalizer)
-* [KGE Registry/Archive](https://github.com/NCATSTranslator/Translator-All/wiki/KGE-Registry-Archive)
-* [Name Resolution Service](https://github.com/NCATSTranslator/Translator-All/wiki/Name-Resolution-Service)
-* [Node Normalizer](https://github.com/NCATSTranslator/Translator-All/wiki/Node-Normalizer)
-* [Ontology Service](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service)
-* [Plater](https://github.com/NCATSTranslator/Translator-All/wiki/Plater)
-* [Pydantic Models](https://github.com/NCATSTranslator/Translator-All/wiki/Pydantic-Models)
-* [Shared Knowledge Graphs](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs)
-* [TRAPI Conversion](https://github.com/NCATSTranslator/Translator-All/wiki/TRAPI-Conversion)
+### SRI
+|**[SRI](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI))**||
+|:---|:---|
+|<ul><li>[Biolink Compliance](https://github.com/NCATSTranslator/Translator-All/wiki/Biolink-Compliance)</li><li>[Biolink Model Lookup Service](https://github.com/NCATSTranslator/Translator-All/wiki/Biolink-Lookup-Service)</li><li>[Edge Normalizer](https://github.com/NCATSTranslator/Translator-All/wiki/Edge-Normalizer)</li><li>[KGE Registry/Archive](https://github.com/NCATSTranslator/Translator-All/wiki/KGE-Registry-Archive)</li><li>[Name Resolution Service](https://github.com/NCATSTranslator/Translator-All/wiki/Name-Resolution-Service)</li><li>[Node Normalizer](https://github.com/NCATSTranslator/Translator-All/wiki/Node-Normalizer)</li></ul>|<ul><li>[Ontology Service](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service)</li><li>[Plater](https://github.com/NCATSTranslator/Translator-All/wiki/Plater)</li><li>[Pydantic Models](https://github.com/NCATSTranslator/Translator-All/wiki/Pydantic-Models)</li><li>[Shared Knowledge Graphs](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs)</li><li>[TRAPI Conversion](https://github.com/NCATSTranslator/Translator-All/wiki/TRAPI-Conversion)</li></ul>|
