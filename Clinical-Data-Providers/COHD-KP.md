@@ -5,7 +5,7 @@
 - [Columbia Open Health Data (COHD)](http://cohd.io)
   - Clinical associations mined from observational EHR data
   - Conditions, drugs, procedures, gender, race, ethnicity
-  - EHR prevalence and Co-occurrence count
+  - EHR prevalence and co-occurrence count
   - Associations calculated from EHR prevalence and co-occurrence count
   - Privacy protection measures
 - [COHD for COVID-19 Research (COHD-COVID)](http://covid.cohd.io)
