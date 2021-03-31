@@ -42,7 +42,10 @@
 
 <!-- Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg: TRAPI, biolink, Architecture Principles) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.) -->
 
-* 
+* Notebook Examples:
+  - Breast cancer: https://colab.research.google.com/drive/1rMQEqAA6X0T0RfB4DCAEbhMb2uc0LU6g
+  - Pain: https://colab.research.google.com/drive/1sd136-RkQ9VUuqDRDlR3qhgJarTO29lU
+
 
 **Knowledge Sources Accessed**
 
