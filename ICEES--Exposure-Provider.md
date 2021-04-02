@@ -6,7 +6,6 @@
 
 * Patient and participant clinical/survey data + environmental exposures data
 * Integrated at patient- and visit-level
-* Available for years 2010 - 2019, *with exception for certain use cases*
 * Use cases:
   * UNC Health asthma and related common respiratory disorders (UNC Health electronic health record [EHR] data, exposures data)
   * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, EPR SNP data, exposures data)
@@ -34,15 +33,16 @@ Kara Fecho
 ## Subject-predicate-object associations
 
 * Biolink node options (subject or object):
-  * biolink:disease
-  * biolink:phenotypic_feature
-  * biolink:disease_or_phenotypic_feature
-  * biolink:chemical_substance
-  * biolink:chemical_exposure
-  * biolink:drug
-  * biolink:activity_and_behavior
-  * biolink:environmenal_exposure
-  * biolink:sequence_variant
+  * biolink:Disease
+  * biolink:PhenotypicFeature
+  * biolink:DiseaseOrPhenotypicFeature
+  * biolink:ChemicalSubstance
+  * biolink:ChemicalExposure
+  * biolink:Drug
+  * biolink:ActivityAndBehavior
+  * biolink:Environment
+  * biolink:EnvironmentalExposure
+  * biolink:SequenceVariant
 
 * Biolink predicate options:
   * biolink:correlated_with
@@ -51,6 +51,7 @@ Kara Fecho
 
 * UNC Health electronic health record system data
 * NIEHS EPR participant data
+* DILI Network participant data
 * US Environmental Protection Agency airborne pollutant exposures data
 * US Department of Transportation major roadway/highway exposures data
 * US Census Bureau American Community Survey socio-economic exposures data
