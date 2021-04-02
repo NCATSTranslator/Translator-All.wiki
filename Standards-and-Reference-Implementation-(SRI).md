@@ -11,6 +11,11 @@ Patrick Wang, Harold Solbrig, Nomi Harris, Deepak Unni, Sierra Moxon, Matt Brush
 
 ## SRI Supported Tools
 
+
+### Knowledge Graph eXchange Archive
+
+Under development: see [https://github.com/NCATSTranslator/Translator-All/wiki/KGE-Registry-Archive].
+
 ### NodeNormalization Service
 
 [![NodeNormalization](https://img.shields.io/github/stars/TranslatorIIPrototypes/NodeNormalization?label=NodeNormalization&style=social)]
