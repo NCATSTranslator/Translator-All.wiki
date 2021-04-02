@@ -1,4 +1,4 @@
-Back to [SRI Home Page](https://github.com/NCATSTranslator/Translator-All/wiki#sri)
+Back to [SRI Home Page](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI))
 
 # Knowledge Graph Exchange (KGE) Archive and Registry Working Group
 
