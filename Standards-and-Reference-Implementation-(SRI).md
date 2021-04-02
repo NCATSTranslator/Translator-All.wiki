@@ -14,7 +14,7 @@ Patrick Wang, Harold Solbrig, Nomi Harris, Deepak Unni, Sierra Moxon, Matt Brush
 
 ### Knowledge Graph eXchange Archive
 
-Under development: see [https://github.com/NCATSTranslator/Translator-All/wiki/KGE-Registry-Archive].
+See [KGE Archive Summary Page](https://github.com/NCATSTranslator/Translator-All/wiki/KGE-Registry-Archive).
 
 ### NodeNormalization Service
 
