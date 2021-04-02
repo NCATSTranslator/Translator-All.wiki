@@ -1,3 +1,5 @@
+Back to [SRI Home Page](https://github.com/NCATSTranslator/Translator-All/wiki#sri)
+
 # Knowledge Graph Exchange (KGE) Archive and Registry Working Group
 
 The NCATS Biomedical Translator Consortium has a goal to share knowledge graphs in the form of [KGX formatted Knowledge Graph files](https://github.com/biolink/kgx/blob/master/data-preparation.md), indexed in a global registry with agreed upon [Translator Registry metadata](https://github.com/NCATSTranslator/TranslatorArchitecture/blob/master/RegistryMetadata.md).
