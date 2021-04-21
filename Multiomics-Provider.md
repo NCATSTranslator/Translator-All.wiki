@@ -16,8 +16,8 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
-## Team Contact:
-Gustavo Glusman (Gustavo@isbscience.org)
+## Team Contacts:
+Overall: Gustavo Glusman (Gustavo@isbscience.org), EHR Risk KP, Jennifer Hadlock (jhadlock@isbscience.org)
 
 # Interfaces
 
