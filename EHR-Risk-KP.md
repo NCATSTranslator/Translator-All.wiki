@@ -4,7 +4,7 @@
 
 The EHR Clinical Risk KP is created and maintained by the [Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider) team from the Institute for Systems Biology in Seattle, WA. Through a partnership with Providence/Swedish Health Services and Institute for Systems Biology, we are able to access nearly 20 million EHRs from patients spanning 8 states in the Western US, including Washington, Oregon, Alaska, California, Montana, Idaho, New Mexico and Texas. We have used these records to train multiple, interpretable machine learning models which are then connected into one large Knowledge Graph with directed edges pointing from the model's features to the model's outcomes. 
 
-## Building The Knowledge Graph
+## Building The KP
 
 ### The Models
 
@@ -21,7 +21,7 @@ However, these nice interpretations must be used with caution within our EHR Cli
 
 ### The Graph
 
-We currently have two versions of our KG integrated into Translator. 
+We currently have two versions of our KP integrated into Translator. 
 
 #### EHR Clinical Risk KG v1.0
 
@@ -29,40 +29,33 @@ The first version of our KG includes [INSERT #] diseases and [INSERT #] medicati
 
 For each disease and medication, we first filter the features by using a chi-squared feature selector to obtain the most pertinent features, then we use those that subset to train the model. Finally, we pick the 200 largest coefficients (by magnitude) to include in the KG. 
 
-**KG Properties**
-* Disease nodes use MONDO Disease Ontology (MONDO) or Human Phenotype Ontology (HPO)identifiers, depending on the nature of the disease.
-* Medication nodes use CHEMBL or CHEBI identifiers, depending on the nature of the medication
+#### EHR Clinical Risk KG v2.0
+
+The newest version of our KG is constructed in a simpler way than v1.0. We chose not to filter either by a chi-squared selector or the post-training feature selection and instead chose to focus on scaling our KP to include many more diseases and medications as well as labs. We scale the number of nodes up to [INSERT #] diseases, [INSERT #] of medications and [INSERT #] of labs.  As explained above, the lab results are split into lab_high and lab_low to indicate where in relation to common references ranges these results fall. Additionally, we did not add temporal information as we did in v1.0 (yet). Therefore, the edges in v2.0 should be considered as associational edges rather than pseudo-predictive edges as before. This is reflected in the edge predicates chosen for the new version. We will integrate similar temporal information with an eye towards causality as we further develop our KP.
+
+**Graph Properties**
+* Disease nodes use MONDO Disease Ontology (MONDO) or Human Phenotype Ontology (HPO) identifiers, depending on the nature of the disease.
+* Medication nodes use CHEMBL or CHEBI identifiers, depending on the nature of the medication.
+* Laboratory results uses the [LOINC2HPO](https://hpo.jax.org/app/tools/loinc2hpo) tool to map LOINC codes to HPO identifiers.
 * Edge weights are given by <img src="https://github.com/NCATSTranslator/Translator-All/files/6379809/bm_theta.pdf" width=10> as explained above.
-* Edge predicates are "associated_with_increased_risk_for" if the coefficient is positive and "associated_with_decreased_risk_for" if the coefficient is negative. 
+* Edge predicates for v1.0 are "associated_with_increased_risk_for" if the coefficient is positive and "associated_with_decreased_risk_for" if the coefficient is negative.
+* Edge predicates for v2.0 are "associated_with_risk_for" and "biolink:related_to"
 
 
 
-# NOT DONE YET
 
-**Modes of Access** 
+### Modes of Access 
   * [Smart API](https://biothings.ncats.io/clinical_risk_kp)
   * [TRAPI](https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query)
-  * Ranking Agent: [AARAGORN](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent
+  * Ranking Agent: [AARAGORN](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)
+  * Exploring Agent: [BioThings Explorer](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)
+  * Expander Agent: [ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)
 
+### Knowledge Sources Accessed** 
+* Providence Health Service EHRs
 
+### Source Code** 
+* Ryan?? Can we include or no?
 
-* _Guide for user on how to open an issue and find current issues to avoid duplicate issues_
-* _How to build your own instance for NCATS Deployment pipeline_
-
-
-**Use Cases**- (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg: TRAPI, biolink, Architecture Principles) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
-* _Link_
-* _Link_
-
-**Knowledge Sources Accessed** - (List the knowledge sources that your tools ingest). See example below.
-* _BigGIM and BigCLAM_
-* _Columbia Open Health Data_
-
-**Source Code** - (include links to your source code). See example below
-* _Jupyter notebook_
-* _Code file_
-
-**External Documentation** (List of urls for documentation sites). See example below. 
-* _https://www.imdb.com/title/tt0484244/_
 
 
