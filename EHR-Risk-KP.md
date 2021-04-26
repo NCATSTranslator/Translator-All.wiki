@@ -39,10 +39,13 @@ For each disease and medication, we first filter the features by using a chi-squ
 
 # NOT DONE YET
 
-* _Modes of Access (provide a link) - Reasoner API v.#.#.#, SmartAPI registry,  KGX - formatted Knowledge Graph_
-    * _Link_
-    * _Link_
-    * _Link_
+**Modes of Access** 
+  * [Smart API](https://biothings.ncats.io/clinical_risk_kp)
+  * [TRAPI](https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query)
+  * Ranking Agent: [AARAGORN](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent
+
+
+
 * _Guide for user on how to open an issue and find current issues to avoid duplicate issues_
 * _How to build your own instance for NCATS Deployment pipeline_
 
