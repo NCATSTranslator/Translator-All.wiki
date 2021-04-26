@@ -51,10 +51,10 @@ The newest version of our KG is constructed in a simpler way than v1.0. We chose
   * Exploring Agent: [BioThings Explorer](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)
   * Expander Agent: [ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)
 
-### Knowledge Sources Accessed** 
+### Knowledge Sources Accessed 
 * Providence Health Service EHRs
 
-### Source Code** 
+### Source Code 
 * Ryan?? Can we include or no?
 
 
