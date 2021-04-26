@@ -42,7 +42,7 @@ The newest version of our KG is constructed in a simpler way than v1.0. We chose
 * Edge predicates for v2.0 are "associated_with_risk_for" and "biolink:related_to"
 
 
-
+## Resources
 
 ### Modes of Access 
   * [Smart API](https://biothings.ncats.io/clinical_risk_kp)
