@@ -8,7 +8,7 @@ The EHR Clinical Risk KP is created and maintained by the [Multiomics Provider](
 
 ### The Models
 
-As explained above, we use machine learning on EHRs to create interconnected models of disease outcomes, medication usage and laboratory results. We binarize all variables, where 1 indicates the presence of a disease or medication and 0 indicates no such disease or medication. For continuous laboratory results, we use the EHR-reported status to determine whether a particular result is high, low or neither. As such, we split each lab into two features: lab_high and lab_low where he specification of (1,0) or (0,1) indicates the lab result was high or low respectively, while "normal" (as defined by the reference ranges) and lack of lab result are mapped to (0,0).
+As explained above, we use machine learning on EHRs to create interconnected models of disease outcomes, medication usage and laboratory results. We binarize all variables, where 1 indicates the presence of a disease or medication and 0 indicates no such disease or medication. For continuous laboratory results, we use the EHR-reported status to determine whether a particular result is high, low or neither. As such, we split each lab into two features: lab_high and lab_low where the specification of (1,0) or (0,1) indicates the lab result was high or low respectively, while "normal" (as defined by the reference ranges) and lack of lab result are mapped to (0,0).
 
 We are currently using Logistic Regression models which fits a probability distribution over the binary outcomes as a sigmoid function:
 
@@ -33,7 +33,7 @@ For each disease and medication, we first filter the features by using a chi-squ
 The newest version of our KG is constructed in a simpler way than v1.0. We chose not to filter either by a chi-squared selector or the post-training feature selection and instead chose to focus on scaling our KP to include many more diseases and medications as well as labs. We scale the number of nodes up to [INSERT #] diseases, [INSERT #] of medications and [INSERT #] of labs.  As explained above, the lab results are split into lab_high and lab_low to indicate where in relation to common references ranges these results fall. Additionally, we did not add temporal information as we did in v1.0 (yet). Therefore, the edges in v2.0 should be considered as associational edges rather than pseudo-predictive edges as before. This is reflected in the edge predicates chosen for the new version. We will integrate similar temporal information with an eye towards causality as we further develop our KP.
 
 **Graph Properties**
-* Disease nodes use MONDO Disease Ontology (MONDO) or Human Phenotype Ontology (HPO) identifiers, depending on the nature of the disease.
+* Disease nodes use Monarch Disease Ontology (MONDO) or Human Phenotype Ontology (HPO) identifiers, depending on the nature of the disease.
 * Medication nodes use CHEMBL or CHEBI identifiers, depending on the nature of the medication.
 * Laboratory results uses the [LOINC2HPO](https://hpo.jax.org/app/tools/loinc2hpo) tool to map LOINC codes to HPO identifiers.
 * Edge weights are given by <img src="https://github.com/NCATSTranslator/Translator-All/files/6379809/bm_theta.pdf" width=10> as explained above.
@@ -46,7 +46,7 @@ The newest version of our KG is constructed in a simpler way than v1.0. We chose
 ### Modes of Access 
   * [Smart API](https://biothings.ncats.io/clinical_risk_kp)
   * [TRAPI](https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query)
-  * Ranking Agent: [AARAGORN](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)
+  * Ranking Agent: [ARAGORN](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)
   * Exploring Agent: [BioThings Explorer](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)
   * Expander Agent: [ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)
 
