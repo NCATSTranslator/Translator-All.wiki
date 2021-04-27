@@ -30,7 +30,27 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 * [miRBase](https://mirbase.org)
 * [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene)
 * [OBO Foundry ontologies](http://www.obofoundry.org/) (21 source ontologies, as listed in the [KG2 build documentation](https://github.com/RTXteam/RTX/tree/master/code/kg2#what-data-sources-are-used-in-kg2) MONDO, CHEBI, HPO, PR, and Uberon)
+  * BFO
   * CHEBI
+  * GO-plus
+  * RO
+  * UBERON
+  * FMA
+  * DDANAT
+  * CL
+  * FOODON
+  * EHDAA2
+  * BSPO
+  * HP
+  * NBO
+  * NCBI taxslim
+  * PATO
+  * MONDO
+  * DOID
+  * PR
+  * INO
+  * GENEPIO
+  * MI
 * [PathWhiz](https://smpdb.ca/pathwhiz) (a part of SMPDB)
 * [Reactome](https://reactome.org)
 * [repoDB](https://portal.dbmi.hms.harvard.edu/projects/repoDB/)
