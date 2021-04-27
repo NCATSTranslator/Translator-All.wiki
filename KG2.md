@@ -56,7 +56,38 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 * [repoDB](https://portal.dbmi.hms.harvard.edu/projects/repoDB/)
 * [SemMedDB](https://skr3.nlm.nih.gov/SemMedDB/)
 * [TTD](http://db.idrblab.net/ttd/)
-* [UMLS](https://www.nlm.nih.gov/research/umls/index.html) (32 source databases, as listed in the [KG2 build documentation](https://github.com/RTXteam/RTX/tree/master/code/kg2#what-data-sources-are-used-in-kg2))
+* [UMLS](https://www.nlm.nih.gov/research/umls/index.html) 
+  * UMLS Semantic Types
+  * ATC
+  * CPT
+  * DRUGBANK
+  * FMA
+  * GO
+  * HCPCS
+  * HCPT
+  * HGNC
+  * HL7
+  * HPO
+  * ICD10
+  * ICD10AE
+  * ICD10CM
+  * ICD10PCS
+  * ICD9CM
+  * LNC
+  * MDR
+  * MED-RT
+  * MEDLINEPLUS
+  * MESH
+  * NCBI
+  * NCI
+  * NDDF
+  * NDFRT
+  * OMIM
+  * PDQ
+  * PSY
+  * RXNORM
+  * SNOMEDCT
+  * VANDF
 * [UniChem](https://www.ebi.ac.uk/unichem/) (cross-references between Chebi, ChEMBL compound, and DrugBank identifiers)
 * [UniProtKB](https://www.uniprot.org/help/uniprotkb)
 
