@@ -27,7 +27,7 @@ Overall: Gustavo Glusman (Gustavo@isbscience.org), EHR Risk KP, Jennifer Hadlock
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query
 
 ## Big GIM II (Gene Interaction Miner)
-* Big GIM II: Drug Response KP
+* [Big GIM II: Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)
   * Smart API: https://biothings.ncats.io/drug_response_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/adf20dd6ff23dfe18e8e012bde686e31/query
 * Big GIM II: Tumor gene mutation KP
@@ -35,7 +35,7 @@ Overall: Gustavo Glusman (Gustavo@isbscience.org), EHR Risk KP, Jennifer Hadlock
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/5219cefb9d2b8d5df08c3a956fdd20f3/query
 
 ## Wellness
-* Multiomics Wellness KP
+* [Multiomics Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP)
   * Smart API: https://biothings.ncats.io/multiomics_wellness_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/4974ebbf2c1ae31a25a7a7b2d9e4b0d4/query
 
