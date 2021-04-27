@@ -27,6 +27,7 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 * [Gene Ontology annotations](https://www.ebi.ac.uk/GOA/index) (from EBI)
 * [HMDB](https://hmdb.ca)
 * [Jensen Lab Diseases](https://diseases.jensenlab.org/)
+* [KEGG](https://www.genome.jp/kegg/) (via API)
 * [miRBase](https://mirbase.org)
 * [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene)
 * [OBO Foundry ontologies](http://www.obofoundry.org/) 
