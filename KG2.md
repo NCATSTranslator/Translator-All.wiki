@@ -16,9 +16,25 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 * _Link_
 * _Link_
 
-**Knowledge Sources Accessed** - (List the knowledge sources that your tools ingest). See example below.
-* _BigGIM and BigCLAM_
-* _Columbia Open Health Data_
+**Knowledge Sources Accessed** - See the [FAQ entry "What data sources are used in KG2?"](https://github.com/RTXteam/RTX/tree/master/code/kg2#what-data-sources-are-used-in-kg2) for details.
+* [ChEMBL](https://www.ebi.ac.uk/chembl/) (not a full ETL; does not include metabolism information)
+* [DGIdb](https://www.dgidb.org/)
+* [DisGeNET](https://www.disgenet.org/)
+* [DrugBank](https://go.drugbank.com)
+* [Ensembl](https://ensembl.org)  (Ensembl Genes, for human)
+* [Gene Ontology annotations](https://www.ebi.ac.uk/GOA/index) (from EBI)
+* [HMDB](https://hmdb.ca)
+* [Jensen Lab Diseases](https://diseases.jensenlab.org/)
+* [miRBase](https://mirbase.org)
+* [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene)
+* [PathWhiz](https://smpdb.ca/pathwhiz) (a part of SMPDB)
+* [Reactome](https://reactome.org)
+* [repoDB](https://portal.dbmi.hms.harvard.edu/projects/repoDB/)
+* [SemMedDB](https://skr3.nlm.nih.gov/SemMedDB/)
+* [TTD](http://db.idrblab.net/ttd/)
+* [UMLS](https://www.nlm.nih.gov/research/umls/index.html) (32 different source databases, as listed in the [KG2 build documentation](https://github.com/RTXteam/RTX/tree/master/code/kg2#what-data-sources-are-used-in-kg2))
+* [UniChem](https://www.ebi.ac.uk/unichem/) (cross-references between Chebi, ChEMBL compound, and DrugBank identifiers)
+* [UniProtKB](https://www.uniprot.org/help/uniprotkb)
 
 **Source Code** - (include links to your source code). See example below
 * _Jupyter notebook_
