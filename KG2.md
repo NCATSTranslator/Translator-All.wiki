@@ -1,10 +1,8 @@
 **_Please fill out as specified below:_**
 
-## KP Tool Template
+## RTX-KG2 Knowledge Provider Wiki Page
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**RTX-KG2 Provider Tool Description** - RTX-KG2 can match one-hop queries expressed in TRAPI format and
-can (include a few sentences describing your tool, a high level explanation what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below.
 
 _RTX-KG2 is a KP created/supported/maintained by a Team Expander Agent. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent) to view the Team Expander Agent page. RTX-KG2 can answer Translator queries expressed in TRAPI 1.0 format, with query graphs that contain one node or two nodes connected by an edge (i.e., a "one-hop" query). RTX-KG2 is backed by the RTX-KG2 knowledge graph, which integrates dozens of upstream knowledge sources into a Biolink-compliant system hosted in a custom in-memory database (PloverDB). For more information about the RTX-KG2 knowledge graph and how we built it, see the [RTX-KG2 build system GitHub project area](https://github.com/RTXteam/RTX/tree/master/code/kg2). For more information about the PloverDB database, see the [PloverDB GitHub project area](https://github.com/RTXteam/PloverDB)._
 
