@@ -27,7 +27,7 @@ Overall: Gustavo Glusman (Gustavo@isbscience.org), EHR Risk KP, Jennifer Hadlock
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query
 
 ## Big GIM (Gene Interaction Miner)
-* [Big GIM I]
+* [Big GIM I](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-I)
   * Smart API: https://biothings.ncats.io/biggim
   * TRAPI: (in progress)
 * [Big GIM II: Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)
@@ -49,8 +49,6 @@ Overall: Gustavo Glusman (Gustavo@isbscience.org), EHR Risk KP, Jennifer Hadlock
 
 * Big GIM I, old version
   * Smart API: http://biggim.ncats.io/api
-* Big GIM I KP
-  * Smart API: https://biothings.ncats.io/biggim
 
 # Try it out! TRAPI Query examples
   https://docs.google.com/document/d/1ti6yOzokQ6lt4GD-fc0yGyFfRXSDQ-UG0mkn26P0ynU/edit
