@@ -11,35 +11,35 @@ CAMS (Casual Activity Model) are small knowledge graphs built using the Web Onto
 * Being expressed in OWL, the rules for inferring additional relations between knowledge graph nodes are robust and well defined, in terms of whether relations are transitive, symmetric, inferable from chains of other properties, and standardized reasoning tools exist for applying the rules.
 * The specific bio-ontologies referenced within CAMs are themselves developed in OWL and provide a rich set of inference rules. CAMs readily make use of all the semantic properties intended by the source ontologies (e.g., class and property hierarchies).
 
-**_Team Members_** - 
+**Team Members** - 
 * Kara Fecho - contact with questions
 * Stan Ahalt - Co-Pi
 * Ashok Krishnamurthy - Co-Pi
-* _Steven Cox_
-* _Jim Balhoff_
-* _Becky Boyles_
-* _James Champion_
-* _Stephen Edwards_
-* _Perry Haaland_
-* _Julie Hayes_
-* _Stefania Knight_
-* _Michael Knowles_
-* _David Peden_
-* _Emily Pfaff_
-* _Shruti Raj_
-* _Jason Reilly_
-* _Meghamala Sinha_
-* _Shepherd Schurman_
-* _Erik Scott_
-* _Priya Sharma_
-* _Shalki Shrivastava_
-* _Stephanie Suber_
-* _Lisa Stillwell_
-* _Max Wang_
-* _Paul Watkins_
-* _Hao Xu_
-* _Jeremy Zollars_
+* Steven Cox
+* Jim Balhoff
+* Becky Boyles
+* James Champion
+* Stephen Edwards
+* Perry Haaland
+* Julie Hayes
+* Stefania Knight
+* Michael Knowles
+* David Peden
+* Emily Pfaff
+* Shruti Raj
+* Jason Reilly
+* Meghamala Sinha
+* Shepherd Schurman
+* Erik Scott
+* Priya Sharma
+* Shalki Shrivastava
+* Stephanie Suber
+* Lisa Stillwell
+* Max Wang
+* Paul Watkins
+* Hao Xu
+* Jeremy Zollars
 
-**_Team Tools_** 
+**Team Tools** 
 * ICEES+KP - https://github.com/NCATSTranslator/Translator-All/wiki/ICEES--Exposure-Provider
 * CAM KP - https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP
