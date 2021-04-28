@@ -12,7 +12,171 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 * _How to build your own instance for NCATS Deployment pipeline_
 
 
-**Use Cases**- (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg: TRAPI, biolink, Architecture Principles) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
+**Use Cases**- 
+
+* one-hop query:
+
+```
+cat <<EOF >onehop.json 
+{
+  "message":{
+    "query_graph":{
+      "nodes":{
+        "n00":{
+          "id":"CHEMBL.COMPOUND:CHEMBL112",
+          "category":[
+            "biolink:Drug"
+          ],
+          "is_set":false
+        },
+        "n01":{
+          "category":[
+            "biolink:Gene",
+            "biolink:Protein"
+          ],
+          "is_set":false
+        }
+      },
+      "edges":{
+        "e00":{
+          "predicate":[
+            "biolink:interacts_with"
+          ],
+          "subject":"n00",
+          "object":"n01",
+          "exclude":false
+        }
+      }
+    }
+  }
+}
+EOF
+
+curl -X POST \
+     "https://arax.ncats.io/api/rtxkg2/v1.0/query?bypass_cache=false" \
+     -H  "accept: application/json" \
+     -H  "Content-Type: application/json" \
+     -d @onehop.json
+```
+should result in this response:
+```
+{
+  "context": "https://raw.githubusercontent.com/biolink/biolink-model/master/context.jsonld",
+  "datetime": "2021-04-28 04:54:14",
+  "description": "Normal completion",
+  "logs": [
+    {
+      "code": "",
+      "level": "INFO",
+      "message": "RTXKG2 Query launching on incoming Query",
+      "timestamp": "2021-04-28T04:54:14.856515"
+    },
+    ...
+  ],
+  "message": {
+    "knowledge_graph": {
+      "edges": {
+        "1447028": {
+          "attributes": [
+            {
+              "name": "provided_by",
+              "type": "biolink:provided_by",
+              "value": [
+                "identifiers_org_registry:chembl.compound"
+              ]
+            }
+          ],
+          "object": "UniProtKB:O00519",
+          "predicate": "biolink:molecularly_interacts_with",
+          "subject": "CHEMBL.COMPOUND:CHEMBL112"
+        },
+        "1447029": {
+          "attributes": [
+            {
+              "name": "provided_by",
+              "type": "biolink:provided_by",
+              "value": [
+                "identifiers_org_registry:chembl.compound"
+              ]
+            }
+          ],
+          "object": "UniProtKB:O14965",
+          "predicate": "biolink:molecularly_interacts_with",
+          "subject": "CHEMBL.COMPOUND:CHEMBL112"
+        },
+        "1447030": {
+          "attributes": [
+            {
+              "name": "provided_by",
+              "type": "biolink:provided_by",
+              "value": [
+                "identifiers_org_registry:chembl.compound"
+              ]
+            }
+          ],
+          "object": "UniProtKB:O43570",
+          "predicate": "biolink:molecularly_interacts_with",
+          "subject": "CHEMBL.COMPOUND:CHEMBL112"
+        },
+        "1447031": {
+          "attributes": [
+            {
+              "name": "provided_by",
+              "type": "biolink:provided_by",
+              "value": [
+                "pharos:"
+              ]
+            }
+          ],
+          "object": "UniProtKB:P00797",
+          "predicate": "biolink:molecularly_interacts_with",
+          "subject": "CHEMBL.COMPOUND:CHEMBL112"
+        },
+        "1447032": {
+          "attributes": [
+            {
+              "name": "provided_by",
+              "type": "biolink:provided_by",
+              "value": [
+                "identifiers_org_registry:chembl.compound"
+              ]
+            }
+          ],
+          "object": "UniProtKB:P00915",
+          "predicate": "biolink:molecularly_interacts_with",
+          "subject": "CHEMBL.COMPOUND:CHEMBL112"
+        },
+        "1447033": {
+          "attributes": [
+            {
+              "name": "provided_by",
+              "type": "biolink:provided_by",
+              "value": [
+                "identifiers_org_registry:chembl.compound"
+              ]
+            }
+          ],
+          "object": "UniProtKB:P06746",
+          "predicate": "biolink:molecularly_interacts_with",
+          "subject": "CHEMBL.COMPOUND:CHEMBL112"
+        },
+        "1447034": {
+          "attributes": [
+            {
+              "name": "provided_by",
+              "type": "biolink:provided_by",
+              "value": [
+                "identifiers_org_registry:chembl.compound"
+              ]
+            }
+          ],
+          "object": "UniProtKB:P07550",
+          "predicate": "biolink:molecularly_interacts_with",
+          "subject": "CHEMBL.COMPOUND:CHEMBL112"
+        },
+        ...   
+```
+(Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg: TRAPI, biolink, Architecture Principles) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
 * _Link_
 * _Link_
 
