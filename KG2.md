@@ -18,7 +18,7 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 
 **Knowledge Sources Accessed** - See the [FAQ entry "What data sources are used in KG2?"](https://github.com/RTXteam/RTX/tree/master/code/kg2#what-data-sources-are-used-in-kg2) for details.
 * [Biolink model](https://biolink.github.io/biolink-model/)
-* [ChEMBL](https://www.ebi.ac.uk/chembl/) (not including metabolism information)
+* [ChEMBL](https://www.ebi.ac.uk/chembl/)
 * [DGIdb](https://www.dgidb.org/)
 * [DisGeNET](https://www.disgenet.org/)
 * [DrugBank](https://go.drugbank.com)
