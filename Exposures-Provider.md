@@ -12,7 +12,7 @@ CAMS (Casual Activity Model) are small knowledge graphs built using the Web Onto
 * The specific bio-ontologies referenced within CAMs are themselves developed in OWL and provide a rich set of inference rules. CAMs readily make use of all the semantic properties intended by the source ontologies (e.g., class and property hierarchies).
 
 **_Team Members_** - 
-* _Kara Fecho - contact with questions_
+* Kara Fecho - contact with questions
 * Stan Ahalt - Co-Pi
 * Ashok Krishnamurthy - Co-Pi
 * _Steven Cox_
