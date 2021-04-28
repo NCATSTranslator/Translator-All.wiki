@@ -19,8 +19,8 @@ CAMS (Casual Activity Model) are small knowledge graphs built using the Web Onto
 
 **_Team Members_** - 
 * _Kara Fecho - contact with questions_
-* _Stan Ahalt - Co-Pi
-* _Ashok Krishnamurthy - Co-Pi
+* Stan Ahalt - Co-Pi
+* Ashok Krishnamurthy - Co-Pi
 * _Steven Cox_
 * _Jim Balhoff_
 * _Becky Boyles_
@@ -47,5 +47,5 @@ CAMS (Casual Activity Model) are small knowledge graphs built using the Web Onto
 * _Jeremy Zollars_
 
 **_Team Tools_** 
-* _ICEES+KP - https://github.com/NCATSTranslator/Translator-All/wiki/ICEES--Exposure-Provider
-* _CAM KP - https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP
+* ICEES+KP - https://github.com/NCATSTranslator/Translator-All/wiki/ICEES--Exposure-Provider
+* CAM KP - https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP
