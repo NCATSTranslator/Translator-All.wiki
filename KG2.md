@@ -27,6 +27,7 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 * [Ensembl](https://ensembl.org)  (Ensembl Genes, for human)
 * [Gene Ontology annotations](https://www.ebi.ac.uk/GOA/index) (from EBI)
 * [HMDB](https://hmdb.ca)
+* [IntAct](https://www.ebi.ac.uk/intact/)
 * [Jensen Lab Diseases](https://diseases.jensenlab.org/)
 * [KEGG](https://www.genome.jp/kegg/) (via API)
 * [miRBase](https://mirbase.org)
