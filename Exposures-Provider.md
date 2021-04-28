@@ -1,5 +1,4 @@
 ## Team Introduction Page Overview For ICEES+KP and CAM KP
-See [the Documentation Requirements for Translator Tools from 2021 Program Milestones](https://docs.google.com/document/d/1jGIjN36-LxUyFR0ZtryCsuLe3pr0MR_xJvPr4juvJEw/edit) for more information. 
 
 **Team Description** 
 
