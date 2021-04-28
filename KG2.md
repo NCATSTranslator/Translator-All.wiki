@@ -22,6 +22,7 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 * [DGIdb](https://www.dgidb.org/)
 * [DisGeNET](https://www.disgenet.org/)
 * [DrugBank](https://go.drugbank.com)
+* [DrugCentral](https://drugcentral.org/)
 * [EFO](https://www.ebi.ac.uk/efo/)
 * [Ensembl](https://ensembl.org)  (Ensembl Genes, for human)
 * [Gene Ontology annotations](https://www.ebi.ac.uk/GOA/index) (from EBI)
@@ -89,7 +90,7 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
   * RXNORM
   * SNOMEDCT
   * VANDF
-* [UniChem](https://www.ebi.ac.uk/unichem/) (cross-references between Chebi, ChEMBL compound, and DrugBank identifiers)
+* [UniChem](https://www.ebi.ac.uk/unichem/) (cross-references between Chebi, ChEMBL compound, DrugBank, HMDB, KEGG, and DrugCentral identifiers)
 * [UniProtKB](https://www.uniprot.org/help/uniprotkb)
 
 **Source Code** - (include links to your source code). See example below
