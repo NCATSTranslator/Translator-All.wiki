@@ -53,10 +53,11 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
   * INO
   * GENEPIO
   * MI
-* [PathWhiz](https://smpdb.ca/pathwhiz) (a part of SMPDB)
+* [PathWhiz](https://smpdb.ca/pathwhiz)
 * [Reactome](https://reactome.org)
 * [repoDB](https://portal.dbmi.hms.harvard.edu/projects/repoDB/)
 * [SemMedDB](https://skr3.nlm.nih.gov/SemMedDB/)
+* [SMPDB](https://smpdb.ca)
 * [TTD](http://db.idrblab.net/ttd/)
 * [UMLS](https://www.nlm.nih.gov/research/umls/index.html) 
   * UMLS Semantic Types
