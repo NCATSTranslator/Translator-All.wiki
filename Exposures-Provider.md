@@ -1,8 +1,6 @@
 ## Team Introduction Page Overview (ARA, KP, ARS, SRI teams) Overview
 See [the Documentation Requirements for Translator Tools from 2021 Program Milestones](https://docs.google.com/document/d/1jGIjN36-LxUyFR0ZtryCsuLe3pr0MR_xJvPr4juvJEw/edit) for more information. 
 
-Below are minimum requirements for documentation of Translator teams (KPs, ARAs, ARS, SRI). Please update your team wiki page using the template structure below. If there are additional details that could be provided about your team, please include them in your team page.
-
 ## Team Introduction Page Template
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
