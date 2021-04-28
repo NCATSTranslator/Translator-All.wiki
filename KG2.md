@@ -5,10 +5,10 @@ _RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained 
 
 * _Technical User Guide to RTX-KG2 - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)  For information on the RTX-KG2 API, see [the SmartAPI registry](https://smart-api.info/ui/00bab7d59abe031098d5cb1597f7f1c4)_
 * _Modes of Access (provide a link) - Reasoner API v.#.#.#, SmartAPI registry,  KGX - formatted Knowledge Graph_
-    * _Link_
-    * _Link_
-    * _Link_
-* _Guide for user on how to open an issue and find current issues to avoid duplicate issues_
+    * [the SmartAPI registry](https://smart-api.info/ui/00bab7d59abe031098d5cb1597f7f1c4)
+    * Translator KGE archive (coming soon)
+    * Build your own RTX-KG2: [instructions here](https://github.com/RTXteam/RTX/tree/master/code/kg2#how-to-build-rtx-kg2-from-its-upstream-sources)
+* Issues using the RTX-KG2 KP should be logged in the [RTX issue tracker with the "kg2" label](https://github.com/RTXteam/RTX/issues?q=is%3Aopen+is%3Aissue+label%3Akg2); please check the open issues first to see if your issue is already logged in the tracker.
 * _How to build your own instance for NCATS Deployment pipeline_
 
 
