@@ -9,7 +9,7 @@ The graph currently uses the biolink:correlated_with predicate and biolink:Clini
 
 * _Modes of Access - Reasoner API v.#.#.#, SmartAPI registry,  KGX - formatted Knowledge Graph_
     * Smart API: https://biothings.ncats.io/multiomics_wellness_kp
-    * TRAPI: https://api.bte.ncats.io/v1/smartapi/4974ebbf2c1ae31a25a7a7b2d9e4b0d4/query
+    * TRAPI: https://api.bte.ncats.io/v1/smartapi/02af7d098ab304e80d6f4806c3527027/query
     * KGX - **upcoming**
 
 
