@@ -25,7 +25,7 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 * Emily Pfaff
 * Shruti Raj
 * Jason Reilly
-* Meghamala Sinha (Ranking Agent and ICEES team member)
+* Meghamala Sinha
 * Priya Sharma
 * Shalki Shrivastava
 * Lisa Stillwell
