@@ -77,8 +77,8 @@ Please point your browser to: https://aragorn.renci.org/docs
 Then:
 * Select the ARAGORN "Post" (/query) button on the page. 
 * Select the "try it out" button.
-* Select the "Answer coalesce type" from the pulldown.
-* Type or cut/paste your TRAPI question graph JSON into the request boy text area.
+* Select an "Answer coalesce type" from the drop down.
+* Type (or cut/paste) your TRAPI question graph JSON into the request text area.
 * Finally, select the "Execute" button.
 
 In the sections below the submission area on the web page you will see an area for a "Successful response" or "Validation error" messages.
