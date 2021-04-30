@@ -7,12 +7,13 @@
 * TRAPI endpoint: https://api.bte.ncats.io/v1/query/
 * Smart API Registry link: https://smart-api.info/registry?q=edeb26858bd27d0322af93e7a9e08761
 
-**_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, Architecture Principles, etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
+**_Use Cases_** - PFOCR adds entities, links and context for various query paths in [BTE](../BioThings-Explorer-(BTE)). See https://github.com/NCATSTranslator/testing/ for example tests.
 
-* Link
-* Link
+**_Knowledge Providers Accessed_** - PFOCR is a source of knowledge itself and will also be used to rank/sort paths in [BTE](../BioThings-Explorer-(BTE)) and may be adaptable to other ARAs and/or applications). As part of PFOCR's construction, it accesses the following sources:
 
-**_Knowledge Providers Accessed_** - PFOCR is a provider itself and doesn't access other providers, other than providers like PMC when the collection is being built.
+ * PubMed Central https://www.ncbi.nlm.nih.gov/pmc/
+ * PubTator https://www.ncbi.nlm.nih.gov/research/pubtator/
+ * HGNC https://www.genenames.org/
 
 **_Source Code_**
 * All source code is in https://github.com/wikipathways/pathway-figure-ocr
