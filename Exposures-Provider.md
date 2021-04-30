@@ -9,34 +9,51 @@ ICEES (Integrated Clinical and Environmental Exposures Service) provides open ac
 CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ontology Language (OWL). The CAM database combines multiple CAM graphs with a large merged bio-ontology containing the full vocabulary of concepts referenced within the individual CAMs. Each CAM describes an instantiation of some of those concepts within a particular context, with the interactions between those instances modeled as an interlinked representation of a complex biological or environmental process. Much of the data currently available within the CAM/AOP KP are models of biological pathways within cells, having been imported from the Gene Ontology GO-CAM annotation dataset and also through the automated translation of the Reactome pathway knowledgebase into GO-CAM. However, the relation vocabulary and inference systems embedded in the CAM/AOP KP are generic and can accommodate many other knowledge domains. Indeed, we are exploring approaches to represent Adverse Outcome Pathways (AOPs) as CAMs. As such, the CAM/AOP KP equips Translator with a flexible tool and open-source software code to expose causal relationships between biological entities chained together to model complex biological and environmental processes.
 
 **Team Members** 
-* Kara Fecho - contact with questions
-* Stan Ahalt - Co-Pi
-* Ashok Krishnamurthy - Co-Pi
-* Steven Cox
-* Jim Balhoff
-* Becky Boyles
+
+*Principal Investigators*
+
+* Stan Ahalt
+* Ashok Krishnamurthy
+
+*Core Scientific and Technical Team Members* 
+
+* Jim Balhoff - CAM/AOP technical lead; contact with questions
 * James Champion
+* Steven Cox
 * Stephen Edwards
-* Perry Haaland
-* Julie Hayes
-* Stefania Knight
-* Michael Knowles
-* David Peden
+* Kara Fecho - ICEES translational science lead; contact with questions
 * Emily Pfaff
 * Shruti Raj
 * Jason Reilly
-* Meghamala Sinha
-* Shepherd Schurman
-* Erik Scott
+* Meghamala Sinha (Ranking Agent and ICEES team member)
 * Priya Sharma
 * Shalki Shrivastava
-* Stephanie Suber
 * Lisa Stillwell
+* Patrick Wang
 * Max Wang
+* Hao Xu - ICEES technical lead; contact with questions
+
+*Subject Matter Experts*
+
+* Neal Boerkoel
+* David Peden
+* Maureen Hoatlin
+* Michael Knowles
+* Ashley Moller-Harris
+* Shepherd Schurman
 * Paul Watkins
-* Hao Xu
+
+*Consultants*
+
+* Becky Boyles
+* Perry Haaland
+
+*Project Managers*
+
+* Marian Mersmann
 * Jeremy Zollars
 
+
 **Team Tools** 
-* ICEES+KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposure-Provider ICEES
-* CAM KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures Provider CAM/AOP
+* ICEES+KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposure-Provider-ICEES
+* CAM KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-CAM/AOP
