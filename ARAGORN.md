@@ -2,7 +2,7 @@
 
 ### Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
 
-A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers relevant to user-specified questions
+A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers relevant to user-specified questions.
 
 * Operates in a federated knowledge environment.
 * Bridge the precision mismatch between data specificity in KPs and more abstract level of user queries.
