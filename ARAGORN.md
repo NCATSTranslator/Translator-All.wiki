@@ -97,7 +97,7 @@ To declare an issue:
 ## TRAPI link
 TODO: Include preface here.
 
-* TODO: What exactly are they expecting here?
+* TODO: What exactly is expected here?
 
 ## Smart API Registry link
 TODO: Include preface here.
