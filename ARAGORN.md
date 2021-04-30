@@ -20,7 +20,7 @@ TODO: Disclose more team members?
 
 This tool performs a query operation which compiles data from numerous ARAGORN agent services. The services are called in the following order, each passing their output to the next service as an input:
 
-```_Strider -> (optional) Answer Coalesce -> ARAGORN-Ranker:omnicorp overlay -> ARAGORN-Ranker:weight correctness -> ARAGORN-Ranker:score_```
+_```Strider -> (optional) Answer Coalesce -> ARAGORN-Ranker:omnicorp overlay -> ARAGORN-Ranker:weight correctness -> ARAGORN-Ranker:score```_
 
 TODO: Include a few sentences providing more details on this tool.
 TODO: Mention the process: 
