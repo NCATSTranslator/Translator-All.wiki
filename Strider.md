@@ -36,7 +36,7 @@ Architecture Principles,  etc) (with any that are NOT using these standards mark
 * [clinical_risk_ehr](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
 * [big_gim_ii_drug_response](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)
 * [big_gim_ii_tumor_gene_mutation](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Tumor-gene-mutation-KP)
-* wellness
+* [wellness](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP)
 * ontology
 * [chp](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
 * [cam](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP)
@@ -45,32 +45,33 @@ Architecture Principles,  etc) (with any that are NOT using these standards mark
 * [genepro](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
 * [molepro](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider)
 * [cohd](https://github.com/NCATSTranslator/Translator-All/wiki/COHD-KP)
-* automat/hetio
-* automat/hmdb
-* automat/biolink
-* automat/pharos
-* automat/uberongraph
-* automat/chembio
-* automat/ontological-hierarchy
-* automat/viral-proteome
-* automat/intact
-* automat/textminingkp
-* automat/foodb
-* automat/panther
-* automat/mychem
-* automat/chemical-normalization
-* automat/topmed
-* automat/hgnc
-* automat/cord19-scigraph
-* automat/human-goa
-* automat/covid-phenotypes
-* automat/kegg
-* automat/cord19-scibite
-* automat/ctd
-* automat/gtex
-* automat/gtopdb
-* automat/robokopkg
-* automat/covidkopkg
+* [automat](https://github.com/NCATSTranslator/Translator-All/wiki/Automat)
+  * hetio
+  * hmdb
+  * biolink
+  * pharos
+  * uberongraph
+  * chembio
+  * ontological-hierarchy
+  * viral-proteome
+  * intact
+  * textminingkp
+  * foodb
+  * panther
+  * mychem
+  * chemical-normalization
+  * topmed
+  * hgnc
+  * cord19-scigraph
+  * human-goa
+  * covid-phenotypes
+  * kegg
+  * cord19-scibite
+  * ctd
+  * gtex
+  * gtopdb
+  * robokopkg
+  * covidkopkg
 
 **_Source Code_**
 * GitHub: _https://github.com/ranking-agent/strider_
