@@ -22,15 +22,15 @@ However, these nice interpretations must be used with caution within our EHR Cli
 
 We currently have two versions of our KP integrated into Translator. 
 
-#### EHR Clinical Risk KG v1.0
+#### EHR Clinical Risk KG Model A Predicates: associated_with_increased_for and associated_with_decreased_for
 
-The first version of our KG includes [INSERT #] diseases and [INSERT #] medications, indicated by a binary 1, 0 for whether they are present in a person's medical history or not. To include temporal information about our risk model, we split each patient's medical history into two separate data sets based on the date at which a given outcome was observed. For example, if patient X was diagnosed with disease D on January 1st 2021, then we would collect their medical history prior to that date. This allows some semblance of temporal information to be present, even if the model is not directly causal.
+These predicates includes diseases and medications, indicated by a binary 1, 0 for whether they are present in a person's medical history or not. To include temporal information about our risk model, we split each patient's medical history into two separate data sets based on the date at which a given outcome was observed. For example, if patient X was diagnosed with disease D on January 1st 2021, then we would collect their medical history prior to that date. This allows some semblance of temporal information to be present, even if the model is not directly causal.
 
-For each disease and medication, we first filter the features by using a chi-squared feature selector to obtain the most pertinent features, then we use those that subset to train the model. Finally, we pick the 200 largest coefficients (by magnitude) to include in the KG. 
+For each disease and medication, we first filter the features by using a chi-squared feature selector to obtain the most pertinent features, then we use those that subset to train the model. Finally, we pick the 100 largest coefficients (by magnitude) to include in the KG.
 
-#### EHR Clinical Risk KG v2.0
+#### EHR Clinical Risk KG Model B Predicates: associated_with_risk_for, parent(related to)
 
-The newest version of our KG is constructed in a simpler way than v1.0. We chose not to filter either by a chi-squared selector or the post-training feature selection and instead chose to focus on scaling our KP to include many more diseases and medications as well as labs. We scale the number of nodes up to [INSERT #] diseases, [INSERT #] of medications and [INSERT #] of labs.  As explained above, the lab results are split into lab_high and lab_low to indicate where in relation to common references ranges these results fall. Additionally, we did not add temporal information as we did in v1.0 (yet). Therefore, the edges in v2.0 should be considered as associational edges rather than pseudo-predictive edges as before. This is reflected in the edge predicates chosen for the new version. We will integrate similar temporal information with an eye towards causality as we further develop our KP.
+The newest version of our KG is constructed in a simpler way than v1.0. We chose not to filter either by a chi-squared selector or the post-training feature selection and instead chose to focus on scaling our KP to include many more diseases and medications as well as labs. We scale the number of nodes up to [INSERT #] diseases, [INSERT #] of medications and [INSERT #] of labs.  As explained above, the lab results are split into lab_high and lab_low to indicate where in relation to common references ranges these results fall. Additionally, we have not added temporal information as we did in Model A. See Github #335. Therefore, the edges in Model B should be considered as associational edges rather than pseudo-predictive edges as before. We will integrate similar temporal information with an eye towards causality as we further develop our KP.
 
 **Graph Properties**
 * Disease nodes use Monarch Disease Ontology (MONDO) or Human Phenotype Ontology (HPO) identifiers, depending on the nature of the disease.
