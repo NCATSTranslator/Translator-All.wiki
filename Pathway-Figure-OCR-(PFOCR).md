@@ -7,7 +7,10 @@
 * TRAPI endpoint: https://api.bte.ncats.io/v1/query/
 * Smart API Registry link: https://smart-api.info/registry?q=dc91716f44207d2e1287c727f281d339
 
-**_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, 
+**_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, Architecture Principles, etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
+
+* Link
+* Link
 
 **_Knowledge Providers Accessed_** - PFOCR is a provider itself and doesn't access other providers, other than providers like PMC when the collection is being built.
 
