@@ -1,30 +1,26 @@
-## Template below serves as a guide for ARA tools
+## BioThings Explorer (BTE)
 
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**XXX Agent Tool Description** - (include a few sentences describing your tool, a high level explanation of what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below. 
+**BioThings Explorer (BTE)** is a tool for querying a federated knowledge graph based on the SmartAPI registry.  BTE can be accessed at our centralized instance at https://api.bte.ncats.io/v1/query/.  Or, because all API calls are executed at query time, BTE can also be installed locally to dispatch API calls directly from your server.
 
-_Sagan - is a XXX Agent tool. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki) to view the XXX Agent team page to view other tools._
-_Sagan is a citizen of distant epochs, hearts of the stars gathered by gravity how far away hearts of the stars are creatures of the cosmos and billions upon billions upon billions upon billions upon billions upon billions upon billions._
+* TRAPI endpoint: https://api.bte.ncats.io/v1/query/
+* Smart API Registry link: https://smart-api.info/registry?q=dc91716f44207d2e1287c727f281d339
 
-* Technical User Guide to Sagan - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)
-* Guide for user on how to open an issue and find current issues to avoid duplicate issues
-* TRAPI link
-* Smart API Registry link
-* How to build your own instance for NCATS Deployment pipeline
+**_Use Cases_** 
+* BTE successfully returns results for all test queries in https://github.com/NCATSTranslator/testing/, except for the ones that are actively being worked on in [the issues](https://github.com/NCATSTranslator/testing/issues) and [tagged with "Exploring Agent"](https://github.com/NCATSTranslator/testing/issues?q=is%3Aissue+is%3Aopen+label%3A%22Exploring+Agent%22)
 
-**_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, 
-Architecture Principles,  etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
-* _Link_
-* _Link_
+**_Knowledge Providers Accessed_**
+* Clinical Data Provider
+* Exposure Provider
+* Genetics Knowledge Provider
+* Molecular Data Provider
+* Multiomics Provider
+* Text Mining Provider
+* Service Provider
 
-**_Knowledge Providers Accessed_** - (List the KPs that you are integrated with). See example below.
-* _Genetics Provider_
-* _Molecular Provider_
+**_Source Code_**
+* All source code is in https://github.com/biothings/BioThings_Explorer_TRAPI, including links to example valid queries
 
-**_Source Code_** - (include links to your source code). See example below
-* _Jupyter notebook_
-* _Code file_
-
-**_External Documentation_** (List of urls for documentation sites). See example below. 
-* _https://www.imdb.com/title/tt0484244/_
+**_External Documentation_** 
+* Currently all documentation is at https://github.com/biothings/BioThings_Explorer_TRAPI
