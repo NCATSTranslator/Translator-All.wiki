@@ -1,4 +1,4 @@
-## Team Introduction Page Overview For Exposures Provider (ICEES+ KP and CAM/AOP KP)
+## Team Introduction Page Overview For Exposures Provider
 
 **Team Description** 
 
