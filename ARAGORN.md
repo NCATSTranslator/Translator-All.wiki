@@ -90,7 +90,7 @@ TODO: Include preface here.
 TODO: Include preface here.
 
 To declare an issue: 
-* Please browse to: https://github.com/ranking-agent/aragorn-ranker/issues. 
+* Please browse to: https://github.com/ranking-agent/aragorn/issues. 
 * Create a new issue by selecting the "New issue" button.
 * Populate the form displayed. Please enter a concise description of the issue. Include test data if available.
 
