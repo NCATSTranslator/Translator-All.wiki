@@ -67,7 +67,7 @@ This example shows the resultant a TRAPI query graph message (JSON) that uses th
   } 
 }
 ```
-#### TODO: How to submit your query and get results
+#### How to submit your query and get results
 TODO: Include preface here.
 
 When one has a properly formatted TRAPI question graph the next step is to submit it to ARAGORN.
