@@ -1,30 +1,159 @@
-## Template below serves as a guide for ARA tools
+## ARAGORN Knowledge Provider Wiki Page
 
-[Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
+###Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
 
-**XXX Agent Tool Description** - (include a few sentences describing your tool, a high level explanation of what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below. 
+A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers relevant to user-specified questions
 
-_Sagan - is a XXX Agent tool. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki) to view the XXX Agent team page to view other tools._
-_Sagan is a citizen of distant epochs, hearts of the stars gathered by gravity how far away hearts of the stars are creatures of the cosmos and billions upon billions upon billions upon billions upon billions upon billions upon billions._
+* Operates in a federated knowledge environment.
+* Bridge the precision mismatch between data specificity in KPs and more abstract level of user queries.
+* Generalizes answer ranking.
 
-* Technical User Guide to Sagan - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)
-* Guide for user on how to open an issue and find current issues to avoid duplicate issues
-* TRAPI link
-* Smart API Registry link
-* How to build your own instance for NCATS Deployment pipeline
+TODO: Add more details here. include how other KPs (answer coalesce, aragorn-ranker) are used.
 
-**_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, 
-Architecture Principles,  etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
-* _Link_
-* _Link_
+### Team Contact:
 
-**_Knowledge Providers Accessed_** - (List the KPs that you are integrated with). See example below.
-* _Genetics Provider_
-* _Molecular Provider_
+Patrick Wang ( patrick@covar.com )
 
-**_Source Code_** - (include links to your source code). See example below
-* _Jupyter notebook_
-* _Code file_
+TODO: Disclose more team members?
 
-**_External Documentation_** (List of urls for documentation sites). See example below. 
-* _https://www.imdb.com/title/tt0484244/_
+## ARAGORN Tool Description
+
+This tool performs a query operation which compiles data from numerous ARAGORN agent services. The services are called in the following order, each passing their output to the next service as an input:
+
+```_Strider -> (optional) Answer Coalesce -> ARAGORN-Ranker:omnicorp overlay -> ARAGORN-Ranker:weight correctness -> ARAGORN-Ranker:score_```
+
+TODO: Include a few sentences providing more details on this tool.
+TODO: Mention the process: 
+
+## Technical user guide
+
+Using the ARAGORN service requires that you submit your query in a TRAPI formatted query graph (JSON) request.
+
+TODO: Need more points here.
+
+#### Steps to create your own query
+The creation of a ARAGORN starts with conceptually defining two entities or concepts that may share an interesting relationship.
+
+The process follows:
+
+  * Specify a CURIE (a Compact URI such as MONDO:0004979) that has a category (e.g. biolink:Disease).
+  * Specify a Concept (a biolink entity such as biolink:ChemicalSubstance) that will be associated to the CURIE.
+  * Specify a biolink predicate to discover links between the CURIE and Concept (e.g. biolink:correlated_with, etc).
+  * Create a TRAPI query graph (JSON format) that declares the afore mentioned parameters.
+
+This example shows the resultant a TRAPI query graph message (JSON) that uses the example entities shown above.
+
+```
+{
+   "message": {
+    "query_graph": {
+      "nodes": {
+        "n0": {
+          "id": "MONDO:0004979",
+          "category": "biolink:Disease"
+        },
+        "n1": {
+          "category": "biolink:ChemicalSubstance"
+        }
+      },
+      "edges": {
+        "e01": {
+          "subject": "n0",
+          "object": "n1",
+          "predicate": "biolink:correlated_with"
+        }
+      }
+    }
+  } 
+}
+```
+#### TODO: How to submit your query and get results
+TODO: Include preface here.
+
+When one has a properly formatted TRAPI question graph the next step is to submit it to ARAGORN.
+
+Please point your browser to: https://aragorn.renci.org/docs
+
+Then:
+* Select the ARAGORN "Post" (/query) button on the page. 
+* Select the "try it out" button.
+* Select the "Answer coalesce type" from the pulldown.
+* Type or cut/paste your TRAPI question graph JSON into the request boy text area.
+* Finally, select the "Execute" button.
+
+In the sections below the submission area on the web page you will see an area for a "Successful response" or "Validation error" messages.
+
+#### TODO: Tips and common errors
+TODO: Include preface here.
+
+## Issue support
+TODO: Include preface here.
+
+To declare an issue: 
+* Please browse to: https://github.com/ranking-agent/aragorn-ranker/issues. 
+* Create a new issue by selecting the "New issue" button.
+* Populate the form displayed. Please enter a concise description of the issue. Include test data if available.
+
+## TRAPI link
+TODO: Include preface here.
+
+* TODO: What exactly are they expecting here?
+
+## Smart API Registry link
+TODO: Include preface here.
+
+* http://smart-api.info/registry?q=ddd4fdce05c3e1b7b4499c80b8e3fb00
+  
+## How to build a ARAGORN instance for a NCATS Deployment pipeline
+TODO: Include preface here.
+
+* Perhaps a link to https://github.com/ranking-agent/aragorn.git that has the installation steps?
+  note that the ARAGORN repo readme would have to be updated to include those steps.
+  
+## Use cases
+TODO: Include preface here.
+TODO: how is this different from the "Steps to create your own query" above? 
+TODO: Is this just a list of more interesting queries or showcasing different approaches for discovering interesting things? 
+
+## Supporting APIs
+TODO: Include preface here.
+
+* Answer Coalescence: https://answercoalesce.renci.org/apidocs/
+* Question Augmentation: https://questionaugmentation.renci.org/apidocs
+* Ranking Services: https://aragorn-ranker.renci.org/docs
+* Strider: http://robokop.renci.org:5781/docs
+
+## Knowledge Providers Accessed
+TODO: Include preface here.
+
+* Genetic Knowledge Provider
+* Molecular Data Provider
+* Service Provider
+* Exposure Provider
+* Automat
+
+## Source Code
+TODO: Include preface here.
+
+* Answer Coalescence: https://github.com/ranking-agent/AnswerCoalesce
+* ARAGORN: https://github.com/ranking-agent/aragorn
+* KP Registry: https://github.com/ranking-agent/kp_registry
+* Question Augmentation: https://github.com/ranking-agent/QuestionRewrite
+* Ranker: https://github.com/ranking-agent/aragorn-ranker
+* Reasoner (TRAPI->cypher transpiler): https://github.com/ranking-agent/reasoner
+* ReasonerStdAPI Message Jupyter Notebook visualizer: https://github.com/ranking-agent/gamma-viewer
+* Strider: https://github.com/ranking-agent/strider
+
+## External Documentation
+TODO: Verify these are applicable and correct.
+
+* Question Augmentation:
+  * https://github.com/ranking-agent/QuestionRewrite/blob/master/documentation/QuestionAugmentationSimilarity_strider.ipynb
+  * https://github.com/ranking-agent/QuestionRewrite/blob/master/documentation/QuestionAugmentationEdges.ipynb
+
+* Answer Coalescence:
+        https://github.com/ranking-agent/AnswerCoalesce/blob/master/documentation/AnswerCoalescence.ipynb
+
+* Ecosystem Usage:
+        https://github.com/ranking-agent/robogallery
+
