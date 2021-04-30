@@ -2,7 +2,18 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
 
-The EHR Clinical Risk KP is created and maintained by the [Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider) team from the Institute for Systems Biology in Seattle, WA. Through a partnership with Providence/Swedish Health Services and Institute for Systems Biology, we are able to work with over 20 million EHRs from patients spanning 51 hospitals and 1085 clinics, across five states in the Western US, including Alaska, California, Montana, Oregon, Washington. We use these records to train a large collection of interpretable machine learning models which are integrated into a single large Knowledge Graph, with directed edges pointing from risk factors to a specific outcomes (diseases, phenotype or medication exposure).
+The EHR Clinical Risk KP is created and maintained by the [Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider) team from the Institute for Systems Biology in Seattle, WA. Through a partnership with Providence/Swedish Health Services and Institute for Systems Biology, we are able to work with over 20 million EHRs from patients spanning 51 hospitals and 1085 clinics, across five states in the Western US, including Alaska, California, Montana, Oregon, and Washington. We use these records to train a large collection of interpretable machine learning models which are integrated into a single large Knowledge Graph, with directed edges pointing from risk factors to a specific outcomes (diseases, phenotype or medication exposure).
+
+## Using the KP
+Our KP can be used in a variety of interesting ways, but we suggest the following uses with example queries:
+
+* Hypothesis Generation for Drug Repurposing--The greatest strength of our KP is as a hypothesis generator, especially as a first step in moving from clinical to biological reasoning. While our KP does not directly have biological information present, other KPs within Translator include predicates which relate genes, proteins and the like to certain drugs or diseases. Our clinical risk KP can be, for example, queried using a 1-hop query to identify which drugs or disease may decrease risk for another disease or queried using a multi hop query to see if there are biological entities which are related to those drugs or disease. 
+
+Example Query: [paste JSON or link to ARAX??]
+
+* Interpretation of Lab Results--The inclusion of labs in model B allows the user to search for possible causes of bizarre lab results. If you get back a surprising lab result, one can construct a 1-hop query on our KP to see which diseases/medications have that particular lab result as a risk factor. If the patient is on a medication or has a disease returned by the query, it can offer a possible explanation for the result. If not, one can then use the query results to further investigate the cause of the result, either within Translator or some other external source. **NOTE: We do not recommend using our KP directly for clinical diagnosis. Only as a resource into possible avenues through which a clinician can further investigate. For more info, see the "Building the KP section below.**
+
+* Identification of Potential Unique Comorbidities-- The disease-to-disease predicates allow one to identify common and not-so-common comorbidities. However, this too must be interpreted with caution. One drawback to the Logistic Regression models (see below) is that it can lead to large weights for uncommon disease combinations. This is due, largely, to the scarcity of data points with unique comorbidity combinations. For instance, in an internal test performed by our group, we found that a disease affecting an organ present in males was returned as a high risk factor for a disease affecting an organ present in females. This is clearly a very interesting combination of comorbidities, since these organs are very rarely simultaneously present in a single individual. However, there have been a few documented cases of patients who exhibit both. The large weight given to the male-associated feature was due to a large imbalance between patients who exhibited both the feature and the female-associated outcome, and those who only had the former. Identification of such unique or contradictory results such as this can identify unique comorbidites which may have some very interesting underlying mechanisms worthy of further investigation. 
 
 ## Building The KP
 
@@ -24,21 +35,22 @@ We currently have two versions of our KP integrated into Translator.
 
 #### EHR Clinical Risk KG Model A Predicates: associated_with_increased_for and associated_with_decreased_for
 
-These predicates includes diseases and medications, indicated by a binary 1, 0 for whether they are present in a person's medical history or not. To include temporal information about our risk model, we split each patient's medical history into two separate data sets based on the date at which a given outcome was observed. For example, if patient X was diagnosed with disease D on January 1st 2021, then we would collect their medical history prior to that date. This allows some semblance of temporal information to be present, even if the model is not directly causal.
+This model includes diseases and medications as nodes, indicated by a binary 1, 0 for whether they are present in a person's medical history or not. The predicates linking those nodes allows for some degree of temporal influence, but is not explicitly a causal model. To include this temporal information, we split each patient's 5 year medical history into two separate data sets of three years and two years. We then selected the features we wish to train on from the 3 year period, and selected the outcome we wish to predict from the 5 year period. This allowed us to predict whether or not having certain features in the past influenced having different features in the future, thus giving us a a pseudo-predictive model. We caution the reader to not ascribe causal meaning to these relations, but instead use them as a first step in a possible causal analysis. 
 
 For each disease and medication, we first filter the features by using a chi-squared feature selector to obtain the most pertinent features, then we use those that subset to train the model. Finally, we pick the 100 largest coefficients (by magnitude) to include in the KG.
 
 #### EHR Clinical Risk KG Model B Predicates: associated_with_risk_for, parent(related to)
 
-The newest version of our KG is constructed in a simpler way than v1.0. We chose not to filter either by a chi-squared selector or the post-training feature selection and instead chose to focus on scaling our KP to include many more diseases and medications as well as labs. We scale the number of nodes up to [INSERT #] diseases, [INSERT #] of medications and [INSERT #] of labs.  As explained above, the lab results are split into lab_high and lab_low to indicate where in relation to common references ranges these results fall. Additionally, we have not added temporal information as we did in Model A. See Github #335. Therefore, the edges in Model B should be considered as associational edges rather than pseudo-predictive edges as before. We will integrate similar temporal information with an eye towards causality as we further develop our KP.
+The newest version of our KG is constructed in a simpler way than v1.0. We chose not to filter either by a chi-squared selector or the post-training feature selection and instead chose to focus on scaling our KP to include many more diseases and medications as well as labs.  As explained above, the lab results are split into lab_high and lab_low to indicate where in relation to common references ranges these results fall. Additionally, we have not added temporal information as we did in Model A. Therefore, the edges in Model B should be considered as associational edges rather than pseudo-predictive edges as before. See Github #335. We will integrate similar temporal information with an eye towards causality as we further develop our KP.
 
 **Graph Properties**
 * Disease nodes use Monarch Disease Ontology (MONDO) or Human Phenotype Ontology (HPO) identifiers, depending on the nature of the disease.
 * Medication nodes use CHEMBL or CHEBI identifiers, depending on the nature of the medication.
 * Laboratory results uses the [LOINC2HPO](https://hpo.jax.org/app/tools/loinc2hpo) tool to map LOINC codes to HPO identifiers.
 * Edge weights are given by <img src="https://github.com/NCATSTranslator/Translator-All/files/6379809/bm_theta.pdf" width=10> as explained above.
-* Edge predicates for v1.0 are "associated_with_increased_risk_for" if the coefficient is positive and "associated_with_decreased_risk_for" if the coefficient is negative.
-* Edge predicates for v2.0 are "associated_with_risk_for" and "biolink:related_to"
+* Edge predicates for model A are "associated_with_increased_risk_for" if the coefficient is positive and "associated_with_decreased_risk_for" if the coefficient is negative.
+* Edge predicates for model B are "associated_with_risk_for" and "biolink:related_to"
+
 
 
 ## Resources
