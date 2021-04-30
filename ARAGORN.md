@@ -66,6 +66,7 @@ This example shows the resultant a TRAPI query graph message (JSON) that uses th
     }
   } 
 }
+
 ```
 #### How to submit your query and get results
 TODO: Include preface here.
@@ -83,7 +84,7 @@ Then:
 
 In the sections below the submission area on the web page you will see an area for a "Successful response" or "Validation error" messages.
 
-#### TODO: Tips and common errors
+#### Tips and common errors
 TODO: Include preface here.
 
 ## Issue support
