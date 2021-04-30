@@ -33,18 +33,18 @@ Architecture Principles,  etc) (with any that are NOT using these standards mark
 
 **_Knowledge Providers Accessed_**
 * sri
-* clinical_risk_ehr
-* big_gim_ii_drug_response
-* big_gim_ii_tumor_gene_mutation
+* [clinical_risk_ehr](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
+* [big_gim_ii_drug_response](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)
+* [big_gim_ii_tumor_gene_mutation](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Tumor-gene-mutation-KP)
 * wellness
 * ontology
-* chp
-* cam
-* bte (service provider)
-* icees
-* genepro
-* molepro
-* cohd
+* [chp](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
+* [cam](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP)
+* [bte](https://github.com/NCATSTranslator/Translator-All/wiki/BioThings-Explorer-(BTE)) ([service provider](https://github.com/NCATSTranslator/Translator-All/wiki/Service-Provider))
+* [icees](https://github.com/NCATSTranslator/Translator-All/wiki/ICEES--Exposure-Provider)
+* [genepro](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
+* [molepro](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider)
+* [cohd](https://github.com/NCATSTranslator/Translator-All/wiki/COHD-KP)
 * automat/hetio
 * automat/hmdb
 * automat/biolink
