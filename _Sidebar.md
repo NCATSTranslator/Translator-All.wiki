@@ -10,7 +10,7 @@
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
 
 #### Autonomous Relay Agent (ARA)
-* [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent)
+* [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/ARAGORN)
 * [imProving Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/imProving-Agent)
 * [Explanatory Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Explanatory-Agent)
 * [Exploring Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exploring-Agent)
