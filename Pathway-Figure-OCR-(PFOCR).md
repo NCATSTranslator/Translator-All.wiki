@@ -9,6 +9,8 @@
 
 **_Use Cases_** - PFOCR adds entities, links and context for various query paths in [BTE](../BioThings-Explorer-(BTE)). See https://github.com/NCATSTranslator/testing/ for example tests.
 
+ * Query demo: https://pending.biothings.io/pfocr
+
 **_Knowledge Providers Accessed_** - PFOCR is a source of knowledge itself and will also be used to rank/sort paths in [BTE](../BioThings-Explorer-(BTE)) and may be adaptable to other ARAs and/or applications). As part of PFOCR's construction, it accesses the following sources:
 
  * PubMed Central https://www.ncbi.nlm.nih.gov/pmc/
