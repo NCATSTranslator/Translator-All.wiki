@@ -1,30 +1,18 @@
-## Template below serves as a guide for ARA tools
+## Pathway Figure OCR (PFOCR)
 
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**XXX Agent Tool Description** - (include a few sentences describing your tool, a high level explanation of what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below. 
+**Pathway Figure OCR (PFOCR)** is a collection of gene sets extracted from biological pathway figures published in the scientific literature. PFOCR is available as an API in BTE and via [a Shiny app](https://gladstone-bioinformatics.shinyapps.io/shiny-25years/) (wait a bit for it to load).
 
-_Sagan - is a XXX Agent tool. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki) to view the XXX Agent team page to view other tools._
-_Sagan is a citizen of distant epochs, hearts of the stars gathered by gravity how far away hearts of the stars are creatures of the cosmos and billions upon billions upon billions upon billions upon billions upon billions upon billions._
-
-* Technical User Guide to Sagan - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)
-* Guide for user on how to open an issue and find current issues to avoid duplicate issues
-* TRAPI link
-* Smart API Registry link
-* How to build your own instance for NCATS Deployment pipeline
+* TRAPI endpoint: https://api.bte.ncats.io/v1/query/
+* Smart API Registry link: https://smart-api.info/registry?q=dc91716f44207d2e1287c727f281d339
 
 **_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, 
-Architecture Principles,  etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
-* _Link_
-* _Link_
 
-**_Knowledge Providers Accessed_** - (List the KPs that you are integrated with). See example below.
-* _Genetics Provider_
-* _Molecular Provider_
+**_Knowledge Providers Accessed_** - PFOCR is a provider itself and doesn't access other providers, other than providers like PMC when the collection is being built.
 
-**_Source Code_** - (include links to your source code). See example below
-* _Jupyter notebook_
-* _Code file_
+**_Source Code_**
+* All source code is in https://github.com/wikipathways/pathway-figure-ocr
 
-**_External Documentation_** (List of urls for documentation sites). See example below. 
-* _https://www.imdb.com/title/tt0484244/_
+**_External Documentation_** 
+* [Codebook](https://github.com/wikipathways/pathway-figure-ocr/blob/master/codebook.md) and [latest paper](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02181-2)
