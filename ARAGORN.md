@@ -8,7 +8,7 @@ A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers r
 * Bridge the precision mismatch between data specificity in KPs and more abstract level of user queries.
 * Generalizes answer ranking.
 
-TODO: Add more details here. include how other KPs (answer coalesce, aragorn-ranker) are used.
+TODO: Add more details here. include how other KPs (strider, answer coalesce, aragorn-ranker) are used.
 
 ### Team Contact:
 
