@@ -20,14 +20,14 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 ## Modes of Access
 
-*TRAPI 1.0 endpoints (KG, one-hop, overlay):*
+*TRAPI 1.0 API endpoints (KG, one-hop, overlay):*
 
 * Asthma API: http://icees.renci.org:16340/apidocs
 * DILI API: https://icees.renci.org:16341/apidocs#/
 * UNC API: https://icees.renci.org:16335/apidocs *dummy data for developing SMC algorithm*
 * NIEHS API: https://icees.renci.org:16336/apidocs *dummy data for developing SMC algorithm*
 * Duke API: https://icees.renci.org:16337/apidocs *dummy data for developing SMC algorithm*
-* ICEES+ UI: http://robokop.renci.org:11633
+* ICEES+ UI: http://robokop.renci.org:11633 *asthma use case only
 
 *SmartAPI endpoint:*
 
