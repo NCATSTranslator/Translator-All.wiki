@@ -2,19 +2,16 @@
 
 # Description
 
-## Integrated Clinical and Environmental Exposures (ICEES+) Exposures Provider
+## Integrated Clinical and Environmental Exposures (ICEES+)
 
-* Patient and participant clinical/survey data + environmental exposures data
-* Integrated at patient- and visit-level
-* Use cases:
-  * UNC Health asthma and related common respiratory disorders (UNC Health electronic health record [EHR] data, exposures data)
-  * UNC Health - Environmental Polymorphisms Registry (EPR) asthma cohort (UNC Health EHR data, EPR survey data, EPR SNP data, exposures data)
-  * Drug-induced liver injury cohort (DILI) (DILI Network survey data, SNP data, UNC Health EHR data and exposures data on subset) *under development*
-  * Rare respiratory disorders: primary ciliary dyskenesia, cystic fibrosis, idiopathic bronchiecstasis (UNC PCD registry survey data, UNC Health EHR data, exposures data) *under development*
-  * Coronavirus infection (UNC Health EHR data, exposures data)
+ICEES+ provides a regulatory-compliant, open framework and approach for exposing and exploring sensitive patient data (e.g., electronic health records, survey data) that have been integrated with a variety of public environmental exposures data (e.g., airborne pollutants, major roadways/highways, landfills, concentrated animal farming operations, socio-economic exposures). The design of ICEES is use-case driven, with different use cases provisioning different data elements and sources.
 
-## Team Contact:
-Kara Fecho
+## Use Cases:
+  * Asthma and related common respiratory disorders
+  * Primary ciliary dyskinesia and related rare respiratory disordewr
+  * Drug-induced liver injury
+  * Rare disease phenotypes
+  * Coronavirus infection
 
 # Interfaces
 
@@ -47,7 +44,7 @@ Kara Fecho
 * Biolink predicate options:
   * biolink:correlated_with
 
-## Knowledge Sources
+## Knowledge Sources Accessed
 
 * UNC Health electronic health record system data
 * NIEHS EPR participant data
