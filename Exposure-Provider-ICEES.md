@@ -31,7 +31,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 *SmartAPI endpoints:*
 
-* ICEES SmartAPI: http://smart-api.info/registry?q=icees&tags=translator
+* ICEES+ Asthma SmartAPI: http://smart-api.info/registry?q=icees&tags=translator
 * Airborne Pollutant Exposures SmartAPI: http://smart-api.info/registry?q=airborne&tags=translator
 * Roadway Exposures SmartAPI: http://smart-api.info/registry?q=exposures&tags=translator
 * Socio-environmental Exposures SmartAPI: http://smart-api.info/registry?q=socio&tags=translator
