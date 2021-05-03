@@ -36,7 +36,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * Roadway Exposures SmartAPI: http://smart-api.info/registry?q=exposures&tags=translator
 * Socio-environmental Exposures SmartAPI: http://smart-api.info/registry?q=socio&tags=translator
 
-## Issues should be posted in the [ICEES GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues)
+## Issues should be posted in the [ICEES API GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues)
 
 ## Subject-predicate-object associations
 
