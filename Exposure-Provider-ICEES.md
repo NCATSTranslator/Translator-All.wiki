@@ -9,7 +9,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 ## Use Cases
 
   * Asthma and related common respiratory disorders
-  * Primary ciliary dyskinesia and related rare respiratory disordewr
+  * Primary ciliary dyskinesia and related rare respiratory disorders
   * Drug-induced liver injury
   * Rare disease phenotypes
   * Coronavirus infection
