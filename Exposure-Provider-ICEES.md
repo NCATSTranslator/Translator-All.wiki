@@ -29,7 +29,12 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * Duke API: https://icees.renci.org:16337/apidocs *dummy data for developing SMC algorithm*
 * ICEES+ UI: http://robokop.renci.org:11633 *asthma use case only
 
-*SmartAPI endpoint:*
+*SmartAPI endpoints:*
+
+* ICEES SmartAPI: http://smart-api.info/registry?q=icees&tags=translator
+* Airborne Pollutant Exposures SmartAPI: http://smart-api.info/registry?q=airborne&tags=translator
+* Roadway Exposures SmartAPI: http://smart-api.info/registry?q=exposures&tags=translator
+* Socio-environmental Exposures SmartAPI: http://smart-api.info/registry?q=socio&tags=translator
 
 ## Issues should be posted in the [ICEES GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues)
 
