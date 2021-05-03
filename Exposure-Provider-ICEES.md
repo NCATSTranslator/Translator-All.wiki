@@ -6,26 +6,32 @@
 
 ICEES+ provides a regulatory-compliant, open framework and approach for exposing and exploring sensitive patient data (e.g., electronic health records, survey data) that have been integrated with a variety of public environmental exposures data (e.g., airborne pollutants, major roadways/highways, landfills, concentrated animal farming operations, socio-economic exposures). The design of ICEES is use-case driven, with different use cases provisioning different data elements and sources.
 
-## Use Cases:
+## Use Cases
+
   * Asthma and related common respiratory disorders
   * Primary ciliary dyskinesia and related rare respiratory disordewr
   * Drug-induced liver injury
   * Rare disease phenotypes
   * Coronavirus infection
 
-# Interfaces
-
-## ICEES+ Open APIs
+# Technical User Guide
 
 * [Example queries](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
-* API KP: http://icees.renci.org:16340/apidocs [compliant with TRAPI 1.0]
-* 2 * N KG API: https://icees.renci.org:16340/apidocs/#/default/post_knowledge_graph
-* One-hop KG API: https://icees.renci.org:16340/apidocs#/reasoner/knowledge_graph_one_hop_query_post [compliant with TRAPI 1.0]
-* Overlay KG API: https://icees.renci.org:16340/apidocs#/default/knowledge_graph_overlay_knowledge_graph_overlay_post [compliant with TRAPI 1.0]
-* API UNC: https://icees.renci.org:16335/apidocs *dummy data for developing SMC algorithm*
-* API NIEHS: https://icees.renci.org:16336/apidocs *dummy data for developing SMC algorithm*
-* API Duke: https://icees.renci.org:16337/apidocs *dummy data for developing SMC algorithm*
+
+## Modes of Access
+
+* TRAPI 1.0 endpoints (KG, one-hop, overlay):*
+
+* Asthma API: http://icees.renci.org:16340/apidocs
+* DILI API: https://icees.renci.org:16341/apidocs#/
+* UNC API: https://icees.renci.org:16335/apidocs *dummy data for developing SMC algorithm*
+* NIEHS API: https://icees.renci.org:16336/apidocs *dummy data for developing SMC algorithm*
+* Duke API: https://icees.renci.org:16337/apidocs *dummy data for developing SMC algorithm*
 * ICEES+ UI: http://robokop.renci.org:11633
+
+* SmartAPI endpoint:*
+
+## Issues should be posted in the [ICEES GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues)
 
 ## Subject-predicate-object associations
 
