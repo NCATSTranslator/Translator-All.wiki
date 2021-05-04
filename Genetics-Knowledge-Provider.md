@@ -12,7 +12,7 @@ The Genetics Provider Team is composed of members from the Broad Institute's Fla
 * Maria Costanzo - Manager, Knowledge Portals
 
 **_Team Tools_** - (List all tools supported/maintained/created by this team. Each item must be a link within this wiki that takes the user to the tool page that includes a high level explanation what is this tool used for, link to SmartAPI registration which will give the metadata about the resource, and a how-to guide for the tools.) See example below.
-* [Genetics KP](https://translator.broadinstitute.org/genetics_provider/trapi/v1.0): A tool to curate genetic associations for complex diseases, interpret their biological effects, and make these data available to the Translator project effort.
+* [Genetics KP](https://smart-api.info/ui/99592dd5fc3a69d3ed27692f3f278e47): A tool to curate genetic associations for complex diseases, interpret their biological effects, and make these data available to the Translator project through the Translator API (trapi).
 
 # Interfaces
 
