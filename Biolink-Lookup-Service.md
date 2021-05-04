@@ -4,4 +4,7 @@ The [Biolink Model](https://biolink.github.io/biolink-model/) defines a set of c
 
 The [Biolink Lookup Service](https://bl-lookup-sri.renci.org/apidocs/) provides a computational interface to the model, including access to previous versions.
 
-* Github Repository: https://github.com/TranslatorSRI/bl_lookup
+## Links
+
+* **Github Repository**: https://github.com/TranslatorSRI/bl_lookup
+* **
