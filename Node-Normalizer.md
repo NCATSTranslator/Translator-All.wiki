@@ -150,10 +150,6 @@ For examples of service usage, see the example [notebook](documentation/NodeNorm
 
 Nodenormalizer runs as a pair of docker containers, one running a redis-server, and one running the webserver.  Details for standing up these docker containers, loading them with data, and deploying them is found at the README file on the [github repository](https://github.com/TranslatorSRI/NodeNormalization)
 
-# Interfaces
-
-https://nodenormalization-sri.renci.org/docs
-
 # Links
 
 * **Live Interface** https://nodenormalization-sri.renci.org/docs
