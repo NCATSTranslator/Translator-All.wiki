@@ -36,11 +36,11 @@ for standing up a new instance of the service.
 
 https://nodenormalization-sri.renci.org/docs
 
-# Source Code
+# Links
 
-<!-- List of urls for repositories ------------------------------------------------------------------------------------>
-
-* https://github.com/TranslatorSRI/NodeNormalization
+* **Live Interface** https://nodenormalization-sri.renci.org/docs
+* **Github Repository** https://github.com/TranslatorSRI/NodeNormalization
+* **SmartAPI Registry** http://smart-api.info/registry?q=95b84739a360f89aff4ea1364c2ac242
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
