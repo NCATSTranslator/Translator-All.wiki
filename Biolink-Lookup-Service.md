@@ -4,6 +4,12 @@ The [Biolink Model](https://biolink.github.io/biolink-model/) defines a set of c
 
 The [Biolink Lookup Service](https://bl-lookup-sri.renci.org/apidocs/) provides a computational interface to the model, including access to previous versions.
 
+## Usage
+
+The Biolink Lookup Service is a convenient wrapper around the [Biolink Model Toolkit](https://github.com/biolink/biolink-model-toolkit).  It is not a TRAPI service, but instead allows users to find ancestors, descendants, and properties of biolink categories and predicates.  For example, the following curl string will look up the ancestors of the chemical substance category in version 1.3.9 of the biolink model:
+
+https://bl-lookup-sri.renci.org/bl/chemical_substance/ancestors?version=1.3.9
+
 ## Links
 
 * **Running Instance**: https://bl-lookup-sri.renci.org/apidocs/
