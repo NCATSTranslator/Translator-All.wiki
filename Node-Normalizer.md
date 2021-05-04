@@ -26,6 +26,9 @@ Most users of NodeNormalization can access it via the public
 [service](https://nodenormalization-sri.renci.org/apidocs) but instructions follow
 for standing up a new instance of the service.
 
+#Usage
+
+#Deployment
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
