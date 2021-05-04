@@ -1,5 +1,7 @@
 ## Introduction
 
+The operation of Translator relies heavily on Compact URIs (CURIEs); see [here](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) for a Translator glossary.
+
 This [service](https://name-resolution-sri.renci.org/docs) takes lexical strings and attempts to map them to identifiers (curies) from a vocabulary or ontology.  The lookup is not exact, but includes partial matches.
 
 Multiple results may be returned representing possible conceptual matches, but all of the identifiers have been 
