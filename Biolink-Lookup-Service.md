@@ -6,5 +6,6 @@ The [Biolink Lookup Service](https://bl-lookup-sri.renci.org/apidocs/) provides 
 
 ## Links
 
+* **Running Instance**: https://bl-lookup-sri.renci.org/apidocs/
 * **Github Repository**: https://github.com/TranslatorSRI/bl_lookup
-* **
+* **SmartAPI Registration**: http://smart-api.info/registry?q=9df83f691d5fa0d8eb9c9f5f6b6ebb39
