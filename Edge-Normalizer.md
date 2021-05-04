@@ -12,8 +12,24 @@ Most users will use the [public service](https://edgenormalization-sri.renci.org
 
 ## Basic Usage
 
-Examples of calling the service are given in the [examples notebook](https://github.com/TranslatorSRI/EdgeNormalization/tree/master/documentation/EdgeNormalization.ipynb).
+The Edge Normalizer has a single non-TRAPI endpoint, `/resolve_predicate`, which takes a CURIE representing a relationship, and returns the best match in the biolink model for that query.
 
+CURL Example:
+```
+curl -X GET "https://edgenormalization-sri.renci.org/resolve_predicate?predicate=SEMMEDDB%3ACAUSES&version=latest" -H  "accept: application/json"
+```
+
+Response:
+```
+{
+  "SEMMEDDB:CAUSES": {
+    "identifier": "biolink:causes",
+    "label": "causes"
+  }
+}
+```
+
+More examples of calling the service, including calling with multiple input CURIES, are given in the [examples notebook](https://github.com/TranslatorSRI/EdgeNormalization/tree/master/documentation/EdgeNormalization.ipynb).
 
 ## Further Usage Documentation
 
