@@ -54,9 +54,94 @@ Response:
 }
 ```
 
-To determine whether Node Normalization is likely to be useful, check /get_semantic_types, which lists the BioLink
-semantic types for which normalization has been attempted, and /get_curie_prefixes,
-which lists the number of times each prefix is used for a semantic type.
+## TRAPI Interface
+
+The endpoint above can be used to send individual identifiers to be normalized.  Additionally, the Node Normalizer can accept a TRAPI message at its `/response` endpoint.  It will then normalize each node in the Knowledge Graph portion of the TRAPI message, and update the results as well.
+
+```
+curl -X 'POST' \
+  'https://nodenormalization-sri.renci.org/response' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{"message": {
+        "query_graph": {
+            "nodes": {
+                "n1": {
+                    "id": "HGNC:11603",
+                    "category": [
+                        "biolink:Gene"
+                    ]
+                },
+                "n2": {
+                    "category": [
+                        "biolink:Disease"
+                    ]
+                }
+            },
+            "edges": {
+                "e1": {
+                    "subject": "n1",
+                    "object": "n2"
+                }
+            }
+        },
+        "knowledge_graph": {
+            "nodes": {
+                "HGNC:11603": {
+                    "name": "TBX4",
+                    "category": [
+                        "biolink:Gene"
+                    ]
+                },
+                "DOID:3083": {
+                    "name": "chronic obstructive pulmonary disease",
+                    "category": [
+                        "biolink:Disease"
+                    ]
+                }
+            },
+            "edges": {
+                "2d38345a-e9bf-4943-accb-dccba351dd04": {
+                    "subject": "NCBIGene:9496",
+                    "object": "DOID:3083",
+                    "predicate": "biolink:related_to",
+                    "relation": "RO:0003304"
+                }
+            }
+        },
+        "results": [
+            {
+                "node_bindings": {
+                    "n1": [
+                        {
+                            "id": "HGNC:11603"
+                        }
+                    ],
+                    "n2": [
+                        {
+                            "id": "DOID:3083"
+                        }
+                    ]
+                },
+                "edge_bindings": {
+                    "e1": [
+                        {
+                            "id": "2d38345a-e9bf-4943-accb-dccba351dd04"
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}'
+```
+
+Response:
+```
+{"message":{"query_graph":{"nodes":{"n1":{"id":"NCBIGene:9496","category":["biolink:Gene"],"is_set":false},"n2":{"id":null,"category":["biolink:Disease"],"is_set":false}},"edges":{"e1":{"subject":"n1","object":"n2","predicate":null,"relation":null}}},"knowledge_graph":{"nodes":{"NCBIGene:9496":{"category":["biolink:Gene","biolink:Gene","biolink:GenomicEntity","biolink:MolecularEntity","biolink:BiologicalEntity","biolink:NamedThing","biolink:Entity"],"name":"TBX4","attributes":[{"type":"biolink:same_as","value":["NCBIGene:9496","ENSEMBL:ENSG00000121075","HGNC:11603","UniProtKB:P57082"],"name":"same_as","url":null,"source":null}]},"MONDO:0005002":{"category":["biolink:Disease","biolink:Disease","biolink:DiseaseOrPhenotypicFeature","biolink:BiologicalEntity","biolink:NamedThing","biolink:Entity"],"name":"chronic obstructive pulmonary disease","attributes":[{"type":"biolink:same_as","value":["MONDO:0005002","DOID:3083","EFO:0000341","UMLS:C0024117","MESH:D029424","NCIT:C3199","SNOMEDCT:13645005","HP:0006510"],"name":"same_as","url":null,"source":null}]}},"edges":{"2d38345a-e9bf-4943-accb-dccba351dd04":{"subject":"NCBIGene:9496","object":"MONDO:0005002","predicate":"biolink:related_to","relation":"RO:0003304","attributes":null}}},"results":[{"node_bindings":{"n1":[{"id":"NCBIGene:9496"}],"n2":[{"id":"MONDO:0005002"}]},"edge_bindings":{"e1":[{"id":"2d38345a-e9bf-4943-accb-dccba351dd04"}]}}]},"logs":null,"status":null}
+```
+
+## Further Usage Documentation
 
 For examples of service usage, see the example [notebook](documentation/NodeNormalization.ipynb).
 
