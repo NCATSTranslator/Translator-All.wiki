@@ -16,21 +16,18 @@ and makes sure that CURIE prefixes are BioLink Model compliant.  The NodeNormali
 is independent of Babel and as improved identifier equivalence tools are developed, their results
 can be easily incorporated.
 
+# Usage
+
 To determine whether Node Normalization is likely to be useful, check /get_semantic_types, which lists the BioLink
 semantic types for which normalization has been attempted, and /get_curie_prefixes,
 which lists the number of times each prefix is used for a semantic type.
 
 For examples of service usage, see the example [notebook](documentation/NodeNormalization.ipynb).
 
-Most users of NodeNormalization can access it via the public
-[service](https://nodenormalization-sri.renci.org/docs) but instructions follow
-for standing up a new instance of the service.
-
-# Usage
 
 # Deployment
 
-<!--------------------------------------------------------------------------------------------------------------------->
+Nodenormalizer runs as a pair of docker containers, one running a redis-server, and one running the webserver.  Details for standing up these docker containers, loading them with data, and deploying them is found at the README file on the [github repository](https://github.com/TranslatorSRI/NodeNormalization)
 
 # Interfaces
 
