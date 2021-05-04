@@ -6,9 +6,18 @@ The [Biolink Lookup Service](https://bl-lookup-sri.renci.org/apidocs/) provides 
 
 ## Usage
 
-The Biolink Lookup Service is a convenient wrapper around the [Biolink Model Toolkit](https://github.com/biolink/biolink-model-toolkit).  It is not a TRAPI service, but instead allows users to find ancestors, descendants, and properties of biolink categories and predicates.  For example, the following curl string will look up the ancestors of the chemical substance category in version 1.3.9 of the biolink model:
+The Biolink Lookup Service is a convenient wrapper around the [Biolink Model Toolkit](https://github.com/biolink/biolink-model-toolkit).  It is not a TRAPI service, but instead allows users to find ancestors, descendants, and properties of biolink categories and predicates.  For example, the following curl string will look up the ancestors of the chemical substance category in version 1.7.0 of the biolink model:
 
-https://bl-lookup-sri.renci.org/bl/chemical_substance/ancestors?version=1.3.9
+```
+curl -X GET "https://bl-lookup-sri.renci.org/bl/chemical_substance/ancestors?version=1.7.0" -H "accept: application/json"
+```
+
+Response:
+```
+["biolink:MolecularEntity","biolink:BiologicalEntity","biolink:NamedThing","biolink:Entity"]
+```
+
+Many more examples can be seen in the [Documentation Notebook](https://github.com/TranslatorSRI/bl_lookup/blob/master/documentation/BiolinkLookup.ipynb)
 
 ## Links
 
