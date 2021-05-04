@@ -265,7 +265,7 @@ Response:
 
 ## Further Usage Documentation
 
-For examples of service usage, see the example [notebook](https://github.com/TranslatorSRI/NodeNormalization/documentation/tree/master/NodeNormalization.ipynb).
+For examples of service usage, see the example [notebook](https://github.com/TranslatorSRI/NodeNormalization/tree/master/documentation/NodeNormalization.ipynb).
 
 
 # Deployment
