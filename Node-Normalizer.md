@@ -274,7 +274,7 @@ Nodenormalizer runs as a pair of docker containers, one running a redis-server, 
 
 ## Issues
 
-For reporting or reviewing issues related to Node Normalization, visit the [Github Issues](https://github.com/TranslatorSRI/NodeNormalization/Issues).
+For reporting or reviewing issues related to Node Normalization, visit the [Github Issues](https://github.com/TranslatorSRI/NodeNormalization/issues).
 
 # Links
 
