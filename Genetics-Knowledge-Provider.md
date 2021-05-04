@@ -2,7 +2,7 @@
 
 **Team Description**
 
-The Genetics Provider Team is composed of members from the Broad Institute's Flannick Lab. The lab's focus is on genetic association studies, teasing out signals from statistical analysis of population genetic studies. The Genetics KP REST server data includes gene to disease correlation measures, as well as the results of applying quatitative in solico methods such as the Richards and McArthy algorithms to leverage multiple datasets.
+The Genetics Provider Team is composed of members from the Broad Institute's Flannick Lab. The lab's focus is on genetic association studies, teasing out signals from statistical analysis of population genetic studies. The Genetics KP REST server data includes gene to disease correlation measures, as well as the results of applying quatitative in solico methods such as the Richards and Magma algorithms to leverage multiple datasets.
 
 **_Team Members_**
 * Jason Flannick - Principal Investigator and Team Lead
