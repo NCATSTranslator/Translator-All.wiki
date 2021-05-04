@@ -45,7 +45,13 @@ Response:
       {"identifier":"HMDB:HMDB0002111"},
       {"identifier":"KEGG.COMPOUND:C00001","label":"H2O"},
       {"identifier":"INCHIKEY:IKBQPNVYXHKVJS-LVZFUZTISA-N"}],
-    "type":["biolink:ChemicalSubstance","biolink:Entity","biolink:NamedThing","biolink:BiologicalEntity","biolink:MolecularEntity"]}}
+    "type":["biolink:ChemicalSubstance",
+            "biolink:Entity", 
+            "biolink:NamedThing",
+            "biolink:BiologicalEntity",
+            "biolink:MolecularEntity"]
+  }
+}
 ```
 
 To determine whether Node Normalization is likely to be useful, check /get_semantic_types, which lists the BioLink
