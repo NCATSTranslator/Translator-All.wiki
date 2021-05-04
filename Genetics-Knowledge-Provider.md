@@ -11,7 +11,7 @@ The Genetics Provider Team is composed of members from the Broad Institute's Fla
 **_Team Members_**
 * Jason Flannick - Principal Investigator and Team Lead
 * Noel Burt -  Director, Operations and Development, Knowledge Portals
-* Marc Duby (mduby@broadinstitute.org) - Principal Software Engineer - contact with questions_
+* Marc Duby (mduby@broadinstitute.org) - Principal Software Engineer - (_contact with questions_)
 * Ryan Koesterer - Senior Computational Analyst
 * Maria Costanzo - Manager, Knowledge Portals
 
