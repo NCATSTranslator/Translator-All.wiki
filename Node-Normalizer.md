@@ -18,6 +18,36 @@ can be easily incorporated.
 
 # Usage
 
+## Basic Usage
+
+The Node Normalizer contains both TRAPI and non-TRAPI interfaces.   The simplest usage is to send a curie (or a list of curies to the `/get_normalized_nodes` endpoint.  There are both GET and POST versions of this function.
+
+CURL Example:
+```
+curl -X 'GET' \
+  'https://nodenormalization-sri.renci.org/get_normalized_nodes?curie=MESH%3AD014867' \                    
+  -H 'accept: application/json'
+```
+
+Response:
+```
+{"MESH:D014867":
+  {"id":
+    {"identifier":"PUBCHEM.COMPOUND:22247451","label":"Hydron;hydroxide"},
+     "equivalent_identifiers":[
+      {"identifier":"PUBCHEM.COMPOUND:22247451","label":"Hydron;hydroxide"},
+      {"identifier":"PUBCHEM.COMPOUND:962","label":"Water"},
+      {"identifier":"CHEMBL.COMPOUND:CHEMBL1098659","label":"WATER"},
+      {"identifier":"UNII:059QF0KO0R"},
+      {"identifier":"CHEBI:15377","label":"water"},
+      {"identifier":"DRUGBANK:DB09145"},
+      {"identifier":"MESH:D014867","label":"Water"},
+      {"identifier":"HMDB:HMDB0002111"},
+      {"identifier":"KEGG.COMPOUND:C00001","label":"H2O"},
+      {"identifier":"INCHIKEY:IKBQPNVYXHKVJS-LVZFUZTISA-N"}],
+    "type":["biolink:ChemicalSubstance","biolink:Entity","biolink:NamedThing","biolink:BiologicalEntity","biolink:MolecularEntity"]}}
+```
+
 To determine whether Node Normalization is likely to be useful, check /get_semantic_types, which lists the BioLink
 semantic types for which normalization has been attempted, and /get_curie_prefixes,
 which lists the number of times each prefix is used for a semantic type.
