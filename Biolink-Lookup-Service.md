@@ -21,7 +21,11 @@ Many more examples can be seen in the [Documentation Notebook](https://github.co
 
 ## Reporting an Issue
 
-Issues with the Biolink Lookup Service can be reported at the services github repository [here](https://github.com/TranslatorSRI/bl_lookup/issues).
+Issues with the Biolink Lookup Service can be reported and viewed at the services github repository [here](https://github.com/TranslatorSRI/bl_lookup/issues).
+
+## Deployment
+
+The service can be built into a docker container, deployable using docker or kubernetes.  Details are given in the [github README](https://github.com/TranslatorSRI/bl_lookup)
 
 ## Links
 
