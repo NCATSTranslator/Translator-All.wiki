@@ -4,7 +4,6 @@
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
-This utility takes raw data about concept edges and resolves their `relation` values onto `predicate` types of the [Biolink Model](https://github.com/biolink/biolink-model/) .
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
