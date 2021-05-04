@@ -43,4 +43,5 @@ https://nodenormalization-sri.renci.org/docs
 
 # External Documentation
 
-T.B.A.
+[Github README](https://github.com/TranslatorSRI/NodeNormalization/blob/master/README.md)
+
