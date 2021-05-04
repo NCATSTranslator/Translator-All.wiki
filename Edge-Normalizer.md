@@ -10,18 +10,21 @@ Most users will use the [public service](https://edgenormalization-sri.renci.org
 
 Examples of calling the service are given in the [examples notebook](documentation/EdgeNormalization.ipynb).
 
-# Interfaces
 
-https://edgenormalization-sri.renci.org/docs
+## Further Usage Documentation
 
-# Source Code
+For examples of service usage, see the example [notebook](https://github.com/TranslatorSRI/EdgeNormalization/documentation/EdgeNormalization.ipynb).
 
-<!-- List of urls for repositories ------------------------------------------------------------------------------------>
+# Deployment
 
-* https://github.com/TranslatorSRI/EdgeNormalization
+Nodenormalizer runs as a pair of docker containers, one running a redis-server, and one running the webserver.  Details for standing up these docker containers, loading them with data, and deploying them is found at the README file on the [github repository](https://github.com/TranslatorSRI/NodeNormalization)
 
-<!--------------------------------------------------------------------------------------------------------------------->
+## Issues
 
-# External Documentation
+For reporting or reviewing issues related to Node Normalization, visit the [Github Issues](https://github.com/TranslatorSRI/NodeNormalization/issues).
 
-T.B.A.
+# Links
+
+* **Live Interface** https://nodenormalization-sri.renci.org/docs
+* **Github Repository** https://github.com/TranslatorSRI/NodeNormalization
+* **SmartAPI Registry** http://smart-api.info/registry?q=95b84739a360f89aff4ea1364c2ac242
