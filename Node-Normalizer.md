@@ -138,7 +138,129 @@ curl -X 'POST' \
 
 Response:
 ```
-{"message":{"query_graph":{"nodes":{"n1":{"id":"NCBIGene:9496","category":["biolink:Gene"],"is_set":false},"n2":{"id":null,"category":["biolink:Disease"],"is_set":false}},"edges":{"e1":{"subject":"n1","object":"n2","predicate":null,"relation":null}}},"knowledge_graph":{"nodes":{"NCBIGene:9496":{"category":["biolink:Gene","biolink:Gene","biolink:GenomicEntity","biolink:MolecularEntity","biolink:BiologicalEntity","biolink:NamedThing","biolink:Entity"],"name":"TBX4","attributes":[{"type":"biolink:same_as","value":["NCBIGene:9496","ENSEMBL:ENSG00000121075","HGNC:11603","UniProtKB:P57082"],"name":"same_as","url":null,"source":null}]},"MONDO:0005002":{"category":["biolink:Disease","biolink:Disease","biolink:DiseaseOrPhenotypicFeature","biolink:BiologicalEntity","biolink:NamedThing","biolink:Entity"],"name":"chronic obstructive pulmonary disease","attributes":[{"type":"biolink:same_as","value":["MONDO:0005002","DOID:3083","EFO:0000341","UMLS:C0024117","MESH:D029424","NCIT:C3199","SNOMEDCT:13645005","HP:0006510"],"name":"same_as","url":null,"source":null}]}},"edges":{"2d38345a-e9bf-4943-accb-dccba351dd04":{"subject":"NCBIGene:9496","object":"MONDO:0005002","predicate":"biolink:related_to","relation":"RO:0003304","attributes":null}}},"results":[{"node_bindings":{"n1":[{"id":"NCBIGene:9496"}],"n2":[{"id":"MONDO:0005002"}]},"edge_bindings":{"e1":[{"id":"2d38345a-e9bf-4943-accb-dccba351dd04"}]}}]},"logs":null,"status":null}
+{
+   "logs" : null,
+   "message" : {
+      "knowledge_graph" : {
+         "edges" : {
+            "2d38345a-e9bf-4943-accb-dccba351dd04" : {
+               "attributes" : null,
+               "object" : "MONDO:0005002",
+               "predicate" : "biolink:related_to",
+               "relation" : "RO:0003304",
+               "subject" : "NCBIGene:9496"
+            }
+         },
+         "nodes" : {
+            "MONDO:0005002" : {
+               "attributes" : [
+                  {
+                     "name" : "same_as",
+                     "source" : null,
+                     "type" : "biolink:same_as",
+                     "url" : null,
+                     "value" : [
+                        "MONDO:0005002",
+                        "DOID:3083",
+                        "EFO:0000341",
+                        "UMLS:C0024117",
+                        "MESH:D029424",
+                        "NCIT:C3199",
+                        "SNOMEDCT:13645005",
+                        "HP:0006510"
+                     ]
+                  }
+               ],
+               "category" : [
+                  "biolink:Disease",
+                  "biolink:Disease",
+                  "biolink:DiseaseOrPhenotypicFeature",
+                  "biolink:BiologicalEntity",
+                  "biolink:NamedThing",
+                  "biolink:Entity"
+               ],
+               "name" : "chronic obstructive pulmonary disease"
+            },
+            "NCBIGene:9496" : {
+               "attributes" : [
+                  {
+                     "name" : "same_as",
+                     "source" : null,
+                     "type" : "biolink:same_as",
+                     "url" : null,
+                     "value" : [
+                        "NCBIGene:9496",
+                        "ENSEMBL:ENSG00000121075",
+                        "HGNC:11603",
+                        "UniProtKB:P57082"
+                     ]
+                  }
+               ],
+               "category" : [
+                  "biolink:Gene",
+                  "biolink:Gene",
+                  "biolink:GenomicEntity",
+                  "biolink:MolecularEntity",
+                  "biolink:BiologicalEntity",
+                  "biolink:NamedThing",
+                  "biolink:Entity"
+               ],
+               "name" : "TBX4"
+            }
+         }
+      },
+      "query_graph" : {
+         "edges" : {
+            "e1" : {
+               "object" : "n2",
+               "predicate" : null,
+               "relation" : null,
+               "subject" : "n1"
+            }
+         },
+         "nodes" : {
+            "n1" : {
+               "category" : [
+                  "biolink:Gene"
+               ],
+               "id" : "NCBIGene:9496",
+               "is_set" : false
+            },
+            "n2" : {
+               "category" : [
+                  "biolink:Disease"
+               ],
+               "id" : null,
+               "is_set" : false
+            }
+         }
+      },
+      "results" : [
+         {
+            "edge_bindings" : {
+               "e1" : [
+                  {
+                     "id" : "2d38345a-e9bf-4943-accb-dccba351dd04"
+                  }
+               ]
+            },
+            "node_bindings" : {
+               "n1" : [
+                  {
+                     "id" : "NCBIGene:9496"
+                  }
+               ],
+               "n2" : [
+                  {
+                     "id" : "MONDO:0005002"
+                  }
+               ]
+            }
+         }
+      ]
+   },
+   "status" : null
+}
 ```
 
 ## Further Usage Documentation
