@@ -8,7 +8,7 @@ The [Biolink Lookup Service](https://bl-lookup-sri.renci.org/apidocs/) can find 
 
 Most users will use the [public service](https://edgenormalization-sri.renci.org), but instructions for deploying a new instance are given below.
 
-Examples of calling the service are given in the [examples notebook](documentation/EdgeNormalization.ipynb).
+Examples of calling the service are given in the [examples notebook](https://github.com/TranslatorSRI/EdgeNormalization/tree/master/documentation/EdgeNormalization.ipynb).
 
 
 ## Further Usage Documentation
