@@ -16,8 +16,6 @@ The Genetics Provider Team is composed of members from the Broad Institute's Fla
 
 **_Data Available_**
 The Genetics KP provides the following data
-
-## Currently Available
 * Richards method gene/phenotype associations
   * Forgetta V, Jiang L, Vulpescu NA, et al. An Effector Index to Predict Causal Genes at GWAS Loci. Submitted for publication, 2020.
         [BioRxiv](https://www.biorxiv.org/content/10.1101/2020.06.28.171561v1)
