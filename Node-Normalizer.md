@@ -28,8 +28,7 @@ for standing up a new instance of the service.
 
 # Usage
 
-# 
-Deployment
+# Deployment
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
