@@ -19,6 +19,10 @@ Response:
 
 Many more examples can be seen in the [Documentation Notebook](https://github.com/TranslatorSRI/bl_lookup/blob/master/documentation/BiolinkLookup.ipynb)
 
+## Reporting an Issue
+
+Issues with the Biolink Lookup Service can be reported at the services github repository [here](https://github.com/TranslatorSRI/bl_lookup/issues).
+
 ## Links
 
 * **Running Instance**: https://bl-lookup-sri.renci.org/apidocs/
