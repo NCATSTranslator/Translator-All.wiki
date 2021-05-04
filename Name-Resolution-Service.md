@@ -5,7 +5,6 @@ This [service](https://name-resolution-sri.renci.org/docs) takes lexical strings
 Multiple results may be returned representing possible conceptual matches, but all of the identifiers have been 
 correctly normalized using the [NodeNormalization service](https://nodenormalization-sri.renci.org/apidocs).
 
-See the documentation [notebook](documentation/NameResolution.ipynb) for examples of use.
 
 ## Usage
 
@@ -20,11 +19,11 @@ Response:
 ["biolink:MolecularEntity","biolink:BiologicalEntity","biolink:NamedThing","biolink:Entity"]
 ```
 
-Many more examples can be seen in the [Documentation Notebook](https://github.com/TranslatorSRI/bl_lookup/blob/master/documentation/BiolinkLookup.ipynb)
+Many more examples can be seen in the [Documentation Notebook](https://github.com/TranslatorSRI/NameResolution/blob/master/documentation/NameResolution.ipynb)
 
 ## Reporting an Issue
 
-Issues with the Biolink Lookup Service can be reported and viewed at the services github repository [here](https://github.com/TranslatorSRI/bl_lookup/issues).
+Issues with the Name Resolution Service can be reported and viewed at the services github repository [here](https://github.com/TranslatorSRI/NameResolution/issues).
 
 ## Deployment
 
