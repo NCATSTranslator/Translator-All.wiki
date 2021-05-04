@@ -26,7 +26,7 @@ TODO: Disclose more team members?
 
 This tool performs a ranking operation which relies on data from numerous ARAGORN agent services. The services are called in the following order, each passing their output to the next service as an input:
 
-_```Strider -> (optional) Answer Coalesce (graph, ontology and proerty) -> Node normalization -> and one or all of the ARAGORN Ranker services (omnicorp overlay, score or weight correctness) -> final output.```_
+_```Strider -> (optional) Answer Coalesce (graph, ontology and proerty) -> Node normalization -> One (or all) of the ARAGORN Ranker services (omnicorp overlay, score or weight correctness) -> final output.```_
 
 TODO: Strider offers
 
