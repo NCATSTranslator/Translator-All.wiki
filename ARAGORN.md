@@ -122,7 +122,7 @@ To declare an issue with this software:
 * Create a new issue by selecting the "New issue" button.
 * Populate the form displayed. Please enter a concise description of the issue. Include test data if available.
 
-## TODO: TRAPI link
+## TRAPI link
 TODO: Include preface here.
 
 * TODO: What exactly is expected here?
