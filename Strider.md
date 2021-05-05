@@ -12,7 +12,7 @@ Strider is an ARA that implements the [Translator Reasoner API (TRAPI)](https://
 
 ## Using Strider
 
-Clients should POST a request with body type application/json in the TRAPI Request format. When a query graph is provided, Strider will consult KPs to fill in the knowledge graph and construct (complete) results. It will return a TRAPI Response.
+Clients should POST a TRAPI Request to the /query Strider's endpoint. When a query graph is provided, Strider will consult KPs to fill in the knowledge graph and construct (complete) results. It will return a TRAPI Response.
 
 ### Knowledge providers accessed
 
