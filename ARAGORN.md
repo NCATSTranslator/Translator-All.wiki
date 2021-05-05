@@ -56,6 +56,9 @@ The process is as follows:
 
 This example shows the resultant a TRAPI query message (JSON) that uses the example entities shown above.
 
+This query can be plainly stated as:
+"What chemical substances are correlated with asthma (disease code MONDO:0004949)"
+
 ```
 {
    "message": {
