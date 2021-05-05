@@ -2,7 +2,28 @@
 
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**XXX Agent Tool Description** - (include a few sentences describing your tool, a high level explanation of what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below. 
+**Expander Agent Tool Description** - ARAX is an Expander Agent tool. View [this page](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent) for other Team Expander Agent resources. ARAX is an automated reasoning agent that exposes the following features:
+
+* Accepts queries via TRAPI (Translator API) format that triggers automated answering and ranking.
+* Accepts queries using ARAXi: a domain-specific language that allows users more fine-grained control on what algorithms are utilized and how when asking their questions.
+* Integrated with numerous Knowledge Sources and Knowledge Providers, with automatic (or optionally, manual) specification of what sources and providers are utilized. 
+
+* Technical User Guide to ARAX
+There are two main modes for interacting with ARAX: the first is via posting TRAPI messages to the ARAX [API](https://arax.ncats.io/api/arax/v1.0/ui/). Examples of doing this are included [here](https://github.com/RTXteam/RTX/tree/master/code/ARAX/Examples).
+
+The second way to interact with ARAX is via the [GUI](https://arax.ncats.io/). There, you will see four different query types:
+1. You can build a query graph by clicking on this icon: ![](https://www.dropbox.com/s/uhe2qtqyzei1aw7/graph.PNG?dl=0)
+
+
+ - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)
+* Guide for user on how to open an issue and find current issues to avoid duplicate issues
+* TRAPI link
+* Smart API Registry link
+* How to build your own instance for NCATS Deployment pipeline
+
+
+
+(include a few sentences describing your tool, a high level explanation of what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below. 
 
 _Sagan - is a XXX Agent tool. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki) to view the XXX Agent team page to view other tools._
 _Sagan is a citizen of distant epochs, hearts of the stars gathered by gravity how far away hearts of the stars are creatures of the cosmos and billions upon billions upon billions upon billions upon billions upon billions upon billions._
