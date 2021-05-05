@@ -1,3 +1,5 @@
+[**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
+
 ## ARAGORN Knowledge Provider Wiki Page
 
 ### Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
@@ -28,7 +30,7 @@ This tool performs a ranking operation which relies on data from numerous ARAGOR
 
 _```Strider -> (optional) Answer Coalesce (graph, ontology and proerty) -> Node normalization -> One (or all) of the ARAGORN Ranker services (omnicorp overlay, score or weight correctness) -> final output.```_
 
-TODO: Strider offers
+TODO: Strider offers?
 
 Answer coalesce offers coalescence operations that include processing by property, graph or ontology. ARAGORN defaults to the graph operation but also allows the user to select any single method or all coalescence types.
 
@@ -114,7 +116,6 @@ Receiving a message of "Not a valid Translator query" from ARAGORN indicates a p
 Receiving a 500 server error typically indicates an invalid JSON being sent as the query graph. JSONs can be validated easily here: https://jsonlint.com/
 
 ## Issue support
-
 To declare an issue with this software: 
 * Please browse to: https://github.com/ranking-agent/aragorn/issues. 
 * Create a new issue by selecting the "New issue" button.
