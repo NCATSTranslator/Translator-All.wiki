@@ -5,7 +5,7 @@
 
 PLATER is a Docker container-based service which supplies uniform access to, and meta-data on, the contents of a Neo4j graph database.
 
-###Team Contact:
+### Team Contact:
 Chris Bizon ( cbizon@renci.org )
 
 TODO: Disclose more team members?
