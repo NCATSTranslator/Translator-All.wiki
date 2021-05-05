@@ -56,7 +56,8 @@ The process is as follows:
 
 This example shows the resultant a TRAPI query message (JSON) that uses the example entities shown above.
 
-```{
+```
+{
    "message": {
     "query_graph": {
       "nodes": {
