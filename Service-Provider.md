@@ -12,6 +12,39 @@
 
 **_Team Tools_**
 
+* BioThings SDK
+
+  * Docs: https://docs.biothings.io
+  * PyPI package: https://pypi.org/project/biothings
+  * GitHub: [![BioThings API](https://img.shields.io/github/stars/biothings/biothings.api?label=biothings.api&style=social)](https://github.com/biothings/biothings.api)
+
+* SmartAPI: https://smart-api.info
+  * [Translator portal at SmartAPI](https://smart-api.info/portal/translator)
+  * GitHub: https://github.com/SmartAPI/smartAPI
+
+* MyGene.info: https://mygene.info
+  * Intro: A gene-centric knowledge KP
+  * Docs: https://docs.mygene.info
+  * GitHub: [![MyGene.info](https://img.shields.io/github/stars/biothings/mygene.info?label=mygene.info&style=social)](https://github.com/biothings/mygene.info)
+
+* MyVariant.info: https://myvariant.info
+  * Intro: A genetic variant-centric knowledge KP
+  * Docs: https://docs.myvariant.info
+  * GitHub: [![MyVariant.info](https://img.shields.io/github/stars/biothings/myvariant.info?label=myvariant.info&style=social)](https://github.com/biothings/myvariant.info)
+
+* MyChem.info: https://mychem.info
+  * Intro: A drug and chemical-centric knowledge KP
+  * Docs: https://docs.mychem.info
+  * GitHub: [![MyChem.info](https://img.shields.io/github/stars/biothings/mychem.info?label=mychem.info&style=social)](https://github.com/biothings/mychem.info)
+
+* Example Disease KP API: https://biothings.ncats.io/DISEASES
+
+  * Knowledge source: https://diseases.jensenlab.org
+  * GitHub: https://github.com/kevinxin90/DISEASES
+
+* BioThings Studio
+
+  * https://github.com/biothings/biothings_studio
 ##### Interfaces
 
 * [![BioThings API](https://img.shields.io/github/stars/biothings/biothings.api?label=biothings.api&style=social)](https://github.com/biothings/biothings.api)
