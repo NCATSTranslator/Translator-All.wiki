@@ -8,11 +8,6 @@ _Strider - is the KP-querying, result-assembling module of ARAGORN. It is develo
 * To contribute to Strider, see the [guidelines](https://github.com/ranking-agent/strider/).
 * To experiment and learn how to use Strider, see the [Swagger UI](https://strider.renci.org/docs) or [SmartAPI](https://strider.smart-api.info)
 
-**_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, 
-Architecture Principles,  etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
-* _Link_
-* _Link_
-
 **_Knowledge Providers Accessed_**
 * sri
 * [clinical_risk_ehr](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
