@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-## Intro
+## About
 _Strider - is the KP-querying, result-assembling module of ARAGORN. It is developed by the Ranking Agent team._
 
 * Documentation about using and deploying Strider is on [GitHub](https://github.com/ranking-agent/strider)
