@@ -1,28 +1,30 @@
-[**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
+## Service Provider team
+[Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-# Description
+**Team Description**
 
-Builds and deploys BioThings APIs from flat data files.
+ Service Provider team provide a robust [BioThings API stack](https://biothings.io) to build and deploy Translator KP APIs from external data sources. By registering and annotating these KP APIs in the [SmartAPI registry](https://smart-api.info/registry/translator), these KP APIs can be quickly integrated into the Translator ecosystem and used to answer the user queries.
 
-* API-fy knowledge sources on demand
-* Use BioThings SDK in Python to download and parse input data sources
-* Integrate your API to a meta-KG using Smart API
+**_Team Members_**
+* Chunlei Wu
+* Kevin Xin
+* Andrew Su
 
-## Team Contact:
- * Kevin Xin
- * Chunlei Wu
+**_Team Tools_**
 
-# Interfaces
+##### Interfaces
 
 * [![BioThings API](https://img.shields.io/github/stars/biothings/biothings.api?label=biothings.api&style=social)](https://github.com/biothings/biothings.api)
 * [Translator KP API Powered by BioThings SDK](https://biothings.ncats.io)
 * [Live Translator 'Meta' Knowledge Graph](https://smart-api.info/registry/translator/meta-kg)
 
-# Knowledge Sources
+##### Knowledge Sources integrated as Translator KPs
 
-Diverse Public 3rd Party API's indexed in SmartAPI.
+All BioThings API based KPs are registered at the SmartAPI registry, to view the full list:
 
-# Source Code
+https://smart-api.info/registry/translator?q=tags.name:biothings 
+
+##### Source Code
 
 * BioThings SDK
 
@@ -41,7 +43,7 @@ Diverse Public 3rd Party API's indexed in SmartAPI.
 
   * https://github.com/biothings/biothings_studio
 
-# External Documentation
+##### External Documentation
 
 * [Service KP Milestone Dashboard](https://github.com/orgs/biothings/projects/5)
-* [BioLink Studio documentation](https://docs.biothings.io/en/latest/doc/studio.html)
+* [BioThings SDK/Studio documentation](https://docs.biothings.io/en/latest/doc/studio.html)
