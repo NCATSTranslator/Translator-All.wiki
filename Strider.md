@@ -1,6 +1,6 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**Strider (by Ranking Agent)**
+# Strider
 
 _Strider - is the KP-querying, result-assembling module of ARAGORN. It is developed by the Ranking Agent team._
 
@@ -8,7 +8,8 @@ _Strider - is the KP-querying, result-assembling module of ARAGORN. It is develo
 * To contribute to Strider, see the [guidelines](https://github.com/ranking-agent/strider/).
 * To experiment and learn how to use Strider, see the [Swagger UI](https://strider.renci.org/docs) or [SmartAPI](https://strider.smart-api.info)
 
-**_Knowledge Providers Accessed_**
+### Knowledge Providers Accessed
+
 * sri
 * [clinical_risk_ehr](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
 * [big_gim_ii_drug_response](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)
@@ -50,9 +51,9 @@ _Strider - is the KP-querying, result-assembling module of ARAGORN. It is develo
   * robokopkg
   * covidkopkg
 
-**_Source Code_**
+### Source Code
 * GitHub: _https://github.com/ranking-agent/strider_
 
-**_External Documentation_**
+### External Documentation
 * SmartAPI: _http://strider.smart-api.info/_
 * Swagger UI: _https://strider.renci.org/docs_
