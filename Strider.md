@@ -1,4 +1,5 @@
 [back to home](https://github.com/NCATSTranslator/Translator-All/wiki)
+
 [definitions](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609)
 
 ## About
