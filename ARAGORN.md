@@ -42,7 +42,7 @@ ARAGORN ranker offers three types of ranking operations that include processing 
 
 The ARAGORN service requires that you submit your query in a TRAPI formatted query graph (JSON) request.
 
-TODO: Are more details on what each component does needed?
+TODO: More details on what each component does is most likely needed here.
 
 #### Steps to create your own query
 The creation of a ARAGORN starts with conceptually defining two entities or concepts that may share an interesting relationship.
