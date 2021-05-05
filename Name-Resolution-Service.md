@@ -67,7 +67,7 @@ Issues with the Name Resolution Service can be reported and viewed at the servic
 
 ## Deployment
 
-The service can be built into a docker container, deployable using docker or kubernetes.  Details are given in the [github README](https://github.com/TranslatorSRI/bl_lookup)
+The service can be built into a docker container, deployable using docker or kubernetes.  Details are given in the [github README](https://github.com/TranslatorSRI/NameResolution)
 
 ## Links
 
