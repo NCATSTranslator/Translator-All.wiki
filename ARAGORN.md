@@ -113,7 +113,7 @@ In this example the TRAPI JSON is assumed to be in the query.json file and posts
 #### Tips and common errors
 Receiving a message of "Not a valid Translator query" from ARAGORN indicates a problem with the query graph failing validation. This is likely due to the query_graph not being wrapped in a "message" element
 
-Receiving a 500 server error typically indicates an invalid JSON being sent as the query graph. JSONs can be validated easily here: https://jsonlint.com/
+Receiving a 500 server error typically indicates an invalid JSON being sent to the query graph. JSON can be validated easily here: https://jsonlint.com/
 
 ## Issue support
 To declare an issue with this software: 
