@@ -51,7 +51,7 @@ Endpoint verb | Description
 ### Tips and common errors
 Receiving a message of "Not a valid Translator query" from PLATER indicates a problem with the query failing validation.
 
-Receiving a 500 server error typically indicates an invalid JSON being sent as the query graph. JSONs can be validated easily here: https://jsonlint.com/
+Receiving a 500 server error typically indicates an invalid JSON being sent. JSON can be validated easily here: https://jsonlint.com/
 
 ## Issue support
 To declare an issue with this software: 
