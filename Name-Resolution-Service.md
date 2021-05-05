@@ -10,18 +10,57 @@ correctly normalized using the [NodeNormalization service](https://nodenormaliza
 
 ## Usage
 
-The Biolink Lookup Service is a convenient wrapper around the [Biolink Model Toolkit](https://github.com/biolink/biolink-model-toolkit).  It is not a TRAPI service, but instead allows users to find ancestors, descendants, and properties of biolink categories and predicates.  For example, the following curl string will look up the ancestors of the chemical substance category in version 1.7.0 of the biolink model:
-
+The `lookup` function of the Name Resolution service accepts a string and returns a series of concepts that string-match the query term:
 ```
-curl -X GET "https://bl-lookup-sri.renci.org/bl/chemical_substance/ancestors?version=1.7.0" -H "accept: application/json"
+curl -X 'POST' \
+  'https://name-resolution-sri.renci.org/lookup?string=cheese&offset=0&limit=10' \
+  -H 'accept: application/json' \
+  -d ''
 ```
 
 Response:
 ```
-["biolink:MolecularEntity","biolink:BiologicalEntity","biolink:NamedThing","biolink:Entity"]
+{
+  "MONDO:0003955": [
+    "Swiss cheese disease",
+    "juvenile breast papillomatosis",
+    "breast juvenile papillomatosis",
+    "juvenile papillomatosis of breast",
+    "juvenile papillomatosis of the breast"
+  ],
+  "HP:0011625": [
+    "Swiss cheese ventricular septal defect"
+  ]
+}
 ```
 
-Many more examples can be seen in the [Documentation Notebook](https://github.com/TranslatorSRI/NameResolution/blob/master/documentation/NameResolution.ipynb)
+It is also possible to look up synonyms for a particular CURIE (or list of CURIEs):
+```
+curl -X 'POST' \
+  'https://name-resolution-sri.renci.org/reverse_lookup' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "curies": [
+    "MONDO:0003955"
+  ]
+}'
+```
+
+Response:
+```
+{
+  "MONDO:0003955": [
+    "juvenile breast papillomatosis",
+    "juvenile papillomatosis of breast",
+    "juvenile papillomatosis of the breast",
+    "Swiss cheese disease",
+    "breast juvenile papillomatosis"
+  ]
+}
+```
+
+More examples can be seen in the [Documentation Notebook](https://github.com/TranslatorSRI/NameResolution/blob/master/documentation/NameResolution.ipynb)
 
 ## Reporting an Issue
 
