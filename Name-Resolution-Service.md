@@ -1,11 +1,10 @@
 ## Introduction
 
-The operation of Translator relies heavily on Compact URIs (CURIEs); see [here](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) for a Translator glossary.
+The operation of Translator relies heavily on Compact URIs (CURIEs); see [here](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) for a Translator glossary.  However, Translator users are humans who refer to concepts using names rather than identifiers.  We therefore need a way to transform strings into identifiers.
 
 This [service](https://name-resolution-sri.renci.org/docs) takes lexical strings and attempts to map them to identifiers (curies) from a vocabulary or ontology.  The lookup is not exact, but includes partial matches.
 
-Multiple results may be returned representing possible conceptual matches, but all of the identifiers have been 
-correctly normalized using the [NodeNormalization service](https://nodenormalization-sri.renci.org/apidocs).
+String matching does not produce unique or foolproof results, and usually require a human to identify the correct response.  Multiple results may be returned representing possible conceptual matches, but all of the identifiers have been correctly normalized using the [NodeNormalization service](https://nodenormalization-sri.renci.org/apidocs).
 
 
 ## Usage
