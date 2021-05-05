@@ -26,7 +26,10 @@ Numerous PLATER instances are typically hosted in a common proxy. An example can
 ### Interfaces
 As noted above, PLATER generates numerous TRAPI compliant REST endpoints for the underlying Neo4j database. 
 
-A typical PLATER endpoint URL: https://< site domain >/< dataset name >/< operation verb >/. 
+A typical PLATER endpoint URL:
+```
+https://<site domain>/<dataset name>/<operation verb>/.
+``` 
 
 PLATER supports both GET and POST request types.
 
