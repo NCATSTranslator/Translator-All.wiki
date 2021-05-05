@@ -2,14 +2,11 @@
 
 **Strider (by Ranking Agent)**
 
-_Strider - is a Ranking Agent tool. Click [here](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) to view the Ranking Agent team page to view other tools._
-_Sagan is a citizen of distant epochs, hearts of the stars gathered by gravity how far away hearts of the stars are creatures of the cosmos and billions upon billions upon billions upon billions upon billions upon billions upon billions._
+_Strider - is the KP-querying, result-assembling module of ARAGORN. It is developed by the Ranking Agent team._
 
-* Technical User Guide to Sagan - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)
-* Guide for user on how to open an issue and find current issues to avoid duplicate issues
-* TRAPI link
-* Smart API Registry link
-* How to build your own instance for NCATS Deployment pipeline
+* Documentation about using and deploying Strider is on [GitHub](https://github.com/ranking-agent/strider)
+* To contribute to Strider, see the [guidelines](https://github.com/ranking-agent/strider/).
+* To experiment and learn how to use Strider, see the [Swagger UI](https://strider.renci.org/docs) or [SmartAPI](https://strider.smart-api.info)
 
 **_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, 
 Architecture Principles,  etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
