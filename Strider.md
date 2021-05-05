@@ -3,13 +3,18 @@
 [definitions](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609)
 
 ## About
-Strider is an ARA that implements the [Translator Reasoner API](https://github.com/NCATSTranslator/ReasonerAPI#readme). It is the KP-querying, result-assembling module of ARAGORN. Strider is developed by the Ranking Agent team.
+
+Strider is an ARA that implements the [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI#readme). It is the KP-querying, result-assembling module of ARAGORN. Strider is developed by the Ranking Agent team.
 
 * Documentation about running and deploying Strider is on [GitHub](https://github.com/ranking-agent/strider)
 * To contribute to Strider, see the [guidelines](https://github.com/ranking-agent/strider/).
 * To experiment with Strider, see the [Swagger UI](https://strider.renci.org/docs) or [SmartAPI](https://strider.smart-api.info)
 
-## Knowledge Providers Accessed
+## Using Strider
+
+Clients should POST a request with body type application/json in the TRAPI Request format. When a query graph is provided, Strider will consult KPs to fill in the knowledge graph and construct (complete) results. It will return a TRAPI Response.
+
+### Knowledge providers accessed
 
 * sri
 * [clinical_risk_ehr](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
