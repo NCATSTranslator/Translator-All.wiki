@@ -21,11 +21,11 @@ David Koslicki: dmk333@psu.edu
 Should be a Reasoner API vX.X.X
 -->
 
-Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/rtx/v1/ui/
+Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.0/ui/
 
 ## Supporting Bespoke APIs
 
-* [ARAX API](https://arax.ncats.io/api/rtx/v1/ui/)
+* [ARAX API](https://arax.ncats.io/api/arax/v1.0/ui/)
 * [ARAX GUI](https://arax.ncats.io/)
 
 # Knowledge Providers Accessed
@@ -36,6 +36,8 @@ Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/rtx/v1/ui/
 * [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
+* [Genetics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
+* [Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
 * [RTX-KG2.3.4 (Neo4j UI)](http://kg2endpoint-kg2-3-4.rtx.ai:7474/browser/)
 
 # Source Code
@@ -46,7 +48,7 @@ Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/rtx/v1/ui/
 
 # External Documentation
 
-* [ARAX examples Notebook](https://github.com/RTXteam/RTX/blob/demo/code/ARAX/Examples/ARAX_Example3.ipynb)
+* [ARAX examples Notebook](https://github.com/RTXteam/RTX/tree/master/code/ARAX/Examples)
 * [ARAXi documentation](https://github.com/RTXteam/RTX/blob/master/code/ARAX/Documentation/DSL_Documentation.md)
 * [Team/Tool/Code Readme](https://github.com/RTXteam/RTX/blob/master/README.md)
 
