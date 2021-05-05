@@ -14,13 +14,15 @@
 
 * BioThings SDK
 
+  * Intro: A knowledge source KP API SDK
   * Docs: https://docs.biothings.io
   * PyPI package: https://pypi.org/project/biothings
   * GitHub: [![BioThings API](https://img.shields.io/github/stars/biothings/biothings.api?label=biothings.api&style=social)](https://github.com/biothings/biothings.api)
 
 * SmartAPI: https://smart-api.info
+  * Intro: Translator's API registry
   * [Translator portal at SmartAPI](https://smart-api.info/portal/translator)
-  * GitHub: https://github.com/SmartAPI/smartAPI
+  * GitHub: [![SmartAPI](https://img.shields.io/github/stars/SmartAPI/smartAPI?label=smartapi&style=social)](https://github.com/SmartAPI/smartAPI)
 
 * MyGene.info: https://mygene.info
   * Intro: A gene-centric knowledge KP
@@ -37,44 +39,34 @@
   * Docs: https://docs.mychem.info
   * GitHub: [![MyChem.info](https://img.shields.io/github/stars/biothings/mychem.info?label=mychem.info&style=social)](https://github.com/biothings/mychem.info)
 
-* Example Disease KP API: https://biothings.ncats.io/DISEASES
+* MyDisease.info: https://mydisease.info
+  * Intro: A disease and phenotype-centric knowledge KP
+  * Docs: https://docs.mydisease.info
+  * GitHub: [![MyDisease.info](https://img.shields.io/github/stars/biothings/mydisease.info?label=mydisease.info&style=social)](https://github.com/biothings/mydisease.info)
 
-  * Knowledge source: https://diseases.jensenlab.org
-  * GitHub: https://github.com/kevinxin90/DISEASES
+* Other Translator KP APIs Powered by BioThings SDK
+  * All other KP APIs are hosted at 
+    
+    https://biothings.ncats.io
 
-* BioThings Studio
+  * View all BioThings API in SmartAPI registry:
+    
+    https://smart-api.info/registry/translator?q=tags.name:biothings
 
-  * https://github.com/biothings/biothings_studio
-##### Interfaces
+  * Live Translator 'Meta Knowledge Graph' (MetaKG):
 
-* [![BioThings API](https://img.shields.io/github/stars/biothings/biothings.api?label=biothings.api&style=social)](https://github.com/biothings/biothings.api)
-* [Translator KP API Powered by BioThings SDK](https://biothings.ncats.io)
-* [Live Translator 'Meta' Knowledge Graph](https://smart-api.info/registry/translator/meta-kg)
+    https://smart-api.info/api/metakg
 
-##### Knowledge Sources integrated as Translator KPs
+  * Example Disease KP API: https://biothings.ncats.io/DISEASES
 
-All BioThings API based KPs are registered at the SmartAPI registry, to view the full list:
-
-https://smart-api.info/registry/translator?q=tags.name:biothings 
-
-##### Source Code
-
-* BioThings SDK
-
-  * Docs: https://docs.biothings.io
-  * PyPI package: https://pypi.org/project/biothings
-
-* SmartAPI: https://smart-api.info
-  * GitHub: https://github.com/SmartAPI/smartAPI
-
-* Example Disease KP API: https://biothings.ncats.io/DISEASES
-
-  * Knowledge source: https://diseases.jensenlab.org
-  * GitHub: https://github.com/kevinxin90/DISEASES
+    * Knowledge source: https://diseases.jensenlab.org
+    * GitHub: https://github.com/kevinxin90/DISEASES
 
 * BioThings Studio
 
-  * https://github.com/biothings/biothings_studio
+  * Intro: A web UI for managing underly data-src updates
+  * GitHub: https://github.com/biothings/biothings_studio
+
 
 ##### External Documentation
 
