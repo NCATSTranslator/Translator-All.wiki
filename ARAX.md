@@ -21,25 +21,11 @@ No matter which method is used, after submitting a query, the results can be vie
 
 If you want to look up an identifier for a specific natural language term, please use the _Synonyms_ link under the *Tools* section of the left vertical bar: ![](https://www.dropbox.com/s/r4a58wg3v3i9imk/Syn.PNG?raw=1)
 
+Each of the query methods has a link to an example so a user can see what sort of information is to be expected. If you run into any issues with using any aspect of the system, please open an issue [here](https://github.com/RTXteam/RTX/issues).
 
- - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)
-* Guide for user on how to open an issue and find current issues to avoid duplicate issues
-* TRAPI link
-* Smart API Registry link
-* How to build your own instance for NCATS Deployment pipeline
+ARAX is registered in Smart API [here](http://smart-api.info/registry?q=arax).
 
-
-
-(include a few sentences describing your tool, a high level explanation of what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below. 
-
-_Sagan - is a XXX Agent tool. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki) to view the XXX Agent team page to view other tools._
-_Sagan is a citizen of distant epochs, hearts of the stars gathered by gravity how far away hearts of the stars are creatures of the cosmos and billions upon billions upon billions upon billions upon billions upon billions upon billions._
-
-* Technical User Guide to Sagan - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)
-* Guide for user on how to open an issue and find current issues to avoid duplicate issues
-* TRAPI link
-* Smart API Registry link
-* How to build your own instance for NCATS Deployment pipeline
+If you would like to deploy your own instance, please see the dependencies listed [here](https://github.com/RTXteam/RTX#installation-and-dependencies), [here](https://github.com/RTXteam/RTX/tree/master/code/reasoningtool/kg-construction#instructions-on-how-to-build-a-new-kg-from-scratch) for how to build the Expander Agent portion of the Knowledge Graph [here](https://github.com/RTXteam/RTX/tree/master/code/reasoningtool/kg-construction#instructions-on-how-to-build-a-new-kg-from-scratch) (more info about this knowledge graph, called KG2, is available [here](https://github.com/NCATSTranslator/Translator-All/wiki/KG2)), and the [deployment wiki](https://github.com/RTXteam/RTX/wiki/Deployment-info). 
 
 **_Use Cases_** - (Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg TRAPI, biolink, 
 Architecture Principles,  etc) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.)
@@ -47,12 +33,17 @@ Architecture Principles,  etc) (with any that are NOT using these standards mark
 * _Link_
 
 **_Knowledge Providers Accessed_** - (List the KPs that you are integrated with). See example below.
-* _Genetics Provider_
-* _Molecular Provider_
+* [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
+* [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
+* [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
+* [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
+* [Genetics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
+* [Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
+* [RTX-KG2](https://smart-api.info/registry?q=00bab7d59abe031098d5cb1597f7f1c4)
 
-**_Source Code_** - (include links to your source code). See example below
-* _Jupyter notebook_
-* _Code file_
+**_Source Code_** 
+* The entire codebase is accessible at https://github.com/RTXteam/RTX/
 
 **_External Documentation_** (List of urls for documentation sites). See example below. 
-* _https://www.imdb.com/title/tt0484244/_
+* ARAXi Domain Specific Language documentation: https://github.com/RTXteam/RTX/blob/master/code/ARAX/Documentation/DSL_Documentation.md
+* Project README: https://github.com/RTXteam/RTX/blob/master/README.md
