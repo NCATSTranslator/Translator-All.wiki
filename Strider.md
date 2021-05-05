@@ -1,7 +1,7 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
 ## About
-_Strider is an ARA that implements a [Translator Reasoner API](https://github.com/NCATSTranslator/ReasonerAPI#readme). It is the KP-querying, result-assembling module of ARAGORN. Strider is developed by the Ranking Agent team._
+_Strider is an ARA that implements the [Translator Reasoner API](https://github.com/NCATSTranslator/ReasonerAPI#readme). It is the KP-querying, result-assembling module of ARAGORN. Strider is developed by the Ranking Agent team._
 
 * Documentation about using and deploying Strider is on [GitHub](https://github.com/ranking-agent/strider)
 * To contribute to Strider, see the [guidelines](https://github.com/ranking-agent/strider/).
