@@ -42,22 +42,22 @@ ARAGORN ranker offers three types of ranking operations that include processing 
 
 The ARAGORN service requires that you submit your query in a TRAPI formatted query graph (JSON) request.
 
-TODO: More details on what each component does is most likely needed here.
+TODO: More details on what each component does is most likely needed here. 
 
 #### Steps to create your own query
 The creation of a ARAGORN starts with conceptually defining two entities or concepts that may share an interesting relationship.
 
 The process is as follows:
 
-  * Specify a CURIE (a Compact URI such as MONDO:0004979) that has a category (e.g. biolink:Disease).
-  * Specify a Concept (a biolink entity such as biolink:ChemicalSubstance) that will be associated to the CURIE.
-  * Specify a biolink predicate to discover links between the CURIE and Concept (e.g. biolink:correlated_with, etc).
+  * Specify a CURIE(s) (a Compact URI such as MONDO:0004979 or MONDO:0004980) that has a category (e.g. biolink:Disease).
+  * Specify a Concept(s) (a biolink entity such as biolink:ChemicalSubstance or biolink:AnatomicalEntity) that will be associated to the disease CURIEs.
+  * Specify a biolink predicate to discover links between the CURIE(s) and Concept(s) (e.g. biolink:correlated_with, etc).
   * Create a TRAPI compliant query graph (JSON format) that declares the parameters noted above.
 
 This example shows the resultant a TRAPI query message (JSON) that uses the example entities shown above.
 
 This query can be plainly stated as:
-"What chemical substances are correlated with asthma (disease code MONDO:0004949)"
+"What chemical substances or anatomical entities are correlated with asthma (disease code MONDO:0004949) or atopic eczema (MONDO:0004980)"
 
 ```
 {
@@ -65,11 +65,11 @@ This query can be plainly stated as:
     "query_graph": {
       "nodes": {
         "n0": {
-          "id": "MONDO:0004979",
+          "ids": ["MONDO:0004979", "MONDO:0004980"],
           "category": "biolink:Disease"
         },
         "n1": {
-          "category": "biolink:ChemicalSubstance"
+          "categories": ["biolink:ChemicalSubstance", "biolink:AnatomicalEntity"]
         }
       },
       "edges": {
@@ -170,7 +170,8 @@ Below you will find references that detail the standards, web services and suppo
 * [KP Registry](https://github.com/ranking-agent/kp_registry)
 * [Node normalization](https://github.com/TranslatorSRI/NodeNormalization )
 * [ARAGORN ranker](https://github.com/ranking-agent/aragorn-ranker)
-* [Reasoner (TRAPI->cypher transpiler)](https://github.com/ranking-agent/reasoner)
+* [Reasoner](TRAPI->cypher transpiler)](https://github.com/ranking-agent/reasoner)
+* [ReasonerAPI](https://github.com/NCATSTranslator/ReasonerAPI)  
 * [ReasonerStdAPI Message Jupyter Notebook visualizer](https://github.com/ranking-agent/gamma-viewer)
 * [Strider](https://github.com/ranking-agent/strider)
 
