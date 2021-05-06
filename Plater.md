@@ -3,7 +3,7 @@
 
 ### Packer Layering APIs to Translator Entities and Relationships (PLATER).
 
-PLATER is a Docker container-based service which supplies uniform access to, and meta-data on, the contents of a Neo4j graph database.
+PLATER is a Docker container-based tool for providing uniform access to, and meta-data on, the contents of a Neo4j graph database.  PLATER can be used as a simple way to instantiate a standards-compliant KG from biolink-compliant neo4j graph.
 
 ### Team Contact:
 Chris Bizon ( cbizon@renci.org )
