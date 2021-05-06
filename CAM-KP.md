@@ -43,9 +43,11 @@ Click [here](https://github.com/NCATS-Tangerine/cam-kp-api) to view CAM-KP page.
 
 See the user guide above.
 
-## Knowledge Sources
+## Knowledge Sources Accessed
 
-See description above.
+* Gene Ontology GO-CAM knowledgebase
+* Reactome pathway knowledgebase
+* [pathways2GO](https://github.com/geneontology/pathways2GO)
 
 ## Source Code
 
