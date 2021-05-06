@@ -34,7 +34,7 @@ Endpoint verb | Description
 /about | Returns the meta-data describing the characteristics of the underlying Neo4j database.
 /cypher | Runs a cypher query against the underlying Neo4j database and returns a formatted response.
 /graph/summary | Returns a summary of the underlying Neo4j graph.
-/overlay | Given a formatted question return support edges for any resultant linked node bindings.
+/overlay | Given a TRAPI message, add edges that connect any nodes in the Knowledge Graph.
 /simple_spec | Returns a list of available predicates when choosing a single source or target curie
 /{source_type}/{target_type}/{curie} | Returns one hop paths from the source node type (with CURIE) to the target node type.
 /{node_type}/{curie} | Returns a node that has the matching curie.
