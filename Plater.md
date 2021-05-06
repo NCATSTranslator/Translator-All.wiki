@@ -22,26 +22,19 @@ There are some restrictions on the data structure of the Neo4j graph database to
 Numerous PLATER instances are typically hosted in a common proxy. An example can be found at [AUTOMAT](https://github.com/NCATSTranslator/Translator-All/wiki/Automat).
 
 ### Interfaces
-As noted above, PLATER generates numerous endpoints for the underlying Neo4j database, including a TRAPI-compliant query interface. 
+As noted above, PLATER generates numerous endpoints for the underlying Neo4j database, including a TRAPI-compliant query interface, simple lookup interfaces, and an interface for sending cypher queries.. 
 
-A typical PLATER endpoint URL:
-```
-https://<site domain>/<dataset name>/<operation verb>/.
-``` 
-
-PLATER supports both GET and POST request types.
 
 The following REST endpoints are created and maintained by PLATER:
 
 Endpoint verb | Description
 ---- | -----------
+/query | A TRAPI question-answering interface.
+/predicates | Returns metadata about available data types.  Defined in the TRAPI spec.
 /about | Returns the meta-data describing the characteristics of the underlying Neo4j database.
 /cypher | Runs a cypher query against the underlying Neo4j database and returns a formatted response.
 /graph/summary | Returns a summary of the underlying Neo4j graph.
 /overlay | Given a formatted question return support edges for any resultant linked node bindings.
-/predicates | Returns source types with second level keys as targets. Second level keys are possible edge types that connect concepts.
-/query | Given a question graph return a question graph with answers.
-/reasonerapi | Returns a list of question templates that can be used to query the PLATER instance.
 /simple_spec | Returns a list of available predicates when choosing a single source or target curie
 /{source_type}/{target_type}/{curie} | Returns one hop paths from the source node type (with CURIE) to the target node type.
 /{node_type}/{curie} | Returns a node that has the matching curie.
