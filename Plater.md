@@ -8,8 +8,6 @@ PLATER is a Docker container-based service which supplies uniform access to, and
 ### Team Contact:
 Chris Bizon ( cbizon@renci.org )
 
-TODO: Disclose more team members?
-
 ## PLATER Tool Description
 A PLATER instance connects to a Neo4j database and automatically analyzes it upon startup. PLATER then auto-generates numerous TRAPI compliant GET/POST REST endpoints which directly interface with the Neo4j database. Each REST endpoint provides insight into various characteristics of the dataset.
 
@@ -24,7 +22,7 @@ There are some restrictions on the data structure of the Neo4j graph database to
 Numerous PLATER instances are typically hosted in a common proxy. An example can be found at [AUTOMAT](https://github.com/NCATSTranslator/Translator-All/wiki/Automat).
 
 ### Interfaces
-As noted above, PLATER generates numerous TRAPI compliant REST endpoints for the underlying Neo4j database. 
+As noted above, PLATER generates numerous endpoints for the underlying Neo4j database, including a TRAPI-compliant query interface. 
 
 A typical PLATER endpoint URL:
 ```
@@ -58,7 +56,6 @@ To declare an issue with this software:
 * Please browse to: https://github.com/TranslatorSRI/Plater/issues. 
 * Create a new issue by selecting the "New issue" button.
 * Populate the form displayed. Please enter a concise description of the issue. Include test data if available.
-TODO: link to installation readme in PLATER code repo.
 
 ## TRAPI link
 TODO: include preface here.
