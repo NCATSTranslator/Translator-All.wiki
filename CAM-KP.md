@@ -1,26 +1,56 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# Description
+# Causal Activity Model (CAM)-Knowledge Provider (KP)
 
-## Causal Activity Model (CAM) KP
+## CAM-KP Overview
 
 * Causal Activity Models: curated by the Gene Ontology Consortium and also translated from the Reactome database
 * Mainly represent the activity of gene products within cellular processes and pathways
 
-## Team Contact:
-Jim Balhoff
+## CAM-KP
 
-# Interfaces
+**Description-** CAMs (Causal Activity Models) are small knowledge graphs built using the [Web Ontology Language (OWL)](https://www.w3.org/OWL/). The CAM database combines many CAM graphs along with a large merged bio-ontology containing the full vocabulary of concepts referenced within the individual CAMs. Each CAM describes an instantiation of some of those concepts in a particular context, modeling the interactions between those instances as an interlinked representation of a complex biological or environmental process.
 
-## Open APIs
+Click [here](https://github.com/NCATS-Tangerine/cam-kp-api) to view CAM-KP page.
 
-* API KP: https://stars-app.renci.org/cam-kp/docs/index.html?url=docs.yaml#/
+* _Technical User Guide to CAM-KP_- Anyone can query the database by posting the query here: [CAM-KP API](https://stars-app.renci.org/cam-kp/docs/index.html?url=docs.yaml#/default/postQuery). Click here for some [example queries](https://github.com/NCATS-Tangerine/cam-kp-api/wiki/Example-Queries).
+* _Modes of Access_- CAM-KP API v0.1, SmartAPI Registry
+  * [CAM-KP API](https://stars-app.renci.org/cam-kp/docs/index.html?url=docs.yaml#/)
+  * [SmartAPI Registration](https://smart-api.info/registry?q=230691056df158545fd38bb73379d9c3)
+* _Issue Management_- Anyone can create new issues by clicking on "New issue" button on the [issues](https://github.com/NCATS-Tangerine/cam-kp-api/issues) page of this repository. Click here for the [current issues](https://github.com/NCATS-Tangerine/cam-kp-api/issues).
+* _Building_- The CAM-KP API project is written in Scala.  The build tool used to execute numerous development tasks is the Scala Build Tool ([SBT](https://www.scala-sbt.org/)).  
 
-# Knowledge Sources
+  ## Compiling
+  ```
+  cam-kp-api$ sbt compile
+  cam-kp-api$ sbt test:compile
+  cam-kp-api$ sbt it:compile
+  ```
+
+  ## Deploying to a local Docker container
+  ```
+  cam-kp-api$ sbt docker:stage docker:publishLocal
+  ```
+
+  ## Running from a local Docker container
+  ```
+  cam-kp-api$ docker run -p 8080:8080 -it renciorg/cam-kp-api:0.1
+  ```
+
+  Note that the version used in these examples may not reflect the latest build version.
+
+## Use Cases
+
+See the user guide above.
+
+## Knowledge Sources
 
 See description above.
 
-# Source Code
+## Source Code
 
 * [CAM-KP TRAPI API](https://github.com/NCATS-Tangerine/cam-kp-api)
 * [CAM ingest/processing pipeline](https://github.com/NCATS-Tangerine/cam-pipeline)
+
+## Team Contact:
+Jim Balhoff
