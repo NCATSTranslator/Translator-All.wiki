@@ -50,14 +50,14 @@ The creation of a ARAGORN starts with conceptually defining two entities or conc
 The process is as follows:
 
   * Specify a CURIE(s) (a Compact URI such as MONDO:0004979 or MONDO:0004980) that has a category (e.g. biolink:Disease).
-  * Specify a Concept(s) (a biolink entity such as biolink:ChemicalSubstance or biolink:AnatomicalEntity) that will be associated to the disease CURIEs.
+  * Specify a Concept(s) (a biolink entity such as biolink:ChemicalSubstance or biolink:AnatomicalEntity) that will be associated to the CURIE(s).
   * Specify a biolink predicate to discover links between the CURIE(s) and Concept(s) (e.g. biolink:correlated_with, etc).
-  * Create a TRAPI compliant query graph (JSON format) that declares the parameters noted above.
-
-This example shows the resultant a TRAPI query message (JSON) that uses the example entities shown above.
+  * Create a TRAPI compliant query graph in JSON format that declares the parameters noted above.
 
 This query can be plainly stated as:
 "What chemical substances or anatomical entities are correlated with asthma (disease code MONDO:0004949) or atopic eczema (MONDO:0004980)"
+
+This example shows the resultant a TRAPI query message JSON that uses the example parameters shown above.
 
 ```
 {
