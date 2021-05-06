@@ -16,25 +16,36 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 # Technical User Guide
 
-* [Example queries](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
+* [ICEES+ Jupyter notebook with example asthma KG query and output](https://colab.research.google.com/drive/1ShaVyV3fAgLwCki3Zgjl9ewAOUEloFhm?usp=sharing)
+* [ICEES+ Jupyter notebook with example DILI KG query and output](https://colab.research.google.com/drive/1H237wEgHYDU6fX_NsZgmrTErFeK4d3Ni?usp=sharing)
+* [ICEES+ example queries for all functionalities](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
+* [ICEES+ API GitHub repository](https://github.com/NCATS-Tangerine/icees-api/tree/master/)
+* [ICEES+ API configuration file GitHub repository](https://github.com/NCATS-Tangerine/icees-api-config)
+* [ICEES+ API deployment information](https://github.com/NCATS-Tangerine/icees-api/tree/master/#readme)
+* [ICEES+ QC tool deployment information](https://github.com/NCATS-Tangerine/icees-api/blob/master/README.md#how-to-run-qc-tool) *also see information posted below*
 
 ## Modes of Access
 
 *TRAPI 1.0 API endpoints (KG, one-hop, overlay):*
 
-* Asthma API: http://icees.renci.org:16340/apidocs
-* DILI API: https://icees.renci.org:16341/apidocs#/ **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
-* UNC API: https://icees.renci.org:16335/apidocs *dummy data for developing SMC algorithm*
-* NIEHS API: https://icees.renci.org:16336/apidocs *dummy data for developing SMC algorithm*
-* Duke API: https://icees.renci.org:16337/apidocs *dummy data for developing SMC algorithm*
-* ICEES+ UI: http://robokop.renci.org:11633 *asthma use case only*
+* [ICEES+ asthma API](http://icees.renci.org:16340/apidocs)
+* [ICEES+ DILI API](https://icees.renci.org:16341/apidocs#) **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
+* [ICEES+ UNC SMC API](https://icees.renci.org:16335/apidocs) *dummy data for developing SMC algorithm*
+* [ICEES+ NIEHS SMC API](https://icees.renci.org:16336/apidocs) *dummy data for developing SMC algorithm*
+* [ICEES+ Duke SMC API](https://icees.renci.org:16337/apidocs) *dummy data for developing SMC algorithm*
+
+*Swagger interface to TRAPI 1.0 API endpoints:
+
+* [ICEES+ Swagger interface - asthma](https://icees.renci.org:16340/apidocs#)
+* [ICEES+ Swagger interface - DILI](https://icees.renci.org:16341/apidocs#) **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
 
 *SmartAPI endpoints:*
 
-* ICEES+ Asthma SmartAPI: http://smart-api.info/registry?q=icees&tags=translator
-* Airborne Pollutant Exposures SmartAPI: http://smart-api.info/registry?q=airborne&tags=translator
-* Roadway Exposures SmartAPI: http://smart-api.info/registry?q=exposures&tags=translator
-* Socio-environmental Exposures SmartAPI: http://smart-api.info/registry?q=socio&tags=translator
+* [ICEES+ SmartAPI asthma](http://smart-api.info/registry?q=icees&tags=translator)
+* [ICEES+ SmartAPI - DILI]()
+* [Airborne Pollutant Exposures SmartAPI](http://smart-api.info/registry?q=airborne&tags=translator)
+* [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
+* [Socio-environmental Exposures SmartAPI](http://smart-api.info/registry?q=socio&tags=translator)
 
 ## Issues should be posted in the [ICEES API GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues)
 
@@ -70,14 +81,18 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 ## Source Code
 
 * [![ICEES+ KP Exposure Provider](https://img.shields.io/github/stars/NCATS-Tangerine/icees-api?label=icees-api&style=social)](https://github.com/NCATS-Tangerine/icees-api)
-* [ICEES+ UI](http://robokop.renci.org:11633/)
-* CAMP FHIR: https://github.com/NCTraCSIDSci/camp-fhir
-* FHIR-PIT: https://github.com/NCATS-Tangerine/FHIR-PIT
-* Secure Multiparty Computation: https://github.com/RENCI-NRIG/impact-smc
-* Machine learning: https://github.com/NCATS-Tangerine/iceesnn
+* [ICEES+ API+]( )
+* [ICEES+ API configuration files](https://github.com/NCATS-Tangerine/icees-api-config)
+* [ICEES+ Swagger interface - asthma](https://icees.renci.org:16340/apidocs#)
+* [ICEES+ Swagger interface - DILI](https://icees.renci.org:16341/apidocs#) **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
+* [ICEES+ UI - asthma](http://robokop.renci.org:11633/) 
+* [CAMP FHIR](https://github.com/NCTraCSIDSci/camp-fhir)
+* [FHIR-PIT](https://github.com/NCATS-Tangerine/FHIR-PIT)
+* [Secure Multiparty Computation](https://github.com/RENCI-NRIG/impact-smc)
+* [Machine learning](https://github.com/NCATS-Tangerine/iceesnn)
 * TranQL: 
-  * Web UI: https://tranql.renci.org
-  * Sample TranQL queries: https://github.com/NCATS-Tangerine/tranql/blob/master/tranql/queries/ICEES+EPR_sample_query
+  * [Web UI](https://tranql.renci.org)
+  * [Example TranQL queries](https://github.com/NCATS-Tangerine/tranql/blob/master/tranql/queries/ICEES+EPR_sample_query)
 * CAM/AOP KP: see wiki page [here](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/CAM-KP)
 
 ## Deployment
@@ -99,7 +114,7 @@ Machine-readable documentation on ICEES+ can be found [here](https://github.com/
 
 # External Documentation
 
-Overview: https://researchsoftwareinstitute.github.io/data-translator/
+[Overview](https://researchsoftwareinstitute.github.io/data-translator/)
 
-ICEES: https://researchsoftwareinstitute.github.io/data-translator/apps/icees
+[ICEES](https://researchsoftwareinstitute.github.io/data-translator/apps/icees)
 
