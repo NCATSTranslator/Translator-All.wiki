@@ -20,7 +20,7 @@ TODO: Disclose more team members?
 
 ## ARAGORN Tool Description
 
-ARAGORN provides unified access to multiple operations( [see glossary](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) ) including fill/bind/complete (Strider), Merge Answers (Answer Coalesence), Edge Weighting, and Result Scoring (Aragorn Ranker).  Currently, ARAGORN composes these operations into a fixed workflow, but the individual components are available as their own TRAPI endpoints.
+ARAGORN provides unified access to multiple operations(see [glossary](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) and the [Operations](https://github.com/NCATSTranslator/OperationsAndWorkflows) repo) including fill/bind/complete (Strider), Merge Answers (Answer Coalescence), Edge Weighting, and Result Scoring (Aragorn Ranker).  Currently, ARAGORN composes these operations into a fixed workflow, but the individual components are available as their own TRAPI endpoints.
 
 The current ARAGORN workflow consists of:
 * [Strider](https://github.com/NCATSTranslator/Translator-All/wiki/Strider) takes a TRAPI query graph, and calls distributed KPs to construct a TRAPI KG and results.
