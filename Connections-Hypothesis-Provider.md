@@ -39,4 +39,6 @@ Joseph Gormley (Co-PI): jgormley@tuftsmedicalcenter.org
 1.0.0
 
 # Knowledge Sources
-TCGA-BRCA from GDC: https://portal.gdc.cancer.gov/
+Genomic Data Commons (GDC): https://portal.gdc.cancer.gov/
+
+Reactome: https://reactome.org/
