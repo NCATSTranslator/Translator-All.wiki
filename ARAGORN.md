@@ -4,19 +4,16 @@
 
 ### Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
 
-A tool to query Knowledge Providers (KPs) and synthesize highly ranked answers relevant to user-specified questions.
+A Translator ARA to query Knowledge Providers (KPs) and synthesize highly ranked answers relevant to user-specified questions.
 
 * Operates in a federated knowledge environment.
 * Bridges the precision mismatch between data specificity in KPs and more abstract levels of user queries.
 * Generalizes answer ranking.
 * Normalizes data to use preferred and equivalent identifiers.  
 
-The ARAGORN tool relies on a number of external services to perform a standardized ranking of a user-specified question.
+ARAGORN provides unified access to multiple operations( [see glossary](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) ) perform a standardized ranking of a user-specified question.
 
- - Strider - Accepts a query and provides knowledge-provider querying, answer generation and ranking.
- - Answer Coalesce - Accepts a query containing Strider answers and returns answers that have been coalesced by property, graph and/or ontology analysis.
- - Node normalization - Accepts a query containing coalesced answers and provides the preferred CURIE and equivalent identifiers for data in the query.
- - ARAGORN Ranker - Accepts a query and provides Omnicorp overlays, score and weight-correctness rankings of coalesced answers.
+
 
 ### Team Contact:
 
