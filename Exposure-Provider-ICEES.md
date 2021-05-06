@@ -21,7 +21,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * [ICEES+ example queries for all functionalities](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
 * [ICEES+ API Data GitHub repository](https://github.com/NCATS-Tangerine/icees-api/tree/master/)
 * [ICEES+ API Code GitHub repository]()
-* [ICEES+ API configuration file GitHub repository](https://github.com/NCATS-Tangerine/icees-api-config)
+* [ICEES+ API Configuration Files GitHub repository](https://github.com/NCATS-Tangerine/icees-api-config)
 * [ICEES+ API deployment information](https://github.com/NCATS-Tangerine/icees-api/tree/master/#readme)
 * [ICEES+ QC tool deployment information](https://github.com/NCATS-Tangerine/icees-api/blob/master/README.md#how-to-run-qc-tool) *also see information posted below*
 
