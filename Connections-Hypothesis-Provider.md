@@ -30,7 +30,7 @@ Our CHP Client repository: https://github.com/di2ag/chp_client
 A repository for our reasoning code: https://github.com/di2ag/chp
 
 
-## Team Contact:
+# Team Contact:
 Dr. Eugene Santos (PI): Eugene.Santos.Jr@dartmouth.edu
 
 Joseph Gormley (Co-PI): jgormley@tuftsmedicalcenter.org
@@ -48,7 +48,7 @@ Each item must be one of:
 All three are not required, though at least one is recommended :)
 -->
 
-## Translator Reasoner API
+# Translator Reasoner API
 1.0.0
 
 # Knowledge Sources
