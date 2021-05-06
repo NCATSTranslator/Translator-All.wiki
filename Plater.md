@@ -50,9 +50,6 @@ To declare an issue with this software:
 * Create a new issue by selecting the "New issue" button.
 * Populate the form displayed. Please enter a concise description of the issue. Include test data if available.
 
-## TRAPI link
-TODO: include preface here.
-* TODO: what exactly is expected here
 
 ## Smart API Registry link
 PLATER does not have a Smart-API registration as it creates a web service that adopts the characteristics of the underlying Neo4j graph database.
@@ -114,22 +111,8 @@ docker run -p 0.0.0.0:8999:8080 \
                <image_tag> 
 ```
 
-## Use cases and examples
-Below are a few examples using the AUTOMAT HETIO PLATER instance:
-
-To get HETIO predicates:
-``` 
-curl -X GET "https://automat.renci.org/hetio/predicates" -H  "accept: application/json" 
-```
-
-To Get the number of HETIO records direct form the Neo4j graph database:   
- ``` 
-curl -X POST "https://automat.renci.org/hetio/cypher" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{\"query\":\"MATCH (n) RETURN count(n)\"}"
- ```
 
 ## Source Code
 Below you will find references that detail the standards, web services and supporting tools that are part of PLATER
-* PLATER: https://github.com/TranslatorSRI/Plater.git
+* PLATER: https://github.com/TranslatorSRI/Plater
 
-## External Documentation
-TODO: Add more supporting documentation here.
