@@ -35,19 +35,6 @@ Dr. Eugene Santos (PI): Eugene.Santos.Jr@dartmouth.edu
 
 Joseph Gormley (Co-PI): jgormley@tuftsmedicalcenter.org
 
-# Interfaces
-
-<!-- List of interfaces ----------------------------------------------------------------------------------------------->
-
-<!--
-Each item must be one of:
-- Reasoner API vX.X.X
-- [SmartAPI]({url of the form https://smart-api.info/ui/*})
-    - [Bespoke OpenAPI - should be SmartAPI Registered]({url to Swagger UI, ReDoc, or OpenAPI schema})
-- [KGX-Formatted Knowledge Graph Files](https://kgx.readthedocs.io/en/latest/)
-All three are not required, though at least one is recommended :)
--->
-
 # Translator Reasoner API
 1.0.0
 
