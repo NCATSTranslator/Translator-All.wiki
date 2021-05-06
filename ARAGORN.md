@@ -11,7 +11,6 @@ A Translator ARA to query Knowledge Providers (KPs) and synthesize highly ranked
 * Generalizes answer ranking.
 * Normalizes data to use preferred and equivalent identifiers.  
 
-ARAGORN provides unified access to multiple operations( [see glossary](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) ) including fill/bind/complete (Strider), Merge Answers (Answer Coalesence), Edge Weighting, and Result Scoring (Aragorn Ranker).  Currently, ARAGORN composes these operations into a fixed workflow, but the individual components are available as their own TRAPI endpoints.
 
 ### Team Contact:
 
@@ -21,17 +20,12 @@ TODO: Disclose more team members?
 
 ## ARAGORN Tool Description
 
-This tool performs a ranking operation which relies on data from numerous ARAGORN agent services. The services are called in the following order, each passing their output to the next service as an input:
+ARAGORN provides unified access to multiple operations( [see glossary](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609) ) including fill/bind/complete (Strider), Merge Answers (Answer Coalesence), Edge Weighting, and Result Scoring (Aragorn Ranker).  Currently, ARAGORN composes these operations into a fixed workflow, but the individual components are available as their own TRAPI endpoints.
 
-_```Strider -> (optional) Answer Coalesce (graph, ontology and proerty) -> Node normalization -> One (or all) of the ARAGORN Ranker services (omnicorp overlay, score or weight correctness) -> final output.```_
-
-Strider is an ARA that implements the Translator Reasoner API (TRAPI). It is the KP-querying, result-assembling module of ARAGORN.
-
-Answer coalesce offers coalescence operations that include processing by property, graph or ontology. ARAGORN defaults to the graph operation but also allows the user to select any single method or all coalescence types.
-
-Node normalization is done after Answer coalescence and prior to calling ARAGORN ranking services. The normalization operation insures that preferred CURIE identifiers and equivalent CURIE identifiers are assigned to each graph node. 
-
-ARAGORN ranker offers three types of ranking operations that include processing by Omnicorp overlay, score or weight correctness. ARAGORN by default calls on all 3 of these operations where the output of one ranking operation is fed into the next. 
+The current ARAGORN workflow consists of:
+* [Strider]() takes a TRAPI query graph, and calls distributed KPs to construct a TRAPI KG and results.
+* [AnswerCoalescence]() finds and adds to the TRAPI message new answers by combining similar or related answers from Strider.
+* [AragornRanker]() adds literature co-occurrence edges to the graph, adds a weight to each edge binding, and scores each result based on these weights.
 
 ## Technical user guide
 
