@@ -109,12 +109,12 @@ The curl command is supported by both linux and Windows operating systems and ca
 
 In this example, the TRAPI JSON is located in a file (query.json) which is POSTed to the ARAGORN web service /query endpoint.
 
-``` curl -X POST -d @query.json https://aragorn.renci.org/query ```
+``` curl -X POST https://aragorn.renci.org/query -d @query.json ```
 
 #### Tips and common errors
-Receiving a message of "Not a valid Translator query" from ARAGORN indicates a problem with the query graph failing validation. This is likely due to the query_graph not being wrapped in a "message" element
+Receiving a message of "Not a valid Translator query" from ARAGORN indicates a problem with the query graph JSON failing validation. This is commonly due to the query_graph not being wrapped in a "message" element.
 
-Receiving a 500 server error typically indicates an invalid JSON being sent to the query graph. JSON can be validated easily [here:]( https://jsonlint.com/)
+Receiving a 500 server can also indicate invalid JSON sent to web service. JSON can be validated easily [here:]( https://jsonlint.com/)
 
 ## Issue support
 To declare an issue with this software: 
