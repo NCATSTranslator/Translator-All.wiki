@@ -48,6 +48,10 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
 * [Socio-environmental Exposures SmartAPI](http://smart-api.info/registry?q=socio&tags=translator)
 
+*User Interfaces:*
+
+* [ICEES+ UI - asthma](http://robokop.renci.org:11633/) 
+
 ## Issues should be posted in the [ICEES API GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues)
 
 ## Subject-predicate-object associations
@@ -84,13 +88,9 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * [![ICEES+ KP Exposure Provider](https://img.shields.io/github/stars/NCATS-Tangerine/icees-api?label=icees-api&style=social)](https://github.com/NCATS-Tangerine/icees-api)
 * [ICEES+ API+]( )
 * [ICEES+ API configuration files](https://github.com/NCATS-Tangerine/icees-api-config)
-* [ICEES+ Swagger interface - asthma](https://icees.renci.org:16340/apidocs#)
-* [ICEES+ Swagger interface - DILI](https://icees.renci.org:16341/apidocs#) **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
-* [ICEES+ UI - asthma](http://robokop.renci.org:11633/) 
 * [CAMP FHIR](https://github.com/NCTraCSIDSci/camp-fhir)
 * [FHIR-PIT](https://github.com/NCATS-Tangerine/FHIR-PIT)
 * [Secure Multiparty Computation](https://github.com/RENCI-NRIG/impact-smc)
-* [Machine learning](https://github.com/NCATS-Tangerine/iceesnn)
 * TranQL: 
   * [Web UI](https://tranql.renci.org)
   * [Example TranQL queries](https://github.com/NCATS-Tangerine/tranql/blob/master/tranql/queries/ICEES+EPR_sample_query)
