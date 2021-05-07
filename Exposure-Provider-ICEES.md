@@ -17,7 +17,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 # Technical User Guide
 
 * [ICEES+ Jupyter notebook with example asthma KG query and output](https://colab.research.google.com/drive/1ShaVyV3fAgLwCki3Zgjl9ewAOUEloFhm?usp=sharing)
-* [ICEES+ Jupyter notebook with example DILI KG query and output](https://colab.research.google.com/drive/1H237wEgHYDU6fX_NsZgmrTErFeK4d3Ni?usp=sharing)
+* [ICEES+ Jupyter notebook with example DILI KG query and output](https://colab.research.google.com/drive/1Rinc7h61ykJlWNt_1nfHnm5-tegLZt7T?usp=sharing)
 * [ICEES+ example queries for all query endpoints](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
 * [ICEES+ API Data GitHub repository](https://github.com/NCATS-Tangerine/icees-api/tree/master/)
 * [ICEES+ API Code GitHub repository] (to be added)
@@ -29,7 +29,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 *TRAPI 1.0 API endpoints (KG, one-hop, overlay):*
 
-* [ICEES+ asthma API](http://icees.renci.org:16340/apidocs)
+* [ICEES+ asthma API](https://icees.renci.org:16340/apidocs)
 * [ICEES+ DILI API](https://icees.renci.org:16341/apidocs#) **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
 * [ICEES+ UNC SMC API](https://icees.renci.org:16335/apidocs) *dummy data for developing SMC algorithm*
 * [ICEES+ NIEHS SMC API](https://icees.renci.org:16336/apidocs) *dummy data for developing SMC algorithm*
