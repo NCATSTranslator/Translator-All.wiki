@@ -117,5 +117,5 @@ Machine-readable documentation on ICEES+ can be found [here](https://github.com/
 
 [Overview](https://researchsoftwareinstitute.github.io/data-translator/)
 
-[ICEES](https://researchsoftwareinstitute.github.io/data-translator/apps/icees)
+[ICEES+](https://researchsoftwareinstitute.github.io/data-translator/apps/icees)
 
