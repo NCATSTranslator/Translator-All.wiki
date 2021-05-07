@@ -18,7 +18,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 * [ICEES+ Jupyter notebook with example asthma KG query and output](https://colab.research.google.com/drive/1ShaVyV3fAgLwCki3Zgjl9ewAOUEloFhm?usp=sharing)
 * [ICEES+ Jupyter notebook with example DILI KG query and output](https://colab.research.google.com/drive/1H237wEgHYDU6fX_NsZgmrTErFeK4d3Ni?usp=sharing)
-* [ICEES+ example queries for all functionalities](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
+* [ICEES+ example queries for all query endpoints](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
 * [ICEES+ API Data GitHub repository](https://github.com/NCATS-Tangerine/icees-api/tree/master/)
 * [ICEES+ API Code GitHub repository]()
 * [ICEES+ API Configuration Files GitHub repository](https://github.com/NCATS-Tangerine/icees-api-config)
