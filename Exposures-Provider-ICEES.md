@@ -20,7 +20,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * [ICEES+ Jupyter notebook with example DILI KG query and output](https://colab.research.google.com/drive/1Rinc7h61ykJlWNt_1nfHnm5-tegLZt7T?usp=sharing)
 * [ICEES+ example queries for all query endpoints](https://github.com/NCATS-Tangerine/icees-api/tree/master/#examples)
 * [ICEES+ API Data GitHub repository](https://github.com/NCATS-Tangerine/icees-api/tree/master/)
-* [ICEES+ API Code GitHub repository] (to be added)
+* [ICEES+ API Code GitHub repository] [to be added]
 * [ICEES+ API Configuration Files GitHub repository](https://github.com/NCATS-Tangerine/icees-api-config)
 * [ICEES+ API deployment information](https://github.com/NCATS-Tangerine/icees-api/tree/master/#readme)
 * [ICEES+ QC tool deployment information](https://github.com/NCATS-Tangerine/icees-api/blob/master/README.md#how-to-run-qc-tool) *also see information posted below*
