@@ -1,6 +1,6 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-## ARAGORN Knowledge Provider Wiki Page
+## ARAGORN ARA Wiki Page
 
 ### Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
 
