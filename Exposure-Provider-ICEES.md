@@ -94,7 +94,6 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * TranQL: 
   * [Web UI](https://tranql.renci.org)
   * [Example TranQL queries](https://github.com/NCATS-Tangerine/tranql/blob/master/tranql/queries/ICEES+EPR_sample_query)
-* CAM/AOP KP: see wiki page [here](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/CAM-KP)
 
 ## Deployment
 
@@ -104,14 +103,9 @@ cd icees-api
 # Edit .env
 docker-compose up --build
 ```
+# CAM/AOP KP
 
-# GitHub Repositories, APIs, and other resources:
- 
-Relevant links can be found [here](https://docs.google.com/document/d/1I___VrabSDFyb1DyRojVM-Hyk5hVkOUY7P3GRoxIFzU/edit?usp=sharing).
-
-Human-readable documentation on ICEES+ can be found [here](https://github.com/NCATS-Tangerine/icees-api/tree/master/docs).
-
-Machine-readable documentation on ICEES+ can be found [here](https://github.com/NCATS-Tangerine/icees-api/tree/master/config).
+see wiki page [here](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/CAM-KP)
 
 # External Documentation
 
