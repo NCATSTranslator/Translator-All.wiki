@@ -1,1 +1,0 @@
-Info Needed https://github.com/TranslatorSRI/reasoner-pydantic
