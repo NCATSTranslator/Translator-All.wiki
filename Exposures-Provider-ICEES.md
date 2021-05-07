@@ -42,7 +42,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 *SmartAPI TRAPI 1.0 registrations:*
 
 * [ICEES+ SmartAPI - asthma](http://smart-api.info/registry?q=icees&tags=translator)
-* [ICEES+ SmartAPI - DILI] [to be added]
+* [ICEES+ SmartAPI - DILI](https://icees-dili.smart-api.info/ui/9dd890397a7b8d98fbe247d56cac2b8f)
 * [Airborne Pollutant Exposures SmartAPI](http://smart-api.info/registry?q=airborne&tags=translator)
 * [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
 * [Socio-environmental Exposures SmartAPI](http://smart-api.info/registry?q=socio&tags=translator)
