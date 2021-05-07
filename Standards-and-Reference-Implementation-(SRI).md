@@ -67,7 +67,6 @@ See [KGE Archive Summary Page](https://github.com/NCATSTranslator/Translator-All
 
 ### Pydantic Models
 * [Reasoner Pydantic](https://github.com/TranslatorSRI/reasoner-pydantic)
-* [Pydantic Models wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Pydantic-Models)
 
 ### SRI Services
 * [SRI Ontology Services wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service)
