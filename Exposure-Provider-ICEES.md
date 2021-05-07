@@ -2,7 +2,7 @@
 
 # Description
 
-## Integrated Clinical and Environmental Exposures (ICEES+)
+## Integrated Clinical and Environmental Exposures Service (ICEES+)
 
 ICEES+ provides a regulatory-compliant, open framework and approach for exposing and exploring sensitive patient data (e.g., electronic health records, survey data) that have been integrated with a variety of public environmental exposures data (e.g., airborne pollutants, major roadways/highways, landfills, concentrated animal farming operations, socio-environmental indicators). The design of ICEES+ is use-case driven, which means that different ICEES+ endpoints provision data on different cohorts and data elements, albeit with overlap in certain cases.
 
