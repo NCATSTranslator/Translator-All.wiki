@@ -27,7 +27,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 ## Modes of Access
 
-*TRAPI 1.0 API endpoints (KG, one-hop, overlay):*
+*TRAPI 1.0 API endpoints:*
 
 * [ICEES+ asthma API](https://icees.renci.org:16340/apidocs)
 * [ICEES+ DILI API](https://icees.renci.org:16341/apidocs#) **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
@@ -35,18 +35,21 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * [ICEES+ NIEHS SMC API](https://icees.renci.org:16336/apidocs) *dummy data for developing SMC algorithm (not active)*
 * [ICEES+ Duke SMC API](https://icees.renci.org:16337/apidocs) *dummy data for developing SMC algorithm (not active*
 
-*Swagger interface to TRAPI 1.0 API endpoints:*
+*TRAPI 1.1 API endpoints:*
 
-* [ICEES+ Swagger interface - asthma](https://icees.renci.org:16340/apidocs#)
-* [ICEES+ Swagger interface - DILI](https://icees.renci.org:16341/apidocs#) **IMPORTANT: REQUIRES KEY AUTHENTICATION (contact Kara Fecho for access)**
+[to be added]
 
-*SmartAPI endpoints:*
+*SmartAPI TRAPI 1.0 registrations:*
 
 * [ICEES+ SmartAPI - asthma](http://smart-api.info/registry?q=icees&tags=translator)
-* [ICEES+ SmartAPI - DILI]()
+* [ICEES+ SmartAPI - DILI] [to be added]
 * [Airborne Pollutant Exposures SmartAPI](http://smart-api.info/registry?q=airborne&tags=translator)
 * [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
 * [Socio-environmental Exposures SmartAPI](http://smart-api.info/registry?q=socio&tags=translator)
+
+*SmartAPI TRAPI 1.1 registrations:*
+
+[to be added]
 
 *User Interfaces:*
 
