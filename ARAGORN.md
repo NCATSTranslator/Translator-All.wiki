@@ -29,8 +29,9 @@ The current ARAGORN workflow consists of:
 
 ## User Guide
 
-ARAGORN's TRAPI interface is found at: https://aragorn.renci.org/query
-ARAGORN's OpenAPI docs are found at: https://aragorn.renci.org/docs
+* TRAPI interface is found at: https://aragorn.renci.org/query
+* SmartAPI Registration: http://smart-api.info/registry?q=ddd4fdce05c3e1b7b4499c80b8e3fb00
+
 
 ARAGORN is meant to handle arbitrary TRAPI queries, including queries with multiple identified nodes, and arbitrary query topology.
 
