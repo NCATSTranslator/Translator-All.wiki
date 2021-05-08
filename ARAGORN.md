@@ -73,56 +73,22 @@ To declare an issue with this software:
 * Please browse to: https://github.com/ranking-agent/aragorn/issues. 
 * Create a new issue by selecting the "New issue" button.
 * Populate the form displayed. Please enter a concise description of the issue. Include test data if available.
-
-## Smart API Registry link
-The Smart-API open API specification and registration can be found [here]( http://smart-api.info/registry?q=ddd4fdce05c3e1b7b4499c80b8e3fb00)
   
-## How to build a ARAGORN instance for a NCATS Deployment pipeline
-TODO: Include preface here.
-
-TODO: How is it installed? Provide a link to [the ARAGORN code readme](https://github.com/ranking-agent/aragorn/blob/main/README.md)? 
-if so, it needs updating to include the actual installation procedures.
-
-## TODO: Use cases
-TODO: Include preface here.
-* TODO: How is this different from the "Steps to create your own query" above? Is it just more examples of interesting things?
-* TODO: Is this to showcase different approaches for discovering interesting things? 
-* TODO: Is this to showcase a jupiter notebook or two?
+## Deployment
+Instructions for building the relevant containers and deploying them to kubernetes can be found in the the ARAGORN [readme](https://github.com/ranking-agent/aragorn/blob/main/README.md).
 
 ## Supporting APIs
-Below you will find the external web services that are used within the ARAGORN tool.
+ARAGORN makes use of several tools that can be independently accessed.  As the operations WG proceeds, these will be accessed by passing arguments to ARAGORN.
 
 * [Answer Coalescence](https://answercoalesce.renci.org/apidocs/)
 * [ARAGORN ranking Services](https://aragorn-ranker.renci.org/docs)
 * [Strider](http://robokop.renci.org:5781/docs)
 * [Node normalization](https://nodenormalization-sri.renci.org/docs)
 
-## Knowledge Providers Accessed
-Below is a list of knowledge providers accessed by ARAGORN and supporting web services.
-
-TODO: Is this is a comprehensive list? is more needed?
-
-* Genetic Knowledge Provider
-* Molecular Data Provider
-* Service Provider
-* Exposure Provider
-* Automat
-* Data normalization services
+## Knowledge Providers
+ARAGORN accesses KPs via its [Strider](https://github.com/NCATSTranslator/Translator-All/wiki/Strider) component.  The list of KPs is kept up-to-date on the Strider page.
 
 ## Source Code
-Below you will find references that detail the standards, web services and supporting tools that are part of ARAGORN. 
-
-* [Answer Coalescence](https://github.com/ranking-agent/AnswerCoalesce)
 * [ARAGORN](https://github.com/ranking-agent/aragorn)
-* [KP Registry](https://github.com/ranking-agent/kp_registry)
-* [Node normalization](https://github.com/TranslatorSRI/NodeNormalization )
+* [Answer Coalescence](https://github.com/ranking-agent/AnswerCoalesce)
 * [ARAGORN ranker](https://github.com/ranking-agent/aragorn-ranker)
-* [Reasoner](TRAPI->cypher transpiler)](https://github.com/ranking-agent/reasoner)
-* [ReasonerAPI](https://github.com/NCATSTranslator/ReasonerAPI)  
-* [ReasonerStdAPI Message Jupyter Notebook visualizer](https://github.com/ranking-agent/gamma-viewer)
-* [Strider](https://github.com/ranking-agent/strider)
-
-## External Documentation
-TODO: Need more links here? Should the other wiki pages be referenced here?
-
-* [SmartAPI](http://smart-api.info/registry?q=ddd4fdce05c3e1b7b4499c80b8e3fb00)
