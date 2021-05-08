@@ -66,7 +66,7 @@ The query can be placed in a text file (query.json) and sent to ARAGORN using e.
 
 ``` curl -X POST https://aragorn.renci.org/query -d @query.json ```
 
-
+A usage guide examining the results of this query can be found [here](https://github.com/ranking-agent/aragorn/blob/main/documentation/ARAGORN_Usage.ipynb).
 
 ## Issue support
 To declare an issue with this software: 
