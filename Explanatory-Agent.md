@@ -53,20 +53,20 @@ To declare an issue:
 
 # Deployment Pipeline
 The Explanatory Agent web service has been tested on Ubuntu 20.04. Any other Ubuntu versions or operating systems are unsupported. The following software is required to be installed before proceeding:
-     * [Python 3.8](https://www.python.org/downloads/release/python-380/)
-     * [Pipenv](https://pypi.org/project/pipenv/)
-     * [PostgreSQL](https://www.postgresql.org/download/)
-     * [Docker](https://www.docker.com/)
+* [Python 3.8](https://www.python.org/downloads/release/python-380/)
+* [Pipenv](https://pypi.org/project/pipenv/)
+* [PostgreSQL](https://www.postgresql.org/download/)
+* [Docker](https://www.docker.com/)
 Once the above software is installed on your system, perform the following steps:
-     * Configure the PostgreSQL database:
-         * Create a database named xARA.
-         * Ensure a user is present with read and write permissions. By default, a user named `postgres` will be created when the software is installed.
-     * Run `run.sh` to start the Docker container for the xARA web service. If you have created a non-default user in step 1b, you must set environment variables before running this step. Refer to the Dockerfile in the base directory for environment variable names.
-     * Run the ETL process to populate the PostgreSQL database:
-         * Open a command line terminal at xARA_ETL/
-         * Configure a Python Pip environment with the command `pipenv install –deploy`
-         * Run src/modMain.py to populate the xARA database.
-     * Connect to [https://localhost](https://localhost/) and from within the Swagger UI run the example for the query/ endpoint.
-     * Once you receive a 200 response from the example query your xARA web service is running and ready to accept queries.
+* Configure the PostgreSQL database:
+  * Create a database named xARA.
+    * Ensure a user is present with read and write permissions. By default, a user named `postgres` will be created when the software is installed.
+  * Run `run.sh` to start the Docker container for the xARA web service. If you have created a non-default user in step 1b, you must set environment variables before running this step. Refer to the Dockerfile in the base directory for environment variable names.
+  * Run the ETL process to populate the PostgreSQL database:
+    * Open a command line terminal at xARA_ETL/
+    * Configure a Python Pip environment with the command `pipenv install –deploy`
+      * Run src/modMain.py to populate the xARA database.
+  * Connect to [https://localhost](https://localhost/) and from within the Swagger UI run the example for the query/ endpoint.
+  * Once you receive a 200 response from the example query your xARA web service is running and ready to accept queries.
 # External Documentation
  * [Explanatory Agent System Design](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)
