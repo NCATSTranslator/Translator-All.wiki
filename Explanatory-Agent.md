@@ -47,5 +47,4 @@ The current Explanatory Agent Workflow consists of:
 # Deployment Pipeline
 
 # External Documentation
-
-T.B.D.
+[Explanatory Agent System Design](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)
