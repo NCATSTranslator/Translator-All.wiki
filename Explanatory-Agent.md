@@ -53,4 +53,4 @@ To declare an issue:
 # Deployment Pipeline
 
 # External Documentation
-[Explanatory Agent System Design](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)
+ * [Explanatory Agent System Design](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)
