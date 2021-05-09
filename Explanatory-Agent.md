@@ -39,6 +39,12 @@ The current Explanatory Agent Workflow consists of:
   * [TCGA Mutation Knowledge Provider API](https://smart-api.info/ui/5219cefb9d2b8d5df08c3a956fdd20f3)
   * [Clinical Risk Knowledge Provider API](https://smart-api.info/ui/1bef5ecbb0b9aee90023ce9faa2c8974)
 
+# Issue Support
+To declare an issue:
+  * Browse to: https://github.com/NCATSTranslator/Explanatory-Agent/issues
+  * Create a new issue by selecting the "New issue" button.
+  * Populate the form displayed. Please enter a concise description of the issue. Include test data if available.
+
 # Source Code
 
 * [Jupyter Notebook Implementation](https://github.com/NCATSTranslator/Explanatory-Agent)
