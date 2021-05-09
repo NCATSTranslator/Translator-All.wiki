@@ -27,14 +27,21 @@ The current Explanatory Agent Workflow consists of:
 <!-- Current list extracted from https://docs.google.com/spreadsheets/d/1mLrtcS_7G3-dZk131psKmgf_vch5MQFqM1mUkrsP968/edit?pli=1#gid=166879927 -->
 
 * [Genetic Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Genetic-Knowledge-Provider)
-* [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
-* [Clinical Data Provider](https://github.com/WengLab-InformaticsResearch/cohd_api)
+* [Molecular Data Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
+* Clinical Data Knowledge Provider
+  * [Clinical Open Health Data] (https://github.com/WengLab-InformaticsResearch/cohd_api)
+  * [OpenPredict API] (https://openpredict.semanticscience.org/)
+  * [Translator Knowledge Collaboratory API] (https://smart-api.info/ui/89054eff6ee6d91641d278d9ffdb3993)
+* Multiomics Knowledge Provider
+  * [Wellness Knowledge Provider API] (https://smart-api.info/ui/02af7d098ab304e80d6f4806c3527027)
+  * [Drug Response Knowledge Provider API] (https://smart-api.info/ui/adf20dd6ff23dfe18e8e012bde686e31)
+  * [TCGA Mutation Knowledge Provider API] (https://smart-api.info/ui/5219cefb9d2b8d5df08c3a956fdd20f3)
+  * [Clinical Risk Knowledge Provider API] (https://smart-api.info/ui/1bef5ecbb0b9aee90023ce9faa2c8974)
 
 # Source Code
 
 * [Jupyter Notebook Implementation](https://github.com/NCATSTranslator/Explanatory-Agent)
 * [Explanatory Agent](https://github.com/NCATSTranslator/Explanatory-Agent/tree/master/Agent)
-* [CBB Code](https://github.com/NCATSTranslator/Explanatory-Agent/tree/master/CBB)
 
 # Deployment Pipeline
 
