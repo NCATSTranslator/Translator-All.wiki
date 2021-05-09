@@ -57,6 +57,7 @@ The Explanatory Agent web service has been tested on Ubuntu 20.04. Any other Ubu
 * [Pipenv](https://pypi.org/project/pipenv/)
 * [PostgreSQL](https://www.postgresql.org/download/)
 * [Docker](https://www.docker.com/)
+
 Once the above software is installed on your system, perform the following steps:
 * Configure the PostgreSQL database:
   * Create a database named xARA.
