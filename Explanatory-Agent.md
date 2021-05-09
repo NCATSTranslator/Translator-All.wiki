@@ -17,9 +17,13 @@ The current Explanatory Agent Workflow consists of:
 * Rosina Weber (rosina@drexel.edu)
 * Eugene Hinderer (ehinderer@tuftsmedicalcenter.org)
 
-# Translator Links
-* [TRAPI Compatible Link](http://explanatory-agent.azurewebsites.net/)
-* [SmartAPI Registry Link](http://smart-api.info/registry?q=20051e07e2e70ecba18e6bf8f2ca680b)
+# User Guide
+* [TRAPI Interface](http://explanatory-agent.azurewebsites.net/)
+* [SmartAPI Registration](http://smart-api.info/registry?q=20051e07e2e70ecba18e6bf8f2ca680b)
+
+Explanatory Agent handles incoming TRAPI queries and returns results in TRAPI format.
+
+A usage guide to post queries and examine their results can be found here.
 
 # Knowledge Providers Accessed
 
