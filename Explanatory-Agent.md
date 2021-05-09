@@ -29,14 +29,14 @@ The current Explanatory Agent Workflow consists of:
 * [Genetic Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Genetic-Knowledge-Provider)
 * [Molecular Data Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
 * Clinical Data Knowledge Provider
-  * [Clinical Open Health Data] (https://github.com/WengLab-InformaticsResearch/cohd_api)
-  * [OpenPredict API] (https://openpredict.semanticscience.org/)
-  * [Translator Knowledge Collaboratory API] (https://smart-api.info/ui/89054eff6ee6d91641d278d9ffdb3993)
+  * [Clinical Open Health Data](https://github.com/WengLab-InformaticsResearch/cohd_api)
+  * [OpenPredict API](https://openpredict.semanticscience.org/)
+  * [Translator Knowledge Collaboratory API](https://smart-api.info/ui/89054eff6ee6d91641d278d9ffdb3993)
 * Multiomics Knowledge Provider
-  * [Wellness Knowledge Provider API] (https://smart-api.info/ui/02af7d098ab304e80d6f4806c3527027)
-  * [Drug Response Knowledge Provider API] (https://smart-api.info/ui/adf20dd6ff23dfe18e8e012bde686e31)
-  * [TCGA Mutation Knowledge Provider API] (https://smart-api.info/ui/5219cefb9d2b8d5df08c3a956fdd20f3)
-  * [Clinical Risk Knowledge Provider API] (https://smart-api.info/ui/1bef5ecbb0b9aee90023ce9faa2c8974)
+  * [Wellness Knowledge Provider API](https://smart-api.info/ui/02af7d098ab304e80d6f4806c3527027)
+  * [Drug Response Knowledge Provider API](https://smart-api.info/ui/adf20dd6ff23dfe18e8e012bde686e31)
+  * [TCGA Mutation Knowledge Provider API](https://smart-api.info/ui/5219cefb9d2b8d5df08c3a956fdd20f3)
+  * [Clinical Risk Knowledge Provider API](https://smart-api.info/ui/1bef5ecbb0b9aee90023ce9faa2c8974)
 
 # Source Code
 
