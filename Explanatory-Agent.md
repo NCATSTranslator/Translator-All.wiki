@@ -2,7 +2,7 @@
 
 # Description
 The explanatory autonomous relay agent (xARA) utilizes a case-based reasoning (CBR) approach to execute ARS queries by obtaining results from multiple knowledge providers (KPs) and relies on natural language understanding models to seek explanations in the biomedical literature to rank KP’s results.  
-The xARA executes five steps to answer queries: query analysis, KP selection, results in ranking, results grouping, and response.
+The xARA executes five steps to answer queries: Query analysis, KP selection, Ranking results, Grouping results, and Response.
 
 The current Explanatory Agent Workflow consists of:
 * Analogical reasoning engine
@@ -17,8 +17,9 @@ The current Explanatory Agent Workflow consists of:
 * Rosina Weber (rosina@drexel.edu)
 * Eugene Hinderer (ehinderer@tuftsmedicalcenter.org)
 
-# Translator Reasoner API
+# Translator Links
 * [TRAPI Compatible Link](http://explanatory-agent.azurewebsites.net/)
+* [SmartAPI Registry Link](http://smart-api.info/registry?q=20051e07e2e70ecba18e6bf8f2ca680b)
 
 # Knowledge Providers Accessed
 
