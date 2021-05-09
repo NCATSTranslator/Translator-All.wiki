@@ -1,13 +1,14 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
 # Description
+The explanatory autonomous relay agent (xARA) utilizes a case-based reasoning (CBR) approach to execute ARS queries by obtaining results from multiple knowledge providers (KPs) and relies on natural language understanding models to seek explanations in the biomedical literature to rank KP’s results.  
+The xARA executes five steps to answer queries: query analysis, KP selection, results in ranking, results grouping, and response.
 
+The current Explanatory Agent Workflow consists of:
 * Analogical reasoning engine
-
 * Ranking results through explanations
   * Explanatory evidence via NLU model
   * Explanatory evidence via other methods
-
 * [User-centered working group](https://drive.google.com/drive/folders/1Yq9UGmiH1pY74jhKxM40z2nR6WGU3Ykv?usp=sharing)
 * [Translator Quality Management System (QMS)](https://drive.google.com/file/d/1GfpJWG_TLShshbZRf-cnHCNTrehHS2qA/view?usp=sharing)
 
