@@ -261,7 +261,7 @@ should result in this response:
 
 **Source Code** - (include links to your source code). See example below
 * _Jupyter notebook_
-* _Code file_
+* Example [python module](https://github.com/RTXteam/RTX/blob/master/code/ARAX/Examples/kg2_api_example.py) that queries the KG2 KP API
 
 **External Documentation** (List of urls for documentation sites). See example below. 
 * SmartAPI registry page for RTX-KG2: https://smart-api.info/ui/00bab7d59abe031098d5cb1597f7f1c4
