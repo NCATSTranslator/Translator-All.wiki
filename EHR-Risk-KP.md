@@ -57,7 +57,7 @@ The newest version of our KG is constructed in a simpler way than v1.0. We chose
 
 ### Modes of Access 
   * Smart API: https://biothings.ncats.io/clinical_risk_kp
-  * TRAPI: https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query
+  * TRAPI: https://api.bte.ncats.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
   * Ranking Agent: [ARAGORN](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)
   * Exploring Agent: [BioThings Explorer](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent)
   * Expander Agent: [ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)
