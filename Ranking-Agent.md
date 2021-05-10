@@ -59,13 +59,13 @@ Swagger UI: https://aragorn.renci.org/docs
 * **Answer Coalescence:** https://answercoalesce.renci.org/apidocs/
 * **Ranking Services:** https://aragorn-ranker.renci.org/docs
 
-# Knowledge Providers Accessed
+# Knowledge Providers Accessed-->
 
 <!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
 
 <!-- Current list extracted from https://docs.google.com/spreadsheets/d/1mLrtcS_7G3-dZk131psKmgf_vch5MQFqM1mUkrsP968/edit?pli=1#gid=166879927 -->
 
-* [Genetic Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Genetic-Knowledge-Provider)
+<!--* [Genetic Knowledge Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Genetic-Knowledge-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
 * [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
