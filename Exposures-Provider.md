@@ -12,8 +12,8 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 
 *Principal Investigators*
 
-*Stan Ahalt
-*Ashok Krishnamurthy
+* Stan Ahalt
+* Ashok Krishnamurthy
 
 *Core Scientific and Technical Team Members*
 * Jim Balhoff - CAM/AOP technical lead; contact with questions
