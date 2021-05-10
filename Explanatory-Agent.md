@@ -18,9 +18,9 @@ The current Explanatory Agent Workflow consists of:
 * Eugene Hinderer (ehinderer@tuftsmedicalcenter.org)
 
 # User Guide
-* [TRAPI Interface](http://explanatory-agent.azurewebsites.net/)
+* [TRAPI Interface](https://smart-api.info/ui/bd7e521be4c52d80b2c5cbd75a065a32)
 
-To interact with the web service, you may send queries directly or via the SmartAPI Swagger interface. Please refer to our page on the [SmartAPI Registry](http://smart-api.info/registry?q=20051e07e2e70ecba18e6bf8f2ca680b) for the latest URL. The Swagger interface contains a sample query you may send to review our response.
+To interact with the web service, you may send queries directly or via the SmartAPI Swagger interface. Please refer to our page on the [SmartAPI Registry](http://smart-api.info/registry?q=bd7e521be4c52d80b2c5cbd75a065a32) for the latest URL. The Swagger interface contains a sample query you may send to review our response.
 
 # Knowledge Providers Accessed
 
