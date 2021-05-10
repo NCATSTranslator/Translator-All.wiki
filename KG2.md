@@ -260,7 +260,6 @@ should result in this response:
 * [UniProtKB](https://www.uniprot.org/help/uniprotkb)
 
 **Source Code** - (include links to your source code). See example below
-* _Jupyter notebook_
 * Example [python module](https://github.com/RTXteam/RTX/blob/master/code/ARAX/Examples/kg2_api_example.py) that queries the KG2 KP API
 
 **External Documentation** (List of urls for documentation sites). See example below. 
