@@ -24,7 +24,7 @@ Overall: Gustavo Glusman (Gustavo@isbscience.org), EHR Risk KP, Jennifer Hadlock
 ## Clinical EHR Risk Data
 * [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
   * Smart API: https://biothings.ncats.io/clinical_risk_kp
-  * TRAPI: https://api.bte.ncats.io/v1/smartapi/1bef5ecbb0b9aee90023ce9faa2c8974/query
+  * TRAPI: https://api.bte.ncats.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
 
 ## Big GIM (Gene Interaction Miner)
 * [Big GIM I](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-I)
