@@ -1,6 +1,40 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
+## Ranking Agent Team
 
-# Description
+**Team Description**
+
+The Ranking Agent team is a group of scientists, developers, and professionals centered in North Carolina's Research Triangle. Its members come from the University of North Carolina (including the Renaissance Computing Institute, or RENCI), and CoVar Applied Technologies. This team created and maintains a set of tools that comprise the ARAGORN ARA.
+
+**Team Members** 
+
+*Principal Investigators*
+
+* Alex Tropsha
+* Patrick Wang - contact with questions
+
+*Core Scientific and Technical Team Members* 
+
+* Chris Bizon
+* Phil Owen
+* Kenny Morton
+* Daniel Korn
+* Sarah Seitanakis
+* Robert Hubal
+* Kara Fecho
+* Alon Greyber
+* Max Wang
+* Yaphet Kebede
+
+*Project Managers*
+
+* Marian Mersmann
+* Jeremy Zollars
+
+**Team Tools** 
+* ARAGORN - https://github.com/NCATSTranslator/Translator-All/wiki/ARAGORN
+* Strider - https://github.com/NCATSTranslator/Translator-All/wiki/Strider
+
+<!--# Description
 
 ## Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
 
@@ -60,4 +94,4 @@ Swagger UI: https://aragorn.renci.org/docs
   * https://github.com/ranking-agent/AnswerCoalesce/blob/master/documentation/AnswerCoalescence.ipynb
 
 * **Ecosystem Usage:**
-  * https://github.com/ranking-agent/robogallery
+  * https://github.com/ranking-agent/robogallery-->
