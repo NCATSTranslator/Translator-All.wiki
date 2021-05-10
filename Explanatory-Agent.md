@@ -9,7 +9,6 @@ The current Explanatory Agent Workflow consists of:
 * Ranking results through explanations
   * Explanatory evidence via NLU model
   * Explanatory evidence via other methods
-* [User-centered working group](https://drive.google.com/drive/folders/1Yq9UGmiH1pY74jhKxM40z2nR6WGU3Ykv?usp=sharing)
 * [Translator Quality Management System (QMS)](https://drive.google.com/file/d/1GfpJWG_TLShshbZRf-cnHCNTrehHS2qA/view?usp=sharing)
 
 
@@ -48,7 +47,6 @@ To declare an issue:
 
 # Source Code
 
-* [Jupyter Notebook Implementation](https://github.com/NCATSTranslator/Explanatory-Agent)
 * [Explanatory Agent](https://github.com/NCATSTranslator/Explanatory-Agent/tree/master/Agent)
 
 # Deployment Pipeline
@@ -70,4 +68,4 @@ Once the above software is installed on your system, perform the following steps
   * Connect to [https://localhost](https://localhost/) and from within the Swagger UI run the example for the query/ endpoint.
   * Once you receive a 200 response from the example query your xARA web service is running and ready to accept queries.
 # External Documentation
- * [Explanatory Agent System Design](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)
+ * [Explanatory Agent Overview](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)  (under construction)
