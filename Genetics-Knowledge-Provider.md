@@ -40,38 +40,37 @@ The Genetics KP provides the following data
 
 ## Translator Reasoner API
 
-https://translator.broadinstitute.org/genetics_provider/trapi/v1.0
+https://translator.broadinstitute.org/genetics_provider/trapi/v1.1
 
 ### Sample query POST input
 
 ```
-{
+  {
     "message": {
-        "query_graph": {
-            "edges": {
-                "e00": {
-                    "subject": "n00",
-                    "object": "n01",
-                    "predicate": "biolink:gene_associated_with_condition"
-                }
-            },
-            "nodes": {
-                "n00": {
-                    "id": "NCBIGene:1803",
-                    "category": "biolink:Gene"
-                },
-                "n01": {
-                    "category": "biolink:Disease"
-                }
-            }
+      "query_graph": {
+        "edges": {
+          "e00": {
+            "subject": "n00",
+            "object": "n01"
+          }
+        },
+        "nodes": {
+          "n00": {
+            "ids": ["ENSEMBL:ENSG00000133401"],
+            "categories": ["biolink:Gene"]
+          },
+          "n01": {
+            "categories": ["biolink:Disease"]
+          }
         }
+      }
     }
-}
+  }
 ```
 
 # Knowledge Sources
 
-Aggregated pValue calculations based on a combination of the 
+Aggregated pValue calculations are based on a combination of the 
 [datasets listed](https://hugeamp.org:8000/datasets.html)
 
 # Source Code
