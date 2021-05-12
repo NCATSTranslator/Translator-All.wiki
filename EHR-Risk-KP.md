@@ -9,8 +9,6 @@ Our KP can be used in a variety of interesting ways, but we suggest the followin
 
 * Hypothesis Generation for Drug Repurposing--The greatest strength of our KP is as a hypothesis generator, especially as a first step in moving from clinical to biological reasoning. While our KP does not directly have biological information present, other KPs within Translator include predicates which relate genes, proteins and the like to certain drugs or diseases. Our clinical risk KP can be, for example, queried using a 1-hop query to identify which drugs or disease may decrease risk for another disease or queried using a multi hop query to see if there are biological entities which are related to those drugs or disease. 
 
-Example Query: [paste JSON or link to ARAX??]
-
 * Interpretation of Lab Results--The inclusion of labs in model B allows the user to search for possible causes of bizarre lab results. If you get back a surprising lab result, one can construct a 1-hop query on our KP to see which diseases/medications have that particular lab result as a risk factor. If the patient is on a medication or has a disease returned by the query, it can offer a possible explanation for the result. If not, one can then use the query results to further investigate the cause of the result, either within Translator or some other external source. **NOTE: We do not recommend using our KP directly for clinical diagnosis. Only as a resource into possible avenues through which a clinician can further investigate. For more info, see the "Building the KP section below.**
 
 * Identification of Potential Unique Comorbidities-- The disease-to-disease predicates allow one to identify common and not-so-common comorbidities. However, this too must be interpreted with caution. One drawback to the Logistic Regression models (see below) is that it can lead to large weights for uncommon disease combinations. This is due, largely, to the scarcity of data points with unique comorbidity combinations. For instance, in an internal test performed by our group, we found that a disease affecting an organ present in males was returned as a high risk factor for a disease affecting an organ present in females. This is clearly a very interesting combination of comorbidities, since these organs are very rarely simultaneously present in a single individual. However, there have been a few documented cases of patients who exhibit both. The large weight given to the male-associated feature was due to a large imbalance between patients who exhibited both the feature and the female-associated outcome, and those who only had the former. Identification of such unique or contradictory results such as this can identify unique comorbidites which may have some very interesting underlying mechanisms worthy of further investigation. 
@@ -65,8 +63,6 @@ The newest version of our KG is constructed in a simpler way than v1.0. We chose
 ### Knowledge Sources Accessed 
 * Providence Health Service EHRs
 
-### Source Code 
-* Ryan?? Can we include or no?
 
 
 
