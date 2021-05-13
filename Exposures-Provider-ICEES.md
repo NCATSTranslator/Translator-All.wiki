@@ -37,7 +37,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 *TRAPI 1.1 API endpoints:*
 
-[to be added]
+* [ICEES+ asthma API](https://icees.renci.org:16339/apidocs)
 
 *SmartAPI TRAPI 1.0 registrations:*
 
@@ -49,7 +49,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 *SmartAPI TRAPI 1.1 registrations:*
 
-[to be added]
+* [ICEES+ SmartAPI - asthma](https://smart-api.info/registry?q=0864c0912390d0876c3c34a00acb5c3b)
 
 *User Interfaces:*
 
