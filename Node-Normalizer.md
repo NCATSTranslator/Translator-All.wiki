@@ -20,12 +20,11 @@ can be easily incorporated.
 
 ## Basic Usage
 
-The Node Normalizer contains both TRAPI and non-TRAPI interfaces.   The simplest usage is to send a curie (or a list of curies to the `/get_normalized_nodes` endpoint.  There are both GET and POST versions of this function.
+The Node Normalizer contains both TRAPI and non-TRAPI interfaces.   The simplest usage is to send a curie (or a list of curies to the `/get_normalized_nodes` endpoint.  There are both GET and POST versions of this function (Note the use of the version number in the path.
+This version will change over time. The current version, as of May 2021, is **1.1**).
 
 CURL Example:
 ```
-# Note the use of the version number in the path... 
-# This will change over time (current version as of May 2021 is **1.1**)
 curl -X 'GET' \
   'https://nodenormalization-sri.renci.org/1.1/get_normalized_nodes?curie=MESH%3AD014867' \                    
   -H 'accept: application/json'
