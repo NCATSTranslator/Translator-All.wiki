@@ -24,8 +24,10 @@ The Node Normalizer contains both TRAPI and non-TRAPI interfaces.   The simplest
 
 CURL Example:
 ```
+# Note the use of the version number in the path... 
+# This will change over time (current version as of May 2021 is **1.1**)
 curl -X 'GET' \
-  'https://nodenormalization-sri.renci.org/get_normalized_nodes?curie=MESH%3AD014867' \                    
+  'https://nodenormalization-sri.renci.org/1.1/get_normalized_nodes?curie=MESH%3AD014867' \                    
   -H 'accept: application/json'
 ```
 
@@ -60,7 +62,7 @@ The endpoint above can be used to send individual identifiers to be normalized. 
 
 ```
 curl -X 'POST' \
-  'https://nodenormalization-sri.renci.org/response' \
+  'https://nodenormalization-sri.renci.org/1.1/response' \
   -H 'accept: application/json' \
   -H 'Content-Type: application/json' \
   -d '{"message": {
@@ -278,7 +280,7 @@ For reporting or reviewing issues related to Node Normalization, visit the [Gith
 
 # Links
 
-* **Live Interface** https://nodenormalization-sri.renci.org/docs
+* **Live Interface** https://nodenormalization-sri.renci.org/1.1/docs
 * **Github Repository** https://github.com/TranslatorSRI/NodeNormalization
 * **SmartAPI Registry** http://smart-api.info/registry?q=95b84739a360f89aff4ea1364c2ac242
 
