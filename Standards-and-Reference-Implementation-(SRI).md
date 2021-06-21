@@ -22,7 +22,7 @@ See [KGE Archive Summary Page](https://github.com/NCATSTranslator/Translator-All
 (https://github.com/TranslatorIIPrototypes/NodeNormalization)
 
 * [Node Normalizer wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Node-Normalizer)
-* Open API: https://nodenormalization-sri.renci.org/apidocs/ 
+* Open API: https://nodenormalization-sri.renci.org/1.1/docs
 * [NodeNormalization Jupyter Notebook](https://github.com/TranslatorIIPrototypes/NodeNormalization/blob/master/documentation/NodeNormalization.ipynb) for documentation
 
 ### EdgeNormalization Service
