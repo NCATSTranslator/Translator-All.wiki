@@ -17,19 +17,19 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 
 *Core Scientific and Technical Team Members*
 * Jim Balhoff - CAM/AOP technical lead; contact with questions
-* James Champion
-* Steven Cox
-* Stephen Edwards
+* James Champion - ICEES
+* Steven Cox - ICEES
+* Stephen Edwards - CAM/AOP
 * Kara Fecho - ICEES translational science lead; contact with questions
-* Emily Pfaff
-* Shruti Raj
-* Jason Reilly
-* Meghamala Sinha
-* Priya Sharma
-* Shalki Shrivastava
-* Lisa Stillwell
-* Patrick Wang
-* Max Wang
+* Emily Pfaff - ICEES
+* Shruti Raj - CAM/AOP
+* Jason Reilly - CAM/AOP
+* Meghamala Sinha - ICEES
+* Priya Sharma - ICEES
+* Shalki Shrivastava - CAM/AOP
+* Lisa Stillwell - ICEES
+* Patrick Wang - ICEES
+* Max Wang - ICEES
 * Hao Xu - ICEES technical lead; contact with questions
 
 *Subject Matter Experts*
