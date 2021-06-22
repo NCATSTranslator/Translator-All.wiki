@@ -47,8 +47,8 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 
 *Project Managers*
 
+* Vicki Gardner
 * Marian Mersmann
-* Jeremy Zollars
 
 **Team Tools** 
 * ICEES+KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES
