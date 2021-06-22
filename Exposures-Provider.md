@@ -34,11 +34,9 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 
 *Subject Matter Experts*
 
-* Neal Boerkoel
 * David Peden
 * Maureen Hoatlin
 * Michael Knowles
-* Ashley Moller-Harris
 * Shepherd Schurman
 * Paul Watkins
 
