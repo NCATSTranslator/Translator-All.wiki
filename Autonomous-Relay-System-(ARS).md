@@ -84,5 +84,6 @@ https://github.com/NCATSTranslator/Relay
 - Molecular Knowledge Provider
 - CAM Provider
 - Text Mining Provider
+- Clinical Data Knowledge Provider
 
 
