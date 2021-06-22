@@ -79,12 +79,13 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 * UNC Health electronic health record system data
 * NIEHS EPR participant data
 * DILI Network participant data
-* US Environmental Protection Agency airborne pollutant exposures data
-* US Department of Transportation major roadway/highway exposures data
-* US Census Bureau American Community Survey socio-economic exposures data
-* NC Department of Environmental Quality concentrated animal farming operations (CAFO) exposures data
-* NC Department of Environmental Quality landfill exposures data
-* National Center for Education Statistics public school exposures data [not yet integrated]
+* [US Environmental Protection Agency airborne pollutant exposures data](https://www.epa.gov/hesc/rsig-related-downloadable-data-files)
+* [US Department of Transportation, Federal Highway Administration, Highway Performance Monitoring System major roadway/highway exposures data](http://www.fhwa.dot.gov/policyinformation/travel_monitoring/pubs/aadt/)
+* [US Census Bureau TIGER/line Shapefiles](http://www.census.gov/geo/maps-data/data/tiger-line.html)
+* [US Census Bureau American Community Survey socio-economic exposures data](https://www.census.gov/programs-surveys/acs/data.html)
+* [NC Department of Environmental Quality concentrated animal farming operations (CAFO) exposures data](https://deq.nc.gov/cafo-map)
+* [NC Department of Environmental Quality landfill exposures data](https://www.nconemap.gov/datasets/ncdenr::active-permitted-landfills/about)
+* [National Center for Education Statistics public school exposures data](https://nces.ed.gov/datatools/) [not yet integrated]
 
 ## Source Code
 
