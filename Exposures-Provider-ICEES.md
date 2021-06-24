@@ -28,7 +28,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 *TRAPI 1.0 API endpoints:*
 
-* [ICEES+ asthma API](https://icees.renci.org:16339/apidocs)
+* [ICEES+ Asthma API](https://icees.renci.org:16339/apidocs)
 * [ICEES+ DILI API](https://icees.renci.org:16341/apidocs#)
 * [ICEES+ UNC SMC API](https://icees.renci.org:16335/apidocs) *dummy data for developing SMC algorithm (port not active)*
 * [ICEES+ NIEHS SMC API](https://icees.renci.org:16336/apidocs) *dummy data for developing SMC algorithm (port not active)*
