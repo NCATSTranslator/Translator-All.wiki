@@ -8,6 +8,6 @@ A key component of this goal is projected to be an implementation of a [Translat
 
 The implementation of the Archive is detailed in the [Knowledge Graph Exchange Archive Github Repository](https://github.com/NCATSTranslator/Knowledge_Graph_Exchange_Registry).
 
-An NCATS Translator-hosted production instance  of the Archive is now hosted at **https://archive.translator.ncats.io**. 
+As of July 2021, a NCATS Translator-hosted production instance of the Archive is now hosted at **https://archive.translator.ncats.io**. 
 
 Access to the archive requires a user account, which can be created via the login page on the site.
