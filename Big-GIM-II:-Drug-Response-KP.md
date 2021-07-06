@@ -3,7 +3,7 @@
 ## KP Tool Template
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**XXX Provider Tool Description** - (include a few sentences describing your tool, a high level explanation what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below.
+**Multiomic Provider Tool Description** - (include a few sentences describing your tool, a high level explanation what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below.
 
 BigGIM II is KP created/supported/maintained by a Multiomic Provider. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki/KP-Template) to view the Multiomic Provider page.
 
