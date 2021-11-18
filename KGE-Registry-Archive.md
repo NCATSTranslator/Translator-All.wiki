@@ -10,4 +10,4 @@ The implementation of the Archive is detailed in the [Knowledge Graph Exchange A
 
 As of July 2021, a NCATS Translator-hosted production instance of the Archive is now hosted at **https://archive.translator.ncats.io**. 
 
-Access to the archive requires a user account, which can be created via the login page on the site.
+Access to the archive requires a user account, which which must be created upon request by NCATS or the site administrator.
