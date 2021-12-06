@@ -32,17 +32,24 @@ To interact with the web service, you may send queries directly or via the Smart
 * Clinical Data Knowledge Provider
   * [Clinical Open Health Data](https://smart-api.info/ui/51c178099fa2dc99b5d8fff8bf9f1a0d)
   * [OpenPredict API](https://smart-api.info/ui/e9f69b81e755e163fdf6c41a2b5e07c0)
-* Multiomics Knowledge Provider
-  * [Big GIM I](https://api.bte.ncats.io/v1/smartapi/520851943d84a639c23b0a2116e6e83c/query)
-  * [Big GIM II: Drug Response Knowledge Provider](https://api.bte.ncats.io/v1/smartapi/adf20dd6ff23dfe18e8e012bde686e31/query)
-  * [Big GIM II: TCGA Mutation Knowledge Provider](https://api.bte.ncats.io/v1/smartapi/5219cefb9d2b8d5df08c3a956fdd20f3/query)
-  * [Clinical EHR Risk Knowledge Provider](https://api.bte.ncats.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query)
-  * [Wellness Knowledge Provider](https://api.bte.ncats.io/v1/smartapi/02af7d098ab304e80d6f4806c3527027/query)
+* [Multiomics Knowledge Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider)
+  * [Big GIM I](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-I)
+  * [Big GIM II: Drug Response Knowledge Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP)
+  * [Big GIM II: TCGA Mutation Knowledge Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Tumor-gene-mutation-KP)
+  * [Clinical EHR Risk Knowledge Provider](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
+  * [Wellness Knowledge Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP)
 * [Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
 * Service Provider
   * [MyGene.info](https://github.com/biothings/mygene.info)
   * [MyVariant.info](https://github.com/biothings/myvariant.info)
   * [MyDisease.info](https://github.com/biothings/mydisease.info)
+* [Exposures Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)
+  * [ICEES+KP](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES)
+  * [CAM KP](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP)
+* [Text Mining Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider)
+* [SPOKE KP](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)
+* [RTX-KG2](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)
+
 # Issue Support
 To declare an issue:
   * Browse to: https://github.com/NCATSTranslator/Explanatory-Agent/issues
