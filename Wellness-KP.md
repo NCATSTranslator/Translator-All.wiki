@@ -11,7 +11,7 @@ Wellness is a KP created and maintained by the [Multiomics Provider](https://git
 #### Bonferroni_pval: The adjusted p-value representing confidence in the strength of the relationship
 
 
-####The graph currently uses the biolink:correlated_with and biolink:related_to as predicates. Node categories include biolink:ClinicalFinding, biolink:Protein, biolink:SmallMolecule and biolink:MolecularActivity. 
+#### The graph currently uses the biolink:correlated_with and biolink:related_to as predicates. Node categories include biolink:ClinicalFinding, biolink:Protein, biolink:SmallMolecule and biolink:MolecularActivity. 
 
 
 * _Modes of Access - Reasoner API v.#.#.#, SmartAPI registry,  KGX - formatted Knowledge Graph_
