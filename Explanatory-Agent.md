@@ -79,4 +79,5 @@ Once the above software is installed on your system, perform the following steps
   * Connect to [https://localhost](https://localhost/) and from within the Swagger UI run the example for the query/ endpoint.
   * Once you receive a 200 response from the example query your xARA web service is running and ready to accept queries.
 # External Documentation
- * [Explanatory Agent Overview](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)  (under construction)
+ * [Explanatory Agent Overview](https://github.com/NCATSTranslator/Explanatory-Agent/blob/master/Explanatory%20Agent%20System%20Design.pdf)  
+ * Explanation Container in Case-Based Biomedical Question-Answering
