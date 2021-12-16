@@ -11,7 +11,6 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
   * Asthma and related common respiratory disorders
   * Primary ciliary dyskinesia and related rare respiratory disorders
   * Drug-induced liver injury
-  * Rare disease phenotypes
   * Coronavirus infection
 
 # Technical User Guide
@@ -26,33 +25,31 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 ## Modes of Access
 
+*TRAPI 1.2 API endpoints:*
+
+* [ICEES+ Asthma API - development](https://icees.renci.org:16339/apidocs)
+* [ICEES+ Asthma API - production](https://icees.renci.org:16342/apidocs)
+* [ICEES+ DILI API - development](https://icees.renci.org:16341/apidocs#)
+* [ICEES+ DILI API - production](https://icees.renci.org:16343/apidocs)
+
 *TRAPI 1.0 API endpoints:*
 
-* [ICEES+ Asthma API](https://icees.renci.org:16339/apidocs)
-* [ICEES+ DILI API](https://icees.renci.org:16341/apidocs#)
 * [ICEES+ UNC SMC API](https://icees.renci.org:16335/apidocs) *dummy data for developing SMC algorithm (port not active)*
 * [ICEES+ NIEHS SMC API](https://icees.renci.org:16336/apidocs) *dummy data for developing SMC algorithm (port not active)*
-* [ICEES+ Duke SMC API](https://icees.renci.org:16337/apidocs) *dummy data for developing SMC algorithm (port not active*
+* [ICEES+ Duke SMC API](https://icees.renci.org:16337/apidocs) *dummy data for developing SMC algorithm (port not active)*
 
-*TRAPI 1.1 API endpoints:*
+*SmartAPI TRAPI 1.2 registrations:*
 
-* [ICEES+ asthma API](https://icees.renci.org:16339/apidocs)
+* [ICEES+ SmartAPI - asthma development](https://smart-api.info/registry?q=ICEES%20asthma&tags=translator)
+* [ICEES+ SmartAPI - asthma production](https://smart-api.info/registry?q=ICEES%20asthma%20-%20production&tags=translator)
+* [ICEES+ SmartAPI - DILI development](https://icees-dili.smart-api.info/ui/9dd890397a7b8d98fbe247d56cac2b8f)
+* [ICEES+ SmartAPI - DILI production](https://smart-api.info/registry?q=ICEES%20dili%20production&tags=translator)
 
 *SmartAPI TRAPI 1.0 registrations:*
 
-* [ICEES+ SmartAPI - asthma](http://smart-api.info/registry?q=icees&tags=translator)
-* [ICEES+ SmartAPI - DILI](https://icees-dili.smart-api.info/ui/9dd890397a7b8d98fbe247d56cac2b8f)
 * [Airborne Pollutant Exposures SmartAPI](http://smart-api.info/registry?q=airborne&tags=translator)
 * [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
 * [Socio-environmental Exposures SmartAPI](http://smart-api.info/registry?q=socio&tags=translator)
-
-*SmartAPI TRAPI 1.1 registrations:*
-
-* [ICEES+ SmartAPI - asthma](https://smart-api.info/registry?q=0864c0912390d0876c3c34a00acb5c3b)
-
-*User Interfaces:*
-
-* [ICEES+ UI - asthma](http://robokop.renci.org:11633/) 
 
 ## Issues should be posted in the [ICEES API GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues)
 
@@ -88,8 +85,7 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 ## Source Code
 
-* [![ICEES+ KP Exposure Provider](https://img.shields.io/github/stars/NCATS-Tangerine/icees-api?label=icees-api&style=social)](https://github.com/NCATS-Tangerine/icees-api)
-* [ICEES+ API+]( )
+* [ICEES+ API](https://github.com/NCATS-Tangerine/icees-api)
 * [ICEES+ API configuration files](https://github.com/NCATS-Tangerine/icees-api-config)
 * [CAMP FHIR](https://github.com/NCTraCSIDSci/camp-fhir)
 * [FHIR-PIT](https://github.com/NCATS-Tangerine/FHIR-PIT)
