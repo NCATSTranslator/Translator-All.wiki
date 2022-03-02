@@ -1,17 +1,17 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# Causal Activity Model (CAM)-Knowledge Provider (KP)
+# Causal Activity Model (CAM)- Adverse Outcome Pathway (AOP) Knowledge Provider (KP)
 
-## CAM-KP Overview
+## CAM/AOP KP Overview
 
 * Causal Activity Models: curated by the Gene Ontology Consortium and also translated from the Reactome database
 * Mainly represent the activity of gene products within cellular processes and pathways
 
-## CAM-KP
+## CAM/AOP KP
 
 **Description-** CAMs (Causal Activity Models) are small knowledge graphs built using the [Web Ontology Language (OWL)](https://www.w3.org/OWL/). The CAM database combines many CAM graphs along with a large merged bio-ontology containing the full vocabulary of concepts referenced within the individual CAMs. Each CAM describes an instantiation of some of those concepts in a particular context, modeling the interactions between those instances as an interlinked representation of a complex biological or environmental process.
 
-The CAM KP is a product of the [Exposures Provider team](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider).
+The CAM/AOP KP is a product of the [Exposures Provider team](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider).
 
 Click [here](https://github.com/NCATS-Tangerine/cam-kp-api) to view the CAM-KP GitHub repo.
 
