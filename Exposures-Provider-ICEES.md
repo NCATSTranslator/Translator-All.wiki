@@ -25,27 +25,31 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
 
 ## Modes of Access
 
-*TRAPI 1.2 API endpoints:*
+*TRAPI 1.2.0 API endpoints:*
 
-* [ICEES+ Asthma API - development](https://icees.renci.org:16339/apidocs)
-* [ICEES+ Asthma API - production](https://icees.renci.org:16342/apidocs)
-* [ICEES+ DILI API - development](https://icees.renci.org:16341/apidocs#)
-* [ICEES+ DILI API - production](https://icees.renci.org:16343/apidocs)
+* [ICEES+ Asthma API - development](https://icees-asthma-dev.apps.renci.org/apidocs)
+* [ICEES+ Asthma API - production](https://icees-asthma.renci.org/apidocs)
+* [ICEES+ DILI API - development](https://icees-dili-dev.apps.renci.org/apidocs)
+* [ICEES+ DILI API - production](https://icees-dili.renci.org/apidocs)
+* [ICEES+ PCD API - development](https://icees-pcd-dev.apps.renci.org/apidocs)
+* [ICEES+ PCD API - production](https://icees-pcd.renci.org/apidocs )
 
-*TRAPI 1.0 API endpoints:*
+*TRAPI 1.0.0 API endpoints:*
 
 * [ICEES+ UNC SMC API](https://icees.renci.org:16335/apidocs) *dummy data for developing SMC algorithm (port not active)*
 * [ICEES+ NIEHS SMC API](https://icees.renci.org:16336/apidocs) *dummy data for developing SMC algorithm (port not active)*
 * [ICEES+ Duke SMC API](https://icees.renci.org:16337/apidocs) *dummy data for developing SMC algorithm (port not active)*
 
-*SmartAPI TRAPI 1.2 registrations:*
+*SmartAPI TRAPI 1.2.0 registrations:*
 
-* [ICEES+ SmartAPI - asthma development](https://smart-api.info/registry?q=ICEES%20asthma&tags=translator)
-* [ICEES+ SmartAPI - asthma production](https://smart-api.info/registry?q=ICEES%20asthma%20-%20production&tags=translator)
-* [ICEES+ SmartAPI - DILI development](https://icees-dili.smart-api.info/ui/9dd890397a7b8d98fbe247d56cac2b8f)
-* [ICEES+ SmartAPI - DILI production](https://smart-api.info/registry?q=ICEES%20dili%20production&tags=translator)
+* [ICEES+ SmartAPI - asthma development](https://smart-api.info/registry?q=75217ab1d84ecc501a8b7f6c96506ec0)
+* [ICEES+ SmartAPI - asthma production](https://smart-api.info/registry?q=bb806f5c81e86fe12660fa307d4b0a97)
+* [ICEES+ SmartAPI - DILI development](https://smart-api.info/registry?q=885dca2e86911d6dc07d749078a77a83)
+* [ICEES+ SmartAPI - DILI production](https://smart-api.info/registry?q=749c8f527fa07964de692e0969b71a4e)
+* [ICEES+ SmartAPI - PCD development](https://smart-api.info/registry?q=229d89b6896b5c272e22d735eebe7e24)
+* [ICEES+ SmartAPI - PCD production](https://smart-api.info/registry?q=4153c947a32e2e2a55a320d0bee22077)
 
-*SmartAPI TRAPI 1.0 registrations:*
+*SmartAPI TRAPI 1.0.0 registrations:*
 
 * [Airborne Pollutant Exposures SmartAPI](http://smart-api.info/registry?q=airborne&tags=translator)
 * [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
@@ -59,16 +63,19 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
   * biolink:Disease
   * biolink:PhenotypicFeature
   * biolink:DiseaseOrPhenotypicFeature
-  * biolink:ChemicalSubstance
+  * biolink:ChemicalEntity
   * biolink:ChemicalExposure
   * biolink:Drug
+  * biolink:SmallMolecule
   * biolink:ActivityAndBehavior
   * biolink:Environment
   * biolink:EnvironmentalExposure
   * biolink:SequenceVariant
+  * biolink:ClinicalIntervention
 
 * Biolink predicate options:
   * biolink:correlated_with
+  * biolink:has_real_world_evidence_of_association_with
 
 ## Knowledge Sources Accessed
 
