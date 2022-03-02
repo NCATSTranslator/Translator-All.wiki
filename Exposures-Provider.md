@@ -21,35 +21,32 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 * Steven Cox - ICEES
 * Stephen Edwards - CAM/AOP
 * Kara Fecho - ICEES translational science lead; contact with questions
+* Meisha Mandal - CAM/AOP
+* Kenny Morton - ICEES technical co-lead
 * Emily Pfaff - ICEES
-* Shruti Raj - CAM/AOP
 * Jason Reilly - CAM/AOP
-* Meghamala Sinha - ICEES
-* Priya Sharma - ICEES
 * Shalki Shrivastava - CAM/AOP
-* Lisa Stillwell - ICEES
-* Patrick Wang - ICEES
-* Max Wang - ICEES
-* Hao Xu - ICEES technical lead; contact with questions
+* Guarav Vaidya - CAM/AOP
+* Max Wang - ICEES technical co-lead
+* Hong Yi - ICEES technical co-lead; contact with questions
 
 *Subject Matter Experts*
 
 * David Peden
-* Maureen Hoatlin
 * Michael Knowles
+* Margaret Leigh
 * Shepherd Schurman
 * Paul Watkins
 
 *Consultants*
 
-* Becky Boyles
 * Perry Haaland
 
 *Project Managers*
 
-* Vicki Gardner
+* Rich Kanwar
 * Marian Mersmann
 
 **Team Tools** 
-* ICEES+KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES
-* CAM KP - https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP
+* ICEES+ KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES
+* CAM/AOP KP - https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP
