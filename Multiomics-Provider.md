@@ -14,6 +14,8 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * Wellness KP: Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
+* Clinical Trials KP: ClinicalTrials.gov: diseases, interventions, including drugs.
+
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
 ## Team Contacts:
