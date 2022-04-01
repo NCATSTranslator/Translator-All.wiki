@@ -4,7 +4,7 @@
 
 The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs from public datasets, ISB-internal multiple omics datasets, and clinical information from cancer, wellness and EHR datasets. We focus on gene interactions in different tissues or diseases, extend gene-gene interaction to gene-drug association as well as gene-disease associations, and derive correlations and disease risk associations from wellness data and electronic health records.
 
-# Knowledge Providers
+# Knowledge Providers, exposed through Service Provider
 
 * Clinical EHR Risk KP: Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
 
