@@ -25,7 +25,7 @@ Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.0/ui/
 
 ## Supporting Bespoke APIs
 
-* [ARAX API](https://arax.ncats.io/api/arax/v1.0/ui/)
+* [ARAX API](https://arax.ncats.io/api/arax/v1.2/ui/)
 * [ARAX GUI](https://arax.ncats.io/)
 
 # Knowledge Providers Accessed
