@@ -45,7 +45,7 @@ Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.0/ui/
 
 * [![RTX](https://img.shields.io/github/stars/RTXteam/RTX?label=RTX&style=social)](https://github.com/RTXteam/RTX)
 * [ARAX](https://github.com/RTXteam/RTX/tree/master/code/ARAX)
-* [KG2](https://github.com/RTXteam/RTX/#rtx-kg2)
+* [KG2](https://github.com/RTXteam/RTX-KG2)
 
 # External Documentation
 
