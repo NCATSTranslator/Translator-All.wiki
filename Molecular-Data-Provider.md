@@ -37,6 +37,9 @@ https://translator.broadinstitute.org/molepro/trapi/v1.0/ui/
 * _DrugCentral_	http://drugcentral.org/privacy	
 * _CMAP_	https://clue.io/	
 * _CTRP_	http://portals.broadinstitute.org/ctrp/	
+* _CTD_         http://ctdbase.org/
+* _ProbeMiner_  https://probeminer.icr.ac.uk/#/
+* _BiGG Models_ http://bigg.ucsd.edu/
 * _DepMap_	https://depmap.org/portal/	
 * _BigGIM_	http://biggim.ncats.io/api/	
 * _MSigDB_	https://www.gsea-msigdb.org/gsea/msigdb/index.jsp	
