@@ -1,2 +1,2 @@
-BigGIM-DrugResponse KP is provided by the Multiomic KP team. <\t>
+BigGIM-DrugResponse KP is provided by the Multiomic KP team. <br />
 Description coming soon...
