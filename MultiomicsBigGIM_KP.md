@@ -1,2 +1,2 @@
-BigGIM-DrugResponse KP is provided by the Multiomic KP team. Contact info: gqin@isbscience.org
+BigGIM-DrugResponse KP is provided by the Multiomic KP team. \t
 Description coming soon...
