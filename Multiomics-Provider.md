@@ -29,7 +29,7 @@ Overall: Gustavo Glusman (Gustavo@isbscience.org), EHR Risk KP, Jennifer Hadlock
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
 
 ## Big GIM (Gene Interaction Miner)
-All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mutation KP" will be combined to a single endpoint, same as the Big GIM II: Drug Response KP. <\br>
+All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mutation KP" will be combined to a single endpoint, same as the Big GIM II: Drug Response KP. </br>
 * [Big GIM I](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-I)
   * Smart API: https://biothings.ncats.io/biggim
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/520851943d84a639c23b0a2116e6e83c/query
