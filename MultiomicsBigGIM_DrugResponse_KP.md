@@ -1,7 +1,5 @@
-BigGIM-DrugResponse KP is provided by the Multiomic KP team. <br/>
-
 ### Summary
-BigGIM-DrugResponse KP includes both empirical findings from datasets with large datasets, as well as aggregated public knowledge resources or literatures. It expands the previous BigGIM from only gene_gene_interactions to more biological concepts, such as disease, drugs, and tissue types, etc.<br />
+BigGIM-DrugResponse KP is provided by the Multiomic KP team. BigGIM-DrugResponse KP includes both empirical findings from datasets with large datasets, as well as aggregated public knowledge resources or literatures. It expands the previous BigGIM from only gene_gene_interactions to more biological concepts, such as disease, drugs, and tissue types, etc.<br />
 
 The categories of nodes include: Genes, Drugs (SmallMolecules), Diseases; and the categories of edges (predicates) include Gene ~ gene_associated_with_condition ~ Disease,  Gene (aspect qualifier: Genetic variants) ~ associated_with_sensitivity_to ~ SmallMolecule (aspect qualifier: IC50) etc.<br />
  
