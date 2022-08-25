@@ -8,7 +8,7 @@ Part 1: We used TCGA data to quantify the gene mutation frequency at the patient
 
 ### API development
 knowledge graph standardization and transformation <br />
-[Parser updated in Aug 2022](https://github.com/gloriachin/BigGIM_Parser)
+[Parser updated in Aug 2022](https://github.com/gloriachin/BigGIM_Parser)<br />
 [Parser updated in Apr 2022](https://github.com/multiomicsKP/drug_response_kp)
 
 
