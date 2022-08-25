@@ -7,8 +7,9 @@ The categories of nodes include: Genes, Drugs (SmallMolecules), Diseases; and th
 Part 1: We used TCGA data to quantify the gene mutation frequency at the patient level. Genes with mutation frequency greater than 5% and has mutated samples greater than 5 samples were selected. To further narrow down the genes, we further filtered the gene list according to the identification of cancer driver genes as published in PMID:29625053. Only driver genes were exposed to the MultiomicsBigGIM_DrugResponse_KP as of the version updated in Sep 2022. 
 
 ### API development
-knowledge graph standardization and transformation
+knowledge graph standardization and transformation <br />
 [Parser updated in Aug 2022](https://github.com/gloriachin/BigGIM_Parser)
+[Parser updated in Apr 2022](https://github.com/multiomicsKP/drug_response_kp)
 
 
 
