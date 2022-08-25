@@ -12,14 +12,8 @@ BigGIM-DrugResponse KP is provided by the Multiomic KP team. BigGIM-DrugResponse
 
 The categories of nodes include: Genes, Drugs (SmallMolecules), Diseases; and the categories of edges (predicates) include Gene ~ gene_associated_with_condition ~ Disease,  Gene (aspect qualifier: Genetic variants) ~ associated_with_sensitivity_to ~ SmallMolecule (aspect qualifier: IC50) etc.<br />
  
-### gene_associated_with_condition_Disease
-Part 1: We used TCGA data to quantify the gene mutation frequency at the patient level. Genes with mutation frequency greater than 5% and has mutated samples greater than 5 samples were selected. To further narrow down the genes, we further filtered the gene list according to the identification of cancer driver genes as published in PMID:29625053. Only driver genes were exposed to the MultiomicsBigGIM_DrugResponse_KP as of the version updated in Sep 2022. 
 
-### API development
-knowledge graph standardization and transformation <br />
-[Parser updated in Aug 2022](https://github.com/gloriachin/BigGIM_Parser)<br />
-[Parser updated in Apr 2022](https://github.com/multiomicsKP/drug_response_kp)
-The BigGIM II KGs includes the following components:
+### The BigGIM II KGs includes the following components:
 
 * BigGIM II - Drug response (mutation-based):
 To understand how different gene mutations are associated with different drug responses, we extracted BigGIM II- Drug response KG (mutation based). Whole Exon Sequencing data (gene mutation data) and drug screening data from GDSC study (Iorio et al., 2016, Cell 166, 740–754. PMID:27397505) were used for knowledge graph constraction.  Resource data were downloaded from https://www.cancerrxgene.org/gdsc1000/GDSC1000_WebResources/Home.html. Based on the mutation status of each gene, cell lines in each tumor type were grouped into either the wild-type group or the mutated group. The significance of the difference in the drug response IC50 values between the two groups was tested using Student T-test. The effect size was measured using the following equation:<br/>
@@ -40,8 +34,9 @@ Update from the tumor-based co-expression: With the updated datasets from TCGA p
 It describes which genes are highly frequently mutated in different tumor types using the gene mutation data from TCGA-pancancer. We used TCGA data to quantify the gene mutation frequency at the patient level. Genes with mutation frequency greater than 5% and has mutated samples greater than 5 samples were selected. To further narrow down the genes, we further filtered the gene list according to the identification of cancer driver genes as published in PMID:29625053. Only driver genes were exposed to the MultiomicsBigGIM_DrugResponse_KP as of the version updated in Sep 2022.
 
 **Source Code** - (include links to your source code). See example below
-* _Jupyter notebook_
-* _Code file_
+knowledge graph standardization and transformation <br />
+[Parser updated in Aug 2022](https://github.com/gloriachin/BigGIM_Parser)<br />
+[Parser updated in Apr 2022](https://github.com/multiomicsKP/drug_response_kp)
 
 **External Documentation** (List of urls for documentation sites). See example below. 
 * 
