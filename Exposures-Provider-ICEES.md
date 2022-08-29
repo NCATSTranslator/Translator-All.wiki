@@ -13,6 +13,10 @@ ICEES+ provides a regulatory-compliant, open framework and approach for exposing
   * Drug-induced liver injury
   * Coronavirus infection
 
+# Terms and Conditions of Use
+
+* [ICEES terms and conditions of use]()
+
 # Technical User Guide
 
 * [ICEES+ Jupyter notebook with example asthma KG query and output](https://colab.research.google.com/drive/1ShaVyV3fAgLwCki3Zgjl9ewAOUEloFhm?usp=sharing)
