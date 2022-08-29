@@ -6,7 +6,7 @@
 
 ICEES provides a regulatory-compliant, open framework and approach for exposing and exploring sensitive patient data (e.g., electronic health records, survey data) that have been integrated with a variety of public environmental exposures data (e.g., airborne pollutants, major roadways/highways, landfills, concentrated animal farming operations, socio-environmental indicators). The design of ICEES is use-case driven, which means that different ICEES endpoints provision data on different cohorts and data elements, albeit with overlap in certain cases.
 
-ICEES is accessible through two general services: (1) **ICEES+** is fully featured and supports functionalities such as dynamic cohort creation and exploratory bivariate and multivariate analysis; and (2) **ICEES KG** is static and supports knowledge graph queries over a pre-computed correlational matrix. Both ICEES+ and ICEES KG support multiple use cases.
+ICEES is accessible through two general services: (1) **ICEES+** is fully featured and supports functionalities such as dynamic cohort creation and exploratory bivariate and multivariate analysis; and (2) **ICEES KG** is static and supports knowledge graph queries over a pre-computed correlational matrix. Both ICEES+ and ICEES KG support multiple use cases. Only ICEES KG can be deployed within the NCATS ITRB cloud environment, due to regulatory and institutional constraints on ICEES+.
 
 ## Use Cases
 
@@ -100,7 +100,6 @@ ICEES is accessible through two general services: (1) **ICEES+** is fully featur
   * biolink:ClinicalIntervention
 
 * Biolink predicate options:
-  * biolink:correlated_with
   * biolink:has_real_world_evidence_of_association_with
 
 # External Documentation
