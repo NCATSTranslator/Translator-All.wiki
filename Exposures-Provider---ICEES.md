@@ -81,7 +81,7 @@ ICEES is accessible through two general services: (1) **ICEES+** is fully featur
 * [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
 * [Socio-environmental Exposures SmartAPI](http://smart-api.info/registry?q=socio&tags=translator)
 
-## Issues should be posted in the [ICEES+ API GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues) or the [ICEES KG GitHub repository](https://github.com/ExposuresProvider/icees-kg/issues).
+## Issues should be posted in the [ICEES+ GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues) or the [ICEES KG GitHub repository](https://github.com/ExposuresProvider/icees-kg/issues).
 
 ## ICEES KG Biolink subject-predicate-object associations
 
