@@ -4,7 +4,7 @@
 
 The Translator Integrated Clinical and Environmental Exposures Service (ICEES) is providing you with Data that have been de-identified in accordance with 45 C.F.R. §§ 164.514(a) and (b) of HIPAA and that UNC Health is permitted to provide under 45 C.F.R. § 164.502(d)(2). Recipient agrees to notify UNC Health via the Renaissance Computing Institute at UNC Chapel Hill in the event that Recipient receives any identifiable data in error and to take such measures to return the identifiable data and/or destroy it at the direction of UNC Health.
 
-ICEES is accessible through two general services: (1) ICEES+ is fully featured and supports functionalities such as dynamic cohort creation and exploratory bivariate and multivariate analysis; and (2) ICEES KG is static and supports knowledge graph queries over a pre-computed correlational matrix. Both ICEES+ and ICEES KG support use cases on asthma and related common pulmonary disorders, primary ciliary dyskinesia and related rare pulmonary disorders, coronavirus infection (COVID), and drug-induced liver injury (DILI), with additional use case planned.
+ICEES is accessible through two general services: (1) ICEES+ is fully featured and supports functionalities such as dynamic cohort creation and exploratory bivariate and multivariate analysis; and (2) ICEES KG is static and supports knowledge graph queries over a pre-computed correlational matrix. Both ICEES+ and ICEES KG support use cases on asthma and related common pulmonary disorders, primary ciliary dyskinesia and related rare pulmonary disorders, coronavirus infection (COVID), and drug-induced liver injury (DILI), with additional use cases planned.
 
 ## Restrictions on Recipient’s Use of Data
 
