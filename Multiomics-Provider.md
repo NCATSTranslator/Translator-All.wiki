@@ -14,7 +14,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * Wellness KP: Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
-* Clinical Trials KP: ClinicalTrials.gov: diseases, interventions, including drugs.
+* Clinical Trials KP: ClinicalTrials.gov: presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
 
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
@@ -44,6 +44,11 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
 * [Multiomics Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP)
   * Smart API: https://biothings.ncats.io/multiomics_wellness_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/02af7d098ab304e80d6f4806c3527027/query
+
+## Clinical Trials
+* [Clinical Trials KP](in progress)
+  * Smart API: https://biothings.ncats.io/multiomics_clinicaltrials_kp
+  * TRAPI: in progress
 
 ## Legacy APIs - not for use with TRAPI, but available for other KP teams
 * Big GIM I function interaction data for all pairs of genes.  Data from four different sources: 1) tissue-specific gene expression correlations from healthy tissue samples (GTEx), 2) tissue-specific gene expression correlations from cancer samples (TCGA), 3) tissue-specific probabilities of function interaction (GIANT), and 4) direct interactions (BioGRID).
