@@ -23,28 +23,65 @@ Access the public deployment at https://ars-prod.transltr.io/
 Example query to submit a query to the ARS at https://ars-prod.transltr.io/ars/api/submit:
 
 ```
-curl -X POST "https://ars-prod.transltr.io/ars/api/submit" -H  "accept: application/json" -H  "Content-Type: application/json" -d "{
-  \"message\": {
-    \"query_graph\": {
-      \"edges\": {
-        \"e01\": {
-          \"subject\": \"n0\",
-          \"predicate\": \"biolink:treats\",
-          \"object\": \"n1\"
-        }
-      },
-      \"nodes\": {
-        \"n0\": {
-          \"category\": \"biolink:Drug\",
-          \"id\": \"DRUGBANK:DB00394\"
-        },
-        \"n1\": {
-          \"category\": \"biolink:Disease\"
+curl -H "Content-Type: application/json" --data @D.1-hgd-alkaptonuria.json https://ars-prod.transltr.io/ars/api/submit
+{
+  "model": "tr_ars.message",
+  "pk": "18dda691-eef3-4670-bbf5-a6d5779b50b9",
+  "fields": {
+    "name": "",
+    "code": 202,
+    "status": "Running",
+    "actor": 19,
+    "timestamp": "2022-09-08T16:52:12.461Z",
+    "data": {
+      "message": {
+        "query_graph": {
+          "edges": {
+            "e00": {
+              "subject": "n00",
+              "object": "n01",
+              "predicates": [
+                "biolink:related_to"
+              ]
+            },
+            "e01": {
+              "subject": "n01",
+              "object": "n02",
+              "predicates": [
+                "biolink:related_to"
+              ]
+            }
+          },
+          "nodes": {
+            "n00": {
+              "ids": [
+                "MONDO:0008753"
+              ],
+              "categories": [
+                "biolink:Disease"
+              ]
+            },
+            "n01": {
+              "categories": [
+                "biolink:NamedThing"
+              ]
+            },
+            "n02": {
+              "ids": [
+                "NCBIGene:3081"
+              ],
+              "categories": [
+                "biolink:Gene"
+              ]
+            }
+          }
         }
       }
-    }
+    },
+    "url": null,
+    "ref": null
   }
-}"
+
 ```
 
 The ARS should return your query run ID:
