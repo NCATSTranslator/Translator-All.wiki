@@ -73,6 +73,9 @@ You can also directly access your query result by providing the run ID with the 
 * Documentation pages for the Autonomous Relay System (ARS) can be found here:
 https://github.com/NCATSTranslator/Relay
 * Walk-through to query the ARS and retrieve results using the ARAX web interface: https://docs.google.com/document/d/1_a4gE_lY-2oZTrdFMtaZ_pxqNgd-x_1ZYI7hRGfFjng/edit
+* Documentation on the TRAPI standard for messages:
+https://github.com/NCATSTranslator/ReasonerAPI/tree/master/examples/Message
+
 
 # Translator Components Registered with ARS
 - ARAGORN/STRIDER (Ranking Agent)
@@ -83,7 +86,9 @@ https://github.com/NCATSTranslator/Relay
 - Genetics Knowledge Provider
 - Molecular Knowledge Provider
 - CAM Provider
+- Open Predict Provider
 - Text Mining Provider
+- ICEEs
 - Clinical Data Knowledge Provider
 
 
