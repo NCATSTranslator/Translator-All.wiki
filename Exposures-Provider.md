@@ -47,5 +47,5 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 * Carrie Pasfield
 
 **Team Tools** 
-* ICEES+ KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider---ICEES
-* CAM/AOP KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider---CAM-KP
+* ICEES+ KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES
+* CAM/AOP KP - https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-CAM-KP
