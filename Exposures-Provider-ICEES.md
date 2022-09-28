@@ -30,7 +30,7 @@ ICEES is accessible through two general services: (1) **ICEES+** is fully featur
 
 ## Terms and Conditions of Use
 
-* ICEES+ and ICEES KG terms and conditions of use can be accessed [here](https://github.com/NCATSTranslator/Translator-All/wiki/ICEES--and-ICEES-KG-Terms-and-Conditions-of-Use).
+* ICEES+ and ICEES KG terms and conditions of use can be accessed [here](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES-and-ICEES-KG-Terms-and-Conditions-of-Use).
 
 ## GitHub Repositories and Technical User Guides
 
@@ -110,5 +110,5 @@ ICEES is accessible through two general services: (1) **ICEES+** is fully featur
 
 # CAM/AOP KP
 
-Exposures Provider also supports the CAM (Causal Activity Model)/AOP (Adverse Outcome Pathway) Knowledge Provider (KP). See wiki page [here](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/CAM-KP).
+Exposures Provider also supports the CAM (Causal Activity Model)/AOP (Adverse Outcome Pathway) Knowledge Provider (KP). See wiki page [here](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-CAM-AOP).
 
