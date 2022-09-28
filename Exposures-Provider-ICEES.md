@@ -53,20 +53,26 @@ ICEES is accessible through two general services: (1) **ICEES+** is fully featur
 
 * [ICEES KG](https://automat.transltr.io/#/icees-kg/reasoner_api_1_2_query_post)
 
-*TRAPI 1.2.0 endpoints:*
+*ICEES+ OpenAPI endpoints:*
 
-* [ICEES+ Asthma API - development](https://icees-asthma-dev.apps.renci.org/apidocs)
-* [ICEES+ Asthma API - production](https://icees-asthma.renci.org/apidocs)
-* [ICEES+ DILI API - development](https://icees-dili-dev.apps.renci.org/apidocs)
-* [ICEES+ DILI API - production](https://icees-dili.renci.org/apidocs)
-* [ICEES+ PCD API - development](https://icees-pcd-dev.apps.renci.org/apidocs)
-* [ICEES+ PCD API - production](https://icees-pcd.renci.org/apidocs )
+* [ICEES+ Asthma API - development](https://icees-asthma-dev.apps.renci.org/apidocs) ([PermaLink](https://perma.cc/296U-FU2U))
+* [ICEES+ Asthma API - production](https://icees-asthma.renci.org/apidocs) ([PermaLink](https://perma.cc/7RWE-78JL))
+* [ICEES+ DILI API - development](https://icees-dili-dev.apps.renci.org/apidocs) ([PermaLink](https://perma.cc/W38Y-ETZ6))
+* [ICEES+ DILI API - production](https://icees-dili.renci.org/apidocs) ([PermaLink](https://perma.cc/Q5S4-XW5U))
+* [ICEES+ PCD API - development](https://icees-pcd-dev.apps.renci.org/apidocs) ([PermaLink](https://perma.cc/N3YE-975T))
+* [ICEES+ PCD API - production](https://icees-pcd.renci.org/apidocs) ([PermaLink](https://perma.cc/9MBG-PAY7))
 
-*TRAPI 1.0.0 endpoints:*
+*ICEES+ SMC OpenAPI endpoints:*
 
 * [ICEES+ UNC SMC API](https://icees.renci.org:16335/apidocs) *dummy data for developing SMC algorithm (port not active)*
 * [ICEES+ NIEHS SMC API](https://icees.renci.org:16336/apidocs) *dummy data for developing SMC algorithm (port not active)*
 * [ICEES+ Duke SMC API](https://icees.renci.org:16337/apidocs) *dummy data for developing SMC algorithm (port not active)*
+
+*Environmental Exposures OpenAPIs*
+
+* [Airborne Pollutant Exposures Service](https://github.com/lstillwe/cmaq-exposures-api)
+* [Roadway/Highway Exposures Service](https://github.com/lstillwe/roadway-proximity-api)
+* [Socio-economic Exposures Service](https://github.com/lstillwe/socio-economic-api)
 
 *SmartAPI registrations:*
 
