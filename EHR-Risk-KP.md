@@ -6,7 +6,8 @@ The EHR Clinical Risk KP is created and maintained by the [Multiomics Provider](
 ### The Graph
 
 #### Clinical Risk Predicates
-> associated_with_increased_likelihood_of, associated_with_decreased_likelihood_of
+* associated_with_increased_likelihood_of
+* associated_with_decreased_likelihood_of
 
 This knowledge graph includes results from 297 predictive machine models, with over 800 features each. Features includes age, sex, diseases and medications as nodes, indicated by a binary 1, 0 for whether they are present in a person's medical history or not. The model also include labs, split into lab_high and lab_low to relative to the reference range at time was entered into the EHR, and then map this from lab LOINC codes to HPO phenotypes. We then filter all features (diseases, medications and lab-observed phenotypes) by using a chi-squared feature selector to obtain the most pertinent features, then we use those that subset to train the model. Then end results is over 237,104 edges, representing predictive factors disease and medication use.
 
