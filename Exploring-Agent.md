@@ -10,7 +10,6 @@ Federated querying of BioThings APIs, done in 2 steps:
 * Execute the query path plan to retrieve data from the different APIs.
 
 ## Team Contact:
-* Kevin Xin
 * Chunlei Wu
 * Andrew Su
 
