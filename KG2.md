@@ -23,7 +23,7 @@ cat <<EOF >onehop.json
     "query_graph":{
       "nodes":{
         "n00":{
-          "ids":"CHEMBL.COMPOUND:CHEMBL112",
+          "ids":["CHEMBL.COMPOUND:CHEMBL112"],
           "categories":[
             "biolink:Drug"
           ],
