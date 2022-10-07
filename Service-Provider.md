@@ -7,7 +7,6 @@
 
 **_Team Members_**
 * Chunlei Wu
-* Kevin Xin
 * Andrew Su
 
 **_Team Tools_**
