@@ -46,7 +46,7 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/02af7d098ab304e80d6f4806c3527027/query
 
 ## Clinical Trials
-* [Clinical Trials KP](in progress)
+* [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme)
   * Smart API: https://biothings.ncats.io/multiomics_clinicaltrials_kp
   * TRAPI: https://bte.transltr.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
 
