@@ -72,9 +72,9 @@ Only ICEES KG can be deployed within the NCATS ITRB cloud environment as part of
 
 *Environmental Exposures OpenAPIs*
 
-* [Airborne Pollutant Exposures Service](https://github.com/lstillwe/cmaq-exposures-api)
-* [Roadway/Highway Exposures Service](https://github.com/lstillwe/roadway-proximity-api)
-* [Socio-economic Exposures Service](https://github.com/lstillwe/socio-economic-api)
+* [Airborne Pollutant Exposures Service](https://bdt-social.renci.org/socio_environmental_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/cmaq-exposures-api)
+* [Roadway/Highway Exposures Service](https://bdt-cmaq.renci.org/cmaq_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/roadway-proximity-api)
+* [Socio-economic Exposures Service](https://bdt-proximity.renci.org/roadway_proximity_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/socio-economic-api)
 
 *SmartAPI registrations:*
 
