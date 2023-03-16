@@ -1,4 +1,3 @@
-**_Please fill out as specified below:_**
 
 ## KP Tool Template
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
