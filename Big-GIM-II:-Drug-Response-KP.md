@@ -2,9 +2,8 @@
 ## KP Tool Template
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**Multiomic Provider Tool Description** - (include a few sentences describing your tool, a high level explanation what is this tool used for, link to modes of access which will give the metadata about the resource, and a how-to guide for the tools.) See example below.
-
-BigGIM II is KP created/supported/maintained by a Multiomic Provider. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki/KP-Template) to view the Multiomic Provider page.
+**Multiomic Provider Tool Description** - BigGIM-DrugResponse KP, also called BigGIM II, provides an API that exposes knowledge graphs aggregated from public knowledge resource or derived empirical associations from omics, drug screening and functional screening datasets. It includes the concepts of diseases, drugs or chemicals, genes and proteins etc. It includes multiple KGs.    
+BigGIM-DrugResponse KP is KP created/supported/maintained by a Multiomic Provider. Click [here](https://github.com/NCATSTranslator/Translator-All/wiki/KP-Template) to view the Multiomic Provider page.
 
 ### Summary
 BigGIM-DrugResponse KP is provided by the Multiomic KP team. BigGIM-DrugResponse KP includes both empirical findings from datasets with large datasets, as well as aggregated public knowledge resources or literatures. It expands the previous BigGIM from only gene_gene_interactions to more biological concepts, such as disease, drugs, and tissue types, etc.<br />
