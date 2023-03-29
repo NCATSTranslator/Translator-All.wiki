@@ -10,6 +10,12 @@ ICEES is accessible through two general services: (1) **ICEES+** is fully featur
 
 Only ICEES KG can be deployed within the NCATS ITRB cloud environment as part of the Translator program, due to regulatory and institutional constraints on ICEES+.
 
+## Select References
+
+Fecho K, Pfaff E, Xu H, Champion J, Cox S, Stillwell L, Bizon C, Peden D, Krishnamurthy A, Tropsha A, Ahalt SC. A novel approach for exposing and sharing clinical data: the Translator Integrated Clinical and Environmental Exposures Service. J Am Med Inform Assoc 2019;26(10):1064–1073. doi: 10.1093/jamia/ocz042. 
+
+Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sinha M, Xu H. An approach for open multivariate analysis of integrated clinical and environmental exposures data. Inform Med Unlocked 2021;26:100733. doi.org/10.1016/j.imu.2021.100733. *Apart from first/lead author, all other authors are listed in alphabetical order.
+
 ## Use Cases
 
   * Asthma and related common respiratory disorders
