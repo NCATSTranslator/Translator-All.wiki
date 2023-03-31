@@ -16,6 +16,12 @@ Fecho K, Pfaff E, Xu H, Champion J, Cox S, Stillwell L, Bizon C, Peden D, Krishn
 
 Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sinha M, Xu H. An approach for open multivariate analysis of integrated clinical and environmental exposures data. Inform Med Unlocked 2021;26:100733. doi.org/10.1016/j.imu.2021.100733. *Apart from first/lead author, all other authors are listed in alphabetical order.
 
+# External Documentation
+
+[ICEES+](https://researchsoftwareinstitute.github.io/data-translator/apps/icees)
+
+  *The link above takes users to a web page that includes a user manual; however, please note that the page is hosted on a site that may contain outdated information on other pages.
+
 ## Use Cases
 
   * Asthma and related common respiratory disorders
@@ -117,12 +123,6 @@ Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sin
   * biolink:correlated_with
   * biolink:positively_correlated_with
   * biolink:negatively_correlated_with
-
-# External Documentation
-
-[ICEES+](https://researchsoftwareinstitute.github.io/data-translator/apps/icees)
-
-  *The link above takes users to a web page that includes a user manual; however, please note that the page is hosted on a site that may contain outdated information on other pages.
 
 # CAM/AOP KP
 
