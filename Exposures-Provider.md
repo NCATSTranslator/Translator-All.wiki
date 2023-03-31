@@ -34,7 +34,7 @@ CAMs (Causal Activity Models) are small knowledge graphs built using the Web Ont
 * Shepherd Schurman
 * Paul Watkins
 
-*Consultants*
+*Statistical Consultant*
 
 * Perry Haaland
 
