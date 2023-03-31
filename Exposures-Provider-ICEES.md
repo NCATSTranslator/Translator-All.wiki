@@ -114,13 +114,15 @@ Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sin
   * biolink:ClinicalIntervention
 
 * Biolink predicate options:
-  * biolink:has_real_world_evidence_of_association_with
+  * biolink:correlated_with
+  * biolink:positively_correlated_with
+  * biolink:negatively_correlated_with
 
 # External Documentation
 
-[Overview](https://researchsoftwareinstitute.github.io/data-translator/)
-
 [ICEES+](https://researchsoftwareinstitute.github.io/data-translator/apps/icees)
+
+  *The link above takes users to a web page that includes a user manual; however, please note that the page is hosted on a site that may contain outdated information on other pages.
 
 # CAM/AOP KP
 
