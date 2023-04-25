@@ -1,12 +1,18 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
+# Description
+
 **Columbia Open Health Data (COHD)** is maintained by the Clinical Data Knowledge Provider
 
 - [Columbia Open Health Data (COHD)](http://cohd.io)
   - Clinical associations mined from observational EHR data
   - Conditions, drugs, procedures, gender, race, ethnicity
   - EHR prevalence and co-occurrence count
-  - Associations calculated from EHR prevalence and co-occurrence count
+  - Associations calculated from EHR prevalence and co-occurrence counts
+    - Raw co-occurrence counts
+    - Chi-squared analysis (p-value)
+    - Relative frequency (99% confidence interval)
+    - Log-odds ratio (99% confidence interval)
   - Privacy protection measures
 - [COHD for COVID-19 Research (COHD-COVID)](http://covid.cohd.io)
   - COHD applied on three cohorts:
@@ -20,11 +26,9 @@
 
 <!-- How to build your own instance for NCATS Deployment pipeline -->
 
-**Technical User Guide**
+# Technical User Guide
 
 <!-- instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process) -->
-
-* 
 
 **Mode of Access**
 
@@ -56,6 +60,12 @@
 
 * COHD API: [https://github.com/WengLab-InformaticsResearch/cohd_api](https://github.com/WengLab-InformaticsResearch/cohd_api)
 * COHD-COVID API (branch of COHD API): [https://github.com/WengLab-InformaticsResearch/cohd_api/tree/cohd_covid](https://github.com/WengLab-InformaticsResearch/cohd_api/tree/cohd_covid)
+
+# Additional information
+
+**References**
+* Ta CN, Dumontier M, Hripcsak G, Tatonetti NP, Weng C. Columbia Open Health Data, clinical concept prevalence and co-occurrence from electronic health records. Scientific Data. 5:180273; 2018. [doi:10.1038/sdata.2018.273](https://www.nature.com/articles/sdata2018273)
+* Lee J, Kim JH, Liu C, Hripcsak G, Natarajan K, Ta CN, Weng C. Columbia Open Health Data for COVID-19 Research: Database Analysis. Journal of Medical Internet Research. 23(9):e31122; 2021. [doi:10.2196/31122](https://www.jmir.org/2021/9/e31122)
 
 **External Documentation**
 
