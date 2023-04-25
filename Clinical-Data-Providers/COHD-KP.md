@@ -2,27 +2,34 @@
 
 # Description
 
-**Columbia Open Health Data (COHD)** is maintained by the Clinical Data Knowledge Provider
+## Columbia Open Health Data (COHD)
 
-- [Columbia Open Health Data (COHD)](http://cohd.io)
-  - Clinical associations mined from observational EHR data
-  - Conditions, drugs, procedures, gender, race, ethnicity
-  - EHR prevalence and co-occurrence count
-  - Associations calculated from EHR prevalence and co-occurrence counts
-    - Raw co-occurrence counts
-    - Chi-squared analysis (p-value)
-    - Relative frequency (99% confidence interval)
-    - Log-odds ratio (99% confidence interval)
-  - Privacy protection measures
-- [COHD for COVID-19 Research (COHD-COVID)](http://covid.cohd.io)
-  - COHD applied on three cohorts:
-    - hospitalized patients with COVID-19
-      - stratified by sex and age (18-64 and 65+)
-    - hospitalized patients with influenza
-    - hospitalized patients
+Columbia Open Health Data (COHD) provides access to counts and patient prevalence (i.e., prevalence from electronic health records) of conditions, procedures, drug exposures, and patient demographics, and the co-occurrence frequencies between them. Count and frequency data were derived from the Columbia University Irving Medical Center's OHDSI database including inpatient and outpatient data. Counts are the number of patients with the concept, e.g., diagnosed with a condition, exposed to a drug, or who had a procedure. Frequencies are the number of patients with the concept divided by the total number of patients in the dataset. Clinical concepts (e.g., conditions, procedures, drugs) are coded by their standard concept ID in the OMOP Common Data Model. To protect patient privacy, all concepts and pairs of concepts where the count ≤ 10 were excluded, and counts were randomized by the Poisson distribution.
 
-* More details about the COHD dataset can be found in the [Clinical Data Provider prototype Kick-off presentation PDF](https://github.com/NCATSTranslator/NCATSTranslator.github.io/raw/master/presentations/Translator_2020_Kick-Off_Presentation-Clinical_Data_Services.pdf)
-* Issues can be consulted and created in the `cohd_api` GitHub repository: https://github.com/WengLab-InformaticsResearch/cohd_api/issues
+COHD provides the following association metrics and their statistical measures of significance captured inside of `biolink:StudyResult` structures:
+- Raw counts of each concept and concept pair co-occurrence - `biolink:ConceptCountAnalysisResult`
+- Chi-squared analysis (Bonferonni adjusted p-value) - `biolink:ChiSquaredAnalysisResult`
+- Relative frequency (99% confidence interval) - `biolink:RelativeFrequencyAnalysisResult`
+- Log-odds ratio, a.k.a., observed-expected frequency ratio (99% confidence interval) - `biolink:ObservedExpectedFrequencyAnalysisResult`
+
+COHD contains the following data sets:
+1. 5-year non-hierarchical dataset: Includes clinical data from 2013-2017
+1. lifetime non-hierarchical dataset: Includes clinical data from all dates
+1. 5-year hierarchical dataset: Counts for each concept include patients from descendant concepts. Includes clinical data from 2013-2017.
+1. Temporal beta: Quantifies temporal relations between all concept pairs. Includes clinical data from all dates.
+
+While the lifetime dataset captures a larger patient population and range of concepts, the 5-year dataset has better underlying data consistency. In the 5-year hierarchical data set, the counts for each concept include the patients from all descendant concepts. For example, the count for ibuprofen (ID 1177480) includes patients with Ibuprofen 600 MG Oral Tablet (ID 19019073 patients), Ibuprofen 400 MG Oral Tablet (ID 19019072), Ibuprofen 20 MG/ML Oral Suspension (ID 19019050), etc. The COHD KP automatically chooses the most appropriate COHD data set depending on the concepts being queried. 
+
+More details about the COHD dataset can be found in the [Clinical Data Provider prototype Kick-off presentation PDF](https://github.com/NCATSTranslator/NCATSTranslator.github.io/raw/master/presentations/Translator_2020_Kick-Off_Presentation-Clinical_Data_Services.pdf)
+
+## COHD for COVID-19 Research (COHD-COVID)
+
+Columbia Open Health Data for COVID-19 Research (COHD-COVID) is similar to COHD but adjusts the analysis and cohorts to facilitate COVID-19 research. COHD-COVID provides access to counts and visit prevalence (i.e., prevalence from electronic health records) of conditions, procedures, drug exposures, and the co-occurrence frequencies between them. Count and frequency data were derived from the Columbia University Irving Medical Center's OHDSI database including inpatient data. Counts are the number of visits with the concept, e.g., diagnosed with a condition, exposed to a drug, or a procedure was performed. Frequencies are the number of visits with the concept divided by the total number of visits in the dataset. Clinical concepts (e.g., conditions, procedures, drugs) are coded by their standard concept ID in the OMOP Common Data Model. To protect patient privacy, all concepts and pairs of concepts where the count ≤ 10 were excluded, and counts were randomized by the Poisson distribution. The same association metrics described above are provided. 
+
+Datasets from three primary cohorts are available:
+1. COVID-19: Hospitalized patients aged 18 or older with a COVID-19 related condition diagnosis and/or a confirmed positive COVID-19 test during their hospitalization period or within the prior 21 days. Date range: March 1, 2020 to September 1, 2020. This cohort is also further stratified by sex (male and female) and age (adult: 18-64, senior: 65+).
+1. General inpatient: All hospitalized patients aged 18 or older. Date range: January 1, 2014 to December 31, 2019.
+1. Influenza: Hospitalized patients aged 18 or older who had at least one occurrence of influenza conditions or pre-coordinated positive measurements or positive influenza testing in the prior 21 days or during their hospitalization period. Date range: January 1, 2014 to December 31, 2019.
 
 <!-- How to build your own instance for NCATS Deployment pipeline -->
 
@@ -71,8 +78,10 @@
 
 * https://github.com/WengLab-InformaticsResearch/cohd_api
 * https://cohd.io/about.html
+* https://covid.cohd.io/about.html
 * https://research.columbia.edu/covid/devices/openhealth
 
 **Contact**
-
-* Casey Ta
+* The COHD KP is maintained by the Clinical Data Knowledge Provider
+* Issues can be consulted and created in the `cohd_api` GitHub repository: https://github.com/WengLab-InformaticsResearch/cohd_api/issues
+* Contact Casey Ta for other questions
