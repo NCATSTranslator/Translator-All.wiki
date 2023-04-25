@@ -60,6 +60,8 @@
 **External Documentation**
 
 * https://github.com/WengLab-InformaticsResearch/cohd_api
+* https://cohd.io/about.html
+* https://research.columbia.edu/covid/devices/openhealth
 
 **Contact**
 
