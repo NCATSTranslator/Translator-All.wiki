@@ -10,7 +10,13 @@ COHD provides the following association metrics and their statistical measures o
 - Raw counts of each concept and concept pair co-occurrence - `biolink:ConceptCountAnalysisResult`
 - Chi-squared analysis (Bonferonni adjusted p-value) - `biolink:ChiSquaredAnalysisResult`
 - Relative frequency (99% confidence interval) - `biolink:RelativeFrequencyAnalysisResult`
-- Log-odds ratio, a.k.a., observed-expected frequency ratio (99% confidence interval) - `biolink:ObservedExpectedFrequencyAnalysisResult`
+- Observed-expected frequency ratio (99% confidence interval) - `biolink:ObservedExpectedFrequencyAnalysisResult`  
+  Example values:
+  | Strength of association | Condition | Drug | ln ratio | 99% CI |
+  | ------------------------| --------- | --------- | -------- | ------ |
+  | Strong positive | type 2 diabetes | metformin | 2.570 | 2.554, 2.586 |
+  | Weak or no association | Sprain of knee | pneumococcal polysaccharide vaccine | 0.078 | -0.094, 0.231 | 
+  | Negative | birth | isotretinoin | -1.337 | -2.590, -0.644 |
 
 COHD contains the following data sets:
 1. 5-year non-hierarchical dataset: Includes clinical data from 2013-2017
