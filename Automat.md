@@ -36,6 +36,7 @@ Add rows as necessary.
 -->
 
 * [ROBOKOP KG (Knowledge Graph)](https://automat.renci.org/#/robokopkg)<a name="robokopkg"></a>
+* [Alliance of Genome Resources](https://automat.renci.org/#/genome-alliance)<a name="genome-alliance"></a>
 * [CAM-KP](https://automat.renci.org/#/cam-kp)<a name="cam-kp"></a>
 * [CTD](https://automat.renci.org/#/ctd)<a name="ctd"></a>
 * [DrugCentral](https://automat.renci.org/#/drugcentral)<a name="drugcentral"></a>
