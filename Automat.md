@@ -35,6 +35,7 @@ Must be names/URLs from columns A and B here: https://docs.google.com/spreadshee
 Add rows as necessary.
 -->
 
+* [ROBOKOP KG (Knowledge Graph)](https://automat.renci.org/#/robokopkg)<a name="robokopkg"></a>
 * [CAM-KP](https://automat.renci.org/#/cam-kp)<a name="cam-kp"></a>
 * [CTD](https://automat.renci.org/#/ctd)<a name="ctd"></a>
 * [DrugCentral](https://automat.renci.org/#/drugcentral)<a name="drugcentral"></a>
@@ -49,7 +50,6 @@ Add rows as necessary.
 * [EBI IntAct](https://automat.renci.org/#/intact)<a name="intact"></a>
 * [Panther Gene Families](https://automat.renci.org/#/panther)<a name="panther"></a>
 * [Pharos](https://automat.renci.org/#/pharos)<a name="pharos"></a>
-* [ROBOKOP KG (Knowledge Graph)](https://automat.renci.org/#/robokopkg)<a name="robokopkg"></a>
 * [MonarchAPI](https://automat.renci.org/#/biolink)<a name="biolink"></a>
 * [SRI Reference KG](https://automat.renci.org/#/sri-reference-kg)<a name="sri-reference-kg"></a>
 * [UberGraph](https://automat.renci.org/#/ubergraph)<a name="ubergraph"></a>
