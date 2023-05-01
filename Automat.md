@@ -54,7 +54,7 @@ Add rows as necessary.
 * [MonarchAPI](https://automat.renci.org/#/biolink)<a name="biolink"></a>
 * [SRI Reference KG](https://automat.renci.org/#/sri-reference-kg)<a name="sri-reference-kg"></a>
 * [UberGraph](https://automat.renci.org/#/ubergraph)<a name="ubergraph"></a>
-* [UberGraph Redundant](https://automat.renci.org/#/ubergraph-redundant)<a name="ubergraph-redundant"></a>
+* [UberGraph Nonredundant](https://automat.renci.org/#/ubergraph-nonredundant)<a name="ubergraph-nonredundant"></a>
 * [UniProt Viral Proteome](https://automat.renci.org/#/viral-proteome)<a name="viral-proteome"></a>
 
 
