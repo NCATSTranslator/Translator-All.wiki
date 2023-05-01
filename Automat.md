@@ -52,6 +52,7 @@ Add rows as necessary.
 * [Panther Gene Families](https://automat.renci.org/#/panther)<a name="panther"></a>
 * [Pharos](https://automat.renci.org/#/pharos)<a name="pharos"></a>
 * [MonarchAPI](https://automat.renci.org/#/biolink)<a name="biolink"></a>
+* [STRING DB](https://automat.renci.org/#/string-db)<a name="string-db"></a>
 * [SRI Reference KG](https://automat.renci.org/#/sri-reference-kg)<a name="sri-reference-kg"></a>
 * [UberGraph](https://automat.renci.org/#/ubergraph)<a name="ubergraph"></a>
 * [UberGraph Nonredundant](https://automat.renci.org/#/ubergraph-nonredundant)<a name="ubergraph-nonredundant"></a>
