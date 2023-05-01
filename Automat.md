@@ -36,25 +36,25 @@ Add rows as necessary.
 -->
 
 * [CAM-KP](https://automat.renci.org/#/cam-kp)<a name="cam-kp"></a>
-* [CTD](https://automat.renci.org/#/ctd)
-* [DrugCentral](https://automat.renci.org/#/drugcentral)
-* [GTEx](https://automat.renci.org/#/gtex)
-* [GtoPdb](https://automat.renci.org/#/gtopdb)
-* [GWAS Catalog](https://automat.renci.org/#/gwascatalog)
-* [Hetio](https://automat.renci.org/#/hetio)
-* [HGNC Gene Families](https://automat.renci.org/#/hgnc)
-* [HMDB](https://automat.renci.org/#/hmdb)
-* [GOA Gene Annotations](https://automat.renci.org/#/human-goa)
-* [ICEES (Integrated Clinical and Environmental Exposures Service)](https://automat.renci.org/#/icees-kg)
-* [EBI IntAct](https://automat.renci.org/#/intact)
-* [Panther Gene Families](https://automat.renci.org/#/panther)
-* [Pharos](https://automat.renci.org/#/pharos)
-* [ROBOKOP KG (Knowledge Graph)](https://automat.renci.org/#/robokopkg)
-* [MonarchAPI](https://automat.renci.org/#/biolink)
-* [SRI Reference KG](https://automat.renci.org/#/sri-reference-kg)
-* [UberGraph](https://automat.renci.org/#/ubergraph)
-* [UberGraph Redundant](https://automat.renci.org/#/ubergraph-redundant)
-* [UniProt Viral Proteome](https://automat.renci.org/#/viral-proteome)
+* [CTD](https://automat.renci.org/#/ctd)<a name="ctd"></a>
+* [DrugCentral](https://automat.renci.org/#/drugcentral)<a name="drugcentral"></a>
+* [GTEx](https://automat.renci.org/#/gtex)<a name="gtex"></a>
+* [GtoPdb](https://automat.renci.org/#/gtopdb)<a name="gtopdb"></a>
+* [GWAS Catalog](https://automat.renci.org/#/gwascatalog)<a name="gwascatalog"></a>
+* [Hetio](https://automat.renci.org/#/hetio)<a name="hetio"></a>
+* [HGNC Gene Families](https://automat.renci.org/#/hgnc)<a name="hgnc"></a>
+* [HMDB](https://automat.renci.org/#/hmdb)<a name="hmdb"></a>
+* [GOA Gene Annotations](https://automat.renci.org/#/human-goa)<a name="human-goa"></a>
+* [ICEES (Integrated Clinical and Environmental Exposures Service)](https://automat.renci.org/#/icees-kg)<a name="icees-kg"></a>
+* [EBI IntAct](https://automat.renci.org/#/intact)<a name="intact"></a>
+* [Panther Gene Families](https://automat.renci.org/#/panther)<a name="panther"></a>
+* [Pharos](https://automat.renci.org/#/pharos)<a name="pharos"></a>
+* [ROBOKOP KG (Knowledge Graph)](https://automat.renci.org/#/robokopkg)<a name="robokopkg"></a>
+* [MonarchAPI](https://automat.renci.org/#/biolink)<a name="biolink"></a>
+* [SRI Reference KG](https://automat.renci.org/#/sri-reference-kg)<a name="sri-reference-kg"></a>
+* [UberGraph](https://automat.renci.org/#/ubergraph)<a name="ubergraph"></a>
+* [UberGraph Redundant](https://automat.renci.org/#/ubergraph-redundant)<a name="ubergraph-redundant"></a>
+* [UniProt Viral Proteome](https://automat.renci.org/#/viral-proteome)<a name="viral-proteome"></a>
 
 
 <!--------------------------------------------------------------------------------------------------------------------->
