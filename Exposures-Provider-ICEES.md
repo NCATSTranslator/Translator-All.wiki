@@ -8,8 +8,6 @@ ICEES provides a regulatory-compliant, open framework and approach for exposing 
 
 ICEES is accessible through two general services: (1) **ICEES+** is fully featured and supports functionalities such as dynamic cohort creation and exploratory bivariate and multivariate analysis; and (2) **ICEES KG** is static and supports knowledge graph queries over a pre-computed correlational matrix. Both ICEES+ and ICEES KG support multiple use cases. Users are provided with a total sample size and statistical metrics on precomputed correlations: Chi Square statistic, degrees of freedom, and _P_ value; Fisher's Exact odds ratio, Fisher's Exact _P_ value, log odds ratio, and 95% confidence interval for the log odds ratio. Note that ICEES KG cohorts are described in edge attributes by file name. For example, cohort "PCD_UNC_patient_2014_v6_binned_deidentified|pcd|v6|2023_02_06_16_21_25" describes a cohort focused on primary ciliary dyskinesia from patients at UNC Health in year 2014; the remainder of the file name indicates that the data are binned and deidentified, indicating full regulatory and institutional compliance, and derived from a v6 dataset generated in 2023. 
 
-Only ICEES KG can be deployed within the NCATS ITRB cloud environment as part of the Translator program, due to regulatory and institutional constraints on ICEES+.
-
 ## Select References
 
 Fecho K, Pfaff E, Xu H, Champion J, Cox S, Stillwell L, Bizon C, Peden D, Krishnamurthy A, Tropsha A, Ahalt SC. A novel approach for exposing and sharing clinical data: the Translator Integrated Clinical and Environmental Exposures Service. J Am Med Inform Assoc 2019;26(10):1064–1073. doi: 10.1093/jamia/ocz042. 
