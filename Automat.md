@@ -4,7 +4,7 @@
 
 # Description
 
-Automat is a set of KP's created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team.
+[Automat](https://robokop.renci.org/api-docs/docs/category/automat) was created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team. Automat hosts a diverse set of knowledge sources that support the open-source ROBOKOP application. The Automat system uses a standardized pipeline, Operational Routine for the Ingest and Output of Networks (ORION), to provide automated ingestion, curation, and harmonization across new knowledge sources, represented as graphs and accessible via application programming interfaces (APIs). The Automat APIs are configured as dockerized Plater instances on the backend. 
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
@@ -35,7 +35,7 @@ Must be names/URLs from columns A and B here: https://docs.google.com/spreadshee
 Add rows as necessary.
 -->
 
-* [ROBOKOP KG (Knowledge Graph)](https://robokop.renci.org/api-docs/docs/automat/robokop-kg)<a name="robokopkg"></a>
+* [ROBOKOP KG](https://robokop.renci.org/api-docs/docs/automat/robokop-kg)<a name="robokopkg"></a>
 * [Alliance of Genome Resources](https://robokop.renci.org/api-docs/docs/automat/alliance-of-genome-resources-orthology)<a name="genome-alliance"></a>
 * [CAM-KP](https://robokop.renci.org/api-docs/docs/automat/cam-kp)<a name="cam-kp"></a>
 * [CTD](https://robokop.renci.org/api-docs/docs/automat/ctd)<a name="ctd"></a>
