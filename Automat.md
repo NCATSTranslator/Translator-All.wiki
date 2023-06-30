@@ -2,16 +2,17 @@
 
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# Description
+# High-level Description
 
-[Automat](https://robokop.renci.org/api-docs/docs/category/automat) was created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team. Automat hosts a diverse set of knowledge sources. 
+[Automat](https://robokop.renci.org/api-docs/docs/category/automat) was created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team. Automat hosts a diverse set of knowledge sources. Descriptions of each knowledge source are provided below by way of links to Git web pages. Those descriptions include brief overviews, versioning, licensing, URLs for the original data sources, meta KGs, and other information that may be of interest to users.
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
-Each knowledge source ingested into automat is 
+Each knowledge source ingested into Automat is:
+
 * Normalized using [Node Normalization](https://nodenormalization-sri.renci.org/docs) and [Edge Normalization](https://bl-lookup-sri.renci.org/docs).
-* Loaded into its own independent neo4j, so that it can be independently updated and maintained.
-* Exposed using the SRI's [Plater](https://github.com/TranslatorSRI/Plater) tool, which stands up the following interfaces automatically given the neo4j.
+* Loaded into its own independent Neo4j database, so that it can be independently updated and maintained.
+* Exposed using the SRI's [Plater](https://github.com/TranslatorSRI/Plater) tool, which stands up the following interfaces automatically given the Neo4j database.
 
 <!--------------------------------------------------------------------------------------------------------------------->
 
