@@ -74,6 +74,9 @@ The query can be placed in a text file (query.json) and sent to ARAGORN using e.
 
 A usage guide examining the results of this query can be found [here](https://github.com/ranking-agent/aragorn/blob/main/documentation/ARAGORN_Usage.ipynb).
 
+## ROBOKOP
+ARAGORN is thorough - it hits every KP it can that might hold the proverbial needle in the haystack.  This means that it can sometimes be slow.  ROBOKOP uses all the same reasoning and ranking as ARAGORN, but limits its queries to the still-broad ROBOKOP KG, so that it can return much more rapidly, if less comprehensively.
+
 ## Issue support
 To declare an issue with this software: 
 * Please browse to: https://github.com/ranking-agent/aragorn/issues. 
