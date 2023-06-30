@@ -82,6 +82,9 @@ The tooling here is partly generic but intended primarily for building the trans
 * [TRAPI Conversion wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/TRAPI-Conversion)
 
 ### Plater
+
+Suppose you have constructed a biolink-compliant knowledge graph, and want to deploy it as a TRAPI endpoint with limited fuss. Plater is a web server that automatically exposes a Neo4j instance through [TRAPI](https://github.com/NCATSTranslator/ReasonerAPI) compliant endpoints.
+
 * [Plater](https://github.com/TranslatorSRI/Plater)
 * [Plater wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Plater)
 
@@ -92,5 +95,7 @@ The tooling here is partly generic but intended primarily for building the trans
 * [SRI Ontology Services wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service)
 
 ### SRI Knowledge Graphs
-* [Semantic Medline Databases KGX KG (June 2020 release)](https://github.com/NCATSTranslator/semmeddb-biolink-kg)
+
+Monarch Initiative provides a reference knowledge graph that transforms human and non-human data sources to a Biolink Model compliant knowledge graph.  
+
 * [Shared Knowledge Graphs wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs)
