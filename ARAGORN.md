@@ -23,9 +23,15 @@ The current ARAGORN workflow consists of:
 * [Strider](https://github.com/NCATSTranslator/Translator-All/wiki/Strider) takes a TRAPI query graph, and calls distributed KPs to construct a TRAPI KG and results.
 * [AragornRanker](https://github.com/ranking-agent/aragorn-ranker) adds literature co-occurrence edges to the graph, adds a weight to each edge binding, and scores each result based on these weights.
 
-## Creative Edges
+## ARAGORN as Primary Knowledge Source
 
-ARAGORN can predict new edges using a rule-based system.   Offline, the ROBOKOP KG is analyzed to find graph patterns that are predictive of the existence of a new edge.  For instance, the system may learn that if A upregulates B and B upregulates C then A (indirectly) upregulates C.  Then, when a new queries arrives at ARAGORN such as "What upregulates X?" ARAGORN can apply these rules to find new edges.   When ARAGORN is the primary knowledge source on an edge, this kind of rule-based reasoning is the method employed.
+ARAGORN produces two types of edges: 1) Creative edges using a rule-based system and 2) literature co-occurence edges.   
+
+### Creative edges (Rule-based reasoning)
+Offline, the ROBOKOP KG is analyzed to find graph patterns that are predictive of the existence of a new edge.  For instance, the system may learn that if A up-regulates B and B up-regulates C then A (indirectly) up-regulates C.  Then, when a new queries arrives at ARAGORN such as "What up-regulates X?" ARAGORN can apply these rules to find new edges.   When ARAGORN is the primary knowledge source on an edge, this kind of rule-based reasoning is the method employed.
+
+### Literature co-occurrence
+Offline, we apply natural language processing to find mentions of Translator concepts across a vast number of PUBMED abstracts.  We then determine 1) the number of times every concept is mentioned in an abstract and 2) the number of times that pairs of concepts appear in the same abstract.   From these numbers, we can assign a score representing the strength of co-occurrence of two arbitrary terms.  These literature co-occurrence edges are not used in the finding of new creative results, but can influence our confidence in a result.
 
 ## User Guide
 
