@@ -6,6 +6,10 @@
 
 Columbia Open Health Data (COHD) provides access to counts and patient prevalence (i.e., prevalence from electronic health records) of conditions, procedures, drug exposures, and patient demographics, and the co-occurrence frequencies between them. Count and frequency data were derived from the Columbia University Irving Medical Center's OHDSI database including inpatient and outpatient data. Counts are the number of patients with the concept, e.g., diagnosed with a condition, exposed to a drug, or who had a procedure. Frequencies are the number of patients with the concept divided by the total number of patients in the dataset. Clinical concepts (e.g., conditions, procedures, drugs) are coded by their standard concept ID in the OMOP Common Data Model. To protect patient privacy, all concepts and pairs of concepts where the count ≤ 10 were excluded, and counts were randomized by the Poisson distribution.
 
+### Data Sources
+Outpatient and inpatient EHR data extracted from Columbia University Irving Medical Center's clinical data warehouse
+
+### Key metrics
 COHD provides the following association metrics and their statistical measures of significance captured inside of `biolink:StudyResult` structures:
 - Raw counts of each concept and concept pair co-occurrence - `biolink:ConceptCountAnalysisResult`
 - Chi-squared analysis (Bonferonni adjusted p-value) - `biolink:ChiSquaredAnalysisResult`
@@ -18,6 +22,7 @@ COHD provides the following association metrics and their statistical measures o
   | Weak or no association | Sprain of knee | pneumococcal polysaccharide vaccine | 0.078 | -0.094, 0.231 | 
   | Negative | birth | isotretinoin | -1.337 | -2.590, -0.644 |
 
+### Data sets
 COHD contains the following data sets:
 1. 5-year non-hierarchical dataset: Includes clinical data from 2013-2017
 1. lifetime non-hierarchical dataset: Includes clinical data from all dates
@@ -30,8 +35,15 @@ More details about the COHD dataset can be found in the [Clinical Data Provider 
 
 ## COHD for COVID-19 Research (COHD-COVID)
 
-Columbia Open Health Data for COVID-19 Research (COHD-COVID) is similar to COHD but adjusts the analysis and cohorts to facilitate COVID-19 research. COHD-COVID provides access to counts and visit prevalence (i.e., prevalence from electronic health records) of conditions, procedures, drug exposures, and the co-occurrence frequencies between them. Count and frequency data were derived from the Columbia University Irving Medical Center's OHDSI database including inpatient data. Counts are the number of visits with the concept, e.g., diagnosed with a condition, exposed to a drug, or a procedure was performed. Frequencies are the number of visits with the concept divided by the total number of visits in the dataset. Clinical concepts (e.g., conditions, procedures, drugs) are coded by their standard concept ID in the OMOP Common Data Model. To protect patient privacy, all concepts and pairs of concepts where the count ≤ 10 were excluded, and counts were randomized by the Poisson distribution. The same association metrics described above are provided. 
+Columbia Open Health Data for COVID-19 Research (COHD-COVID) is similar to COHD but adjusts the analysis and cohorts to facilitate COVID-19 research. COHD-COVID provides access to counts and visit prevalence (i.e., prevalence from electronic health records) of conditions, procedures, drug exposures, and the co-occurrence frequencies between them. Count and frequency data were derived from the Columbia University Irving Medical Center's OHDSI database including inpatient data. Counts are the number of visits with the concept, e.g., diagnosed with a condition, exposed to a drug, or a procedure was performed. Frequencies are the number of visits with the concept divided by the total number of visits in the dataset. Clinical concepts (e.g., conditions, procedures, drugs) are coded by their standard concept ID in the OMOP Common Data Model. To protect patient privacy, all concepts and pairs of concepts where the count ≤ 10 were excluded, and counts were randomized by the Poisson distribution. 
 
+### Data Sources
+Inpatient EHR data extracted from Columbia University Irving Medical Center's clinical data warehouse
+
+### Key metrics
+The same association metrics described above are provided. 
+
+### Data sets
 Datasets from three primary cohorts are available:
 1. COVID-19: Hospitalized patients aged 18 or older with a COVID-19 related condition diagnosis and/or a confirmed positive COVID-19 test during their hospitalization period or within the prior 21 days. Date range: March 1, 2020 to September 1, 2020. This cohort is also further stratified by sex (male and female) and age (adult: 18-64, senior: 65+).
 1. General inpatient: All hospitalized patients aged 18 or older. Date range: January 1, 2014 to December 31, 2019.
