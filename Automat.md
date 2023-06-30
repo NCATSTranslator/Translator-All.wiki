@@ -35,28 +35,28 @@ Must be names/URLs from columns A and B here: https://docs.google.com/spreadshee
 Add rows as necessary.
 -->
 
-* [ROBOKOP KG (Knowledge Graph)](https://automat.renci.org/#/robokopkg)<a name="robokopkg"></a>
-* [Alliance of Genome Resources](https://automat.renci.org/#/genome-alliance)<a name="genome-alliance"></a>
-* [CAM-KP](https://automat.renci.org/#/cam-kp)<a name="cam-kp"></a>
-* [CTD](https://automat.renci.org/#/ctd)<a name="ctd"></a>
-* [DrugCentral](https://automat.renci.org/#/drugcentral)<a name="drugcentral"></a>
-* [GTEx](https://automat.renci.org/#/gtex)<a name="gtex"></a>
-* [GtoPdb](https://automat.renci.org/#/gtopdb)<a name="gtopdb"></a>
-* [GWAS Catalog](https://automat.renci.org/#/gwascatalog)<a name="gwascatalog"></a>
-* [Hetio](https://automat.renci.org/#/hetio)<a name="hetio"></a>
-* [HGNC Gene Families](https://automat.renci.org/#/hgnc)<a name="hgnc"></a>
-* [HMDB](https://automat.renci.org/#/hmdb)<a name="hmdb"></a>
-* [GOA Gene Annotations](https://automat.renci.org/#/human-goa)<a name="human-goa"></a>
-* [ICEES (Integrated Clinical and Environmental Exposures Service)](https://automat.renci.org/#/icees-kg)<a name="icees-kg"></a>
-* [EBI IntAct](https://automat.renci.org/#/intact)<a name="intact"></a>
-* [Panther Gene Families](https://automat.renci.org/#/panther)<a name="panther"></a>
-* [Pharos](https://automat.renci.org/#/pharos)<a name="pharos"></a>
-* [MonarchAPI](https://automat.renci.org/#/biolink)<a name="biolink"></a>
-* [STRING DB](https://automat.renci.org/#/string-db)<a name="string-db"></a>
-* [SRI Reference KG](https://automat.renci.org/#/sri-reference-kg)<a name="sri-reference-kg"></a>
-* [UberGraph](https://automat.renci.org/#/ubergraph)<a name="ubergraph"></a>
-* [UberGraph Nonredundant](https://automat.renci.org/#/ubergraph-nonredundant)<a name="ubergraph-nonredundant"></a>
-* [UniProt Viral Proteome](https://automat.renci.org/#/viral-proteome)<a name="viral-proteome"></a>
+* [ROBOKOP KG (Knowledge Graph)](https://robokop.renci.org/api-docs/docs/automat/robokop-kg)<a name="robokopkg"></a>
+* [Alliance of Genome Resources](https://robokop.renci.org/api-docs/docs/automat/alliance-of-genome-resources-orthology)<a name="genome-alliance"></a>
+* [CAM-KP](https://robokop.renci.org/api-docs/docs/automat/cam-kp)<a name="cam-kp"></a>
+* [CTD](https://robokop.renci.org/api-docs/docs/automat/ctd)<a name="ctd"></a>
+* [DrugCentral](https://robokop.renci.org/api-docs/docs/automat/drug-central)<a name="drugcentral"></a>
+* [GTEx](https://robokop.renci.org/api-docs/docs/automat/gt-ex)<a name="gtex"></a>
+* [GtoPdb](https://robokop.renci.org/api-docs/docs/automat/gto-pdb)<a name="gtopdb"></a>
+* [GWAS Catalog](https://robokop.renci.org/api-docs/docs/automat/gwas-catalog)<a name="gwascatalog"></a>
+* [Hetio](https://robokop.renci.org/api-docs/docs/automat/hetionet)<a name="hetio"></a>
+* [HGNC Gene Families](https://robokop.renci.org/api-docs/docs/automat/hgnc)<a name="hgnc"></a>
+* [HMDB](https://robokop.renci.org/api-docs/docs/automat/hmdb)<a name="hmdb"></a>
+* [Human GOA Gene Annotations](https://robokop.renci.org/api-docs/docs/automat/human-goa)<a name="human-goa"></a>
+* [ICEES (Integrated Clinical and Environmental Exposures Service)](https://robokop.renci.org/api-docs/docs/automat/icees-kg)<a name="icees-kg"></a>
+* [IntAct](https://robokop.renci.org/api-docs/docs/automat/int-act-molecular-interaction-database)<a name="intact"></a>
+* [PANTHER](https://robokop.renci.org/api-docs/docs/automat/panther)<a name="panther"></a>
+* [Pharos](https://robokop.renci.org/api-docs/docs/automat/pharos)<a name="pharos"></a>
+* [RENCI SRI Reference KG](https://robokop.renci.org/api-docs/docs/automat/renci-sri-reference-kg)<a name="renci-sri-reference-kg"></a>
+* [STRING DB](https://robokop.renci.org/api-docs/docs/automat/string)<a name="string-db"></a>
+* [SRI Reference KG](https://robokop.renci.org/api-docs/docs/automat/renci-sri-reference-kg)<a name="sri-reference-kg"></a>
+* [Text Mining Provider KG](https://robokop.renci.org/api-docs/docs/automat/text-mining-provider-kg)<a name="text-mining-provider-kg"></a>
+* [Ubergraph](https://robokop.renci.org/api-docs/docs/automat/ubergraph)<a name="ubergraph"></a>
+* [Viral Proteome](https://robokop.renci.org/api-docs/docs/automat/viral-proteome)<a name="viral-proteome"></a>
 
 
 <!--------------------------------------------------------------------------------------------------------------------->
