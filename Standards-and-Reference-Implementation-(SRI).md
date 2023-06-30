@@ -20,6 +20,14 @@ Max Wang, Abrar Mesbah, Carrie Pasfield, Gaurav Vaidya, Kenny Morton, Yaphet Keb
 * Open API: https://nodenormalization-sri.renci.org/1.1/docs
 * [NodeNormalization Jupyter Notebook](https://github.com/TranslatorIIPrototypes/NodeNormalization/blob/master/documentation/NodeNormalization.ipynb) for documentation
 
+### EdgeNormalization Service
+
+[![EdgeNormalization](https://img.shields.io/github/stars/TranslatorIIPrototypes/EdgeNormalization?label=EdgeNormalization&style=social)](https://github.com/TranslatorIIPrototypes/EdgeNormalization)
+
+* [Edge Normalizer wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Edge-Normalizer)
+* Open API: https://edgenormalization-sri.renci.org/apidocs/
+* [EdgeNormnalization Jupyter Notebook](https://github.com/TranslatorIIPrototypes/EdgeNormalization/blob/master/documentation/EdgeNormalization.ipynb) for documentation
+
 ### NameResolution
 
 [![NameResolution](https://img.shields.io/github/stars/TranslatorIIPrototypes/NameResolution?label=NameResolution&style=social)](https://github.com/TranslatorIIPrototypes/NameResolution)
@@ -31,15 +39,17 @@ Max Wang, Abrar Mesbah, Carrie Pasfield, Gaurav Vaidya, Kenny Morton, Yaphet Keb
 ### Biolink Model
 
 [![BiolinkModel](https://img.shields.io/github/stars/biolink/biolink-model?label=BiolinkModel&style=social)](https://github.com/biolink/biolink-model) Biolink Model 
-* [Biolink Model documentation](https://biolink.github.io/biolink-model/)
+* Documentation: [Biolink Model](https://biolink.github.io/biolink-model/)
 
 ### Biolink Model Toolkit
 
 [![BiolinkModelToolkit](https://img.shields.io/github/stars/biolink/biolink-model-toolkit?label=BiolinkModelToolkit&style=social)](https://github.com/biolink/biolink-model-toolkit) Biolink Model Toolkit
+* Documentation: [Biolink Model Toolkit](https://biolink.github.io/biolink-model-toolkit/)
 
 ### Knowledge Graph Exchange
 
 [![KGX](https://img.shields.io/github/stars/biolink/kgx?label=KGX&style=social)](https://github.com/biolink/kgx) KGX
+* Documentation: [KGX](https://biolink.github.io/kgx/)
 
 ### Biolink Model Lookup Service
 
