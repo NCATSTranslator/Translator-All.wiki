@@ -1,5 +1,3 @@
-## BioThings Explorer (BTE)
-
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
 ## BioThings Explorer
