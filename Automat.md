@@ -18,7 +18,7 @@ Each knowledge source ingested into Automat is:
 
 # Knowledge Sources
 
-Descriptions of each knowledge source are provided below by way of links to GitHub webpages. Those descriptions include:
+Descriptions of each knowledge source are provided below by way of links to GitHub webpages. Each description includes:
 
 * a high-level overview of the resource, including the types of edge assertions that are supported;
 * a version number;
