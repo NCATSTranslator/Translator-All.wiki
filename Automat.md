@@ -46,7 +46,7 @@ Add rows as necessary.
 * [Hetio](https://robokop.renci.org/api-docs/docs/automat/hetionet)<a name="hetio"></a>
 * [HGNC Gene Families](https://robokop.renci.org/api-docs/docs/automat/hgnc)<a name="hgnc"></a>
 * [HMDB](https://robokop.renci.org/api-docs/docs/automat/hmdb)<a name="hmdb"></a>
-* [Human GOA Gene Annotations](https://robokop.renci.org/api-docs/docs/automat/human-goa)<a name="human-goa"></a>
+* [Human GOA](https://robokop.renci.org/api-docs/docs/automat/human-goa)<a name="human-goa"></a>
 * [ICEES](https://robokop.renci.org/api-docs/docs/automat/icees-kg)<a name="icees-kg"></a>
 * [IntAct](https://robokop.renci.org/api-docs/docs/automat/int-act-molecular-interaction-database)<a name="intact"></a>
 * [PANTHER](https://robokop.renci.org/api-docs/docs/automat/panther)<a name="panther"></a>
