@@ -1,5 +1,4 @@
-[Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
-[Back to Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent/)
+[Home](https://github.com/NCATSTranslator/Translator-All/wiki) / [Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent/) / BioThings Explorer (BTE)
 
 
 ## BioThings Explorer
