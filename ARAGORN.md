@@ -11,10 +11,9 @@ A Translator ARA to query Knowledge Providers (KPs) and synthesize highly ranked
 * Generalizes answer ranking.
 * Normalizes data to use preferred and equivalent identifiers.  
 
-
 ### Team Contact:
 
-Patrick Wang ( patrick@covar.com )
+Abrar Mesbah ( amesbah@covar.com )
 
 ## ARAGORN Description
 
@@ -22,8 +21,11 @@ ARAGORN provides unified access to multiple operations (see [glossary](https://d
 
 The current ARAGORN workflow consists of:
 * [Strider](https://github.com/NCATSTranslator/Translator-All/wiki/Strider) takes a TRAPI query graph, and calls distributed KPs to construct a TRAPI KG and results.
-* [AnswerCoalescence](https://github.com/ranking-agent/AnswerCoalesce) finds and adds to the TRAPI message new answers by combining similar or related answers from Strider.
 * [AragornRanker](https://github.com/ranking-agent/aragorn-ranker) adds literature co-occurrence edges to the graph, adds a weight to each edge binding, and scores each result based on these weights.
+
+## Creative Edges
+
+ARAGORN can predict new edges using a rule-based system.   Offline, the ROBOKOP KG is analyzed to find graph patterns that are predictive of the existence of a new edge.  For instance, the system may learn that if A upregulates B and B upregulates C then A (indirectly) upregulates C.  Then, when a new queries arrives at ARAGORN such as "What upregulates X?" ARAGORN can apply these rules to find new edges.   When ARAGORN is the primary knowledge source on an edge, this kind of rule-based reasoning is the method employed.
 
 ## User Guide
 
