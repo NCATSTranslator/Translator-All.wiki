@@ -4,6 +4,20 @@
 
 ## Integrated Clinical and Environmental Exposures Service (ICEES)
 
+## Brief Overview
+
+**High-level description:** ICEES Knowledge Graph (KG) is an open service that exposes clinical data (i.e., electronic health records, clinical study data) integrated at the patient level with public exposures data (e.g., airborne pollutants, major roadways/highways, concentrated animal feeding operations, landfills), with pairwise positive and negative correlations between feature variables reported on edges.
+
+**Example:** ICEES KG shows that cystic fibrosis is correlated with average daily exposure to PM2.5, with a Chi Square statistic of 19.55 and a P value of 0.0006 (N = 1296) in a cohort of patients from UNC Health in year 2010. 
+
+**Data source(s):** ICEES KG exposes data from varied sources, including electronic health record data, clinical study data, and environmental exposures data.
+
+**Key methodologic metrics:** ICEES KG provides pairwise correlations between feature variables, with Chi Square statistic, Chi Square P value, odds ratio, log odds ratios, 95% confidence interval for log odds ratio, Fisher’s exact P value for log odds ratio, and sample size. 
+
+**Regulatory requirement(s) and/or restriction(s):** Service is compliant with all federal and institutional regulations.
+
+## Complete Description
+
 ICEES provides a regulatory-compliant, open framework and approach for exposing and exploring sensitive patient data (e.g., electronic health records, clinical research data, survey data) that have been integrated with a variety of public environmental exposures data (e.g., airborne pollutants, major roadways/highways, landfills, concentrated animal farming operations, socio-environmental indicators). The design of ICEES is use-case driven, which means that different ICEES endpoints provision data on different cohorts and data elements, albeit with overlap in certain cases.
 
 ICEES is accessible through two general services: (1) **ICEES+** is fully featured and supports functionalities such as dynamic cohort creation and exploratory bivariate and multivariate analysis; and (2) **ICEES KG** is static and supports knowledge graph queries over a pre-computed correlational matrix that provides pairwise comparisons between feature variables. Both ICEES+ and ICEES KG support multiple use cases. Users of bother services are provided with a total sample size and statistical metrics on precomputed correlations: Chi Square statistic, degrees of freedom, and _P_ value; Fisher's Exact odds ratio, Fisher's Exact _P_ value, log odds ratio, and 95% confidence interval for the log odds ratio. Note that ICEES KG cohorts are described in edge attributes by file name. For example, cohort "PCD_UNC_patient_2014_v6_binned_deidentified|pcd|v6|2023_02_06_16_21_25" describes a cohort focused on primary ciliary dyskinesia from patients at UNC Health in year 2014; the remainder of the file name indicates that the data are binned and deidentified, indicating full regulatory and institutional compliance, and derived from a v6 dataset generated in 2023. 
