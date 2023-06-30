@@ -20,7 +20,7 @@ Each knowledge source ingested into Automat is:
 
 Descriptions of each knowledge source are provided below by way of links to GitHub webpages. Each description includes:
 
-* a high-level overview of the resource, including the types of edge assertions that are supported;
+* a high-level overview of the knowledge source, including the types of edge assertions that are supported;
 * a version number;
 * a URL;
 * a Neo4j endpoint; and
