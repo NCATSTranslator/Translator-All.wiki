@@ -7,7 +7,7 @@ Each section is marked and filled with an example. Headings outside of the demar
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
 ## KP Tool Template Overview
-See [Translator Edge Attributes Template](https://docs.google.com/document/d/1WMVwYK_u9vQ60F-aKfdCer27Y4Xm1X04/edit?usp=sharing&ouid=112054006232285231595&rtpof=true&sd=true) for example of the minimum information required by the UI team for display to users.
+**IMPORTANT:** Please see [Translator Edge Attributes Template](https://docs.google.com/document/d/1WMVwYK_u9vQ60F-aKfdCer27Y4Xm1X04/edit?usp=sharing&ouid=112054006232285231595&rtpof=true&sd=true) for example of the minimum information required by the UI team for display to users.
 
 See [Documentation Requirements for Translator Tools from 2021 Program Milestones](https://docs.google.com/document/d/1jGIjN36-LxUyFR0ZtryCsuLe3pr0MR_xJvPr4juvJEw/edit) from 2021 Program Milestones for more information. 
 
