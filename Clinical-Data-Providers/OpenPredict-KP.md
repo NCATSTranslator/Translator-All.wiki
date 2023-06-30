@@ -1,28 +1,33 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
+# Description
+The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions and drug-drug similarity scores
+from graphs embeddings
+
+## Data sources
+The current model includes embeddings from:
+  - DrugBank-OMIM [Predict reference dataset](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3159979/)
+  - The [NeuroDKG](https://github.com/MaastrichtU-IDS/neuro_dkg), a curated database of neurological diseases and the drugs that can be used to treat them
+  - Embeddings generated from clinical co-occurrence counts from [COHD](https://github.com/NCATSTranslator/Translator-All/wiki/COHD-KP)
+
+New embeddings can be easily added in `JSON` format via the [OpenPredict API ](https://openpredict.semanticscience.org/)
+
+Work in progress:
+  - Integrate other KPs data
+  - Curated drug indication dataset from DailyMed.
+  - A curated database of repositioned drugs used off-label curated from the literature
+
+## Key metrics
+- Prediction score from machine learning model (range: [0-1])
+- Embedding similarity score (range: [0-1])
+
+# Technical User Guide
+
 **[The OpenPredict API](https://openpredict.semanticscience.org/)** is maintained by the Clinical Data Knowledge Provider
-
-- The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions
-  predictions from graphs embeddings
-  - The current model include embeddings from:
-    - DrugBank-OMIM [Predict reference dataset](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3159979/)
-    - The [NeuroDKG](https://github.com/MaastrichtU-IDS/neuro_dkg), a curated database of neurological diseases and the drugs that can be used to treat them
-  - New embeddings can be easily added in `JSON` format via the [OpenPredict API ](https://openpredict.semanticscience.org/)
-  - Work in progress:
-    - Integrate COHD embeddings, and other KPs data
-    - Curated drug indication dataset from DailyMed.
-    - A curated database of repositioned drugs used off-label curated from the literature
-
-* Issues can be consulted and created in the `translator-openpredict` GitHub repository: https://github.com/MaastrichtU-IDS/translator-openpredict/issues
-* You can easily deploy your own instance using the Docker image and `docker-compose.yml` provided, instructions can be found in the [README.md](https://github.com/MaastrichtU-IDS/translator-openpredict).
-
-**Technical User Guide**
 
 <!-- instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process) -->
 
-* 
-
-**Mode of Access**
+**Modes of Access**
 
 * Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](https://smart-api.info/ui/89054eff6ee6d91641d278d9ffdb3993)
   * Bespoke [OpenAPI](https://api.collaboratory.semanticscience.org) at [https://openpredict.semanticscience.org](https://api.collaboratory.semanticscience.org)
