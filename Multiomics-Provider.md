@@ -41,7 +41,7 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/5219cefb9d2b8d5df08c3a956fdd20f3/query
 
 ## Wellness
-* [Multiomics Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Wellness-KP)
+* [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP)
   * Smart API: https://biothings.ncats.io/multiomics_wellness_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/02af7d098ab304e80d6f4806c3527027/query
 
