@@ -29,7 +29,7 @@ Add rows as necessary.
 * [CAM-KP](https://robokop.renci.org/api-docs/docs/automat/cam-kp)<a name="cam-kp"></a>
 * [CTD](https://robokop.renci.org/api-docs/docs/automat/ctd)<a name="ctd"></a>
 * [DrugCentral](https://robokop.renci.org/api-docs/docs/automat/drug-central)<a name="drugcentral"></a>
-* [FoodDB] - Not yet available, see https://foodb.ca/ for additional information
+* FoodDB - Not yet available, see https://foodb.ca/ for additional information
 * [GTEx](https://robokop.renci.org/api-docs/docs/automat/gt-ex)<a name="gtex"></a>
 * [GtoPdb](https://robokop.renci.org/api-docs/docs/automat/gto-pdb)<a name="gtopdb"></a>
 * [GWAS Catalog](https://robokop.renci.org/api-docs/docs/automat/gwas-catalog)<a name="gwascatalog"></a>
