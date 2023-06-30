@@ -2,9 +2,9 @@
 
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# High-level Description
+# Overview
 
-[Automat](https://robokop.renci.org/api-docs/docs/category/automat) was created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team. Automat hosts a diverse set of knowledge sources. Descriptions of each knowledge source are provided below by way of links to Git web pages. Those descriptions include brief overviews, versioning, licensing, URLs for the original data sources, meta KGs, and other information that may be of interest to users.
+[Automat](https://robokop.renci.org/api-docs/docs/category/automat) was created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team. Automat hosts a diverse set of knowledge sources, represented as knowledge graphs (KGs) and derived from largely curated data sources. 
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
@@ -18,6 +18,15 @@ Each knowledge source ingested into Automat is:
 
 # Knowledge Sources
 
+Descriptions of each knowledge source are provided below by way of links to GitHub webpages. Those descriptions include:
+
+* a high-level overview of the resource, including the types of edge assertions that are supported;
+* a version number;
+* a URL;
+* a Neo4j endpoint; and
+* counts of nodes and edges in the KG.
+
+***
 <!-- List of data sources consulted ----------------------------------------------------------------------------------->
 
 <!--
