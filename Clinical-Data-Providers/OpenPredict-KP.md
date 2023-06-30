@@ -1,7 +1,7 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
 # Description
-The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions and drug-drug similarity scores
+The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions (e.g., potential drugs treating a given disease or the potential diseases a given drug could treat) or similarity scores (e.g., drugs similar to a given drug or diseases similar to a given disease)
 from graphs embeddings
 
 ## Data sources
