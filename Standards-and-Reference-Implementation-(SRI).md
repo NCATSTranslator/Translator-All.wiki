@@ -5,16 +5,11 @@
 Services to explore and validate implementations against the Translator standards.
 
 ## Team Contact:
-PIs - Melissa Haendel, Chris Bizon, Chris Mungall.
+PIs - Chris Bizon, Chris Mungall, Matt Brush
  
-Patrick Wang, Harold Solbrig, Nomi Harris, Deepak Unni, Sierra Moxon, Matt Brush, Tom Conlin, Tursynay Issabekova, Kent Shefchek, Anne Thessen, Richard Bruskiewich, Stan Ahalt, Jim Balhoff, Steven Cox, Kara Fecho, Jeremy Zollars. 
+Max Wang, Abrar Mesbah, Carrie Pasfield, Gaurav Vaidya, Kenny Morton, Yaphet Kebede, Tim Putman, Kevin Schaper, Nomi Harris, Sierra Moxon, Matt Brush, Tursynay Issabekova, Richard Bruskiewich, Stan Ahalt, Jim Balhoff, Kara Fecho. 
 
 ## SRI Supported Tools
-
-
-### Knowledge Graph eXchange Archive
-
-See [KGE Archive Summary Page](https://github.com/NCATSTranslator/Translator-All/wiki/KGE-Registry-Archive).
 
 ### NodeNormalization Service
 
@@ -41,21 +36,24 @@ See [KGE Archive Summary Page](https://github.com/NCATSTranslator/Translator-All
 * Open API: https://name-resolution-sri.renci.org/docs
 * [NameResolution Jupyter Notebook](https://github.com/TranslatorIIPrototypes/NameResolution/blob/master/documentation/NameResolution.ipynb) for documentation
 
-### BioLink Model Lookup service
+### Biolink Model
 
-[![BioLink Lookup](https://img.shields.io/github/stars/TranslatorIIPrototypes/bl_lookup?label=BL_lookup&style=social)](https://github.com/TranslatorIIPrototypes/bl_lookup)
+[![BiolinkModel](https://img.shields.io/github/stars/biolink/biolink-model?label=BiolinkModel&style=social)](https://github.com/biolink/biolink-model) Biolink Model 
+* [Biolink Model documentation](https://biolink.github.io/biolink-model/)
 
-* [Biolink Model Lookup Service wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Biolink-Lookup-Service)
-* Open API: https://bl-lookup-sri.renci.org/apidocs/
-* [BioLink Lookup Jupyter Notebook](https://github.com/TranslatorIIPrototypes/bl_lookup/blob/master/documentation/BiolinkLookup.ipynb) for documentation
+### Biolink Model Toolkit
 
-### BLCompliance
+[![BiolinkModelToolkit](https://img.shields.io/github/stars/biolink/biolink-model-toolkit?label=BiolinkModelToolkit&style=social)](https://github.com/biolink/biolink-model-toolkit) Biolink Model Toolkit
 
-[![BLCompliance](https://img.shields.io/github/stars/TranslatorIIPrototypes/BLComplianceService?label=BLComplianceService&style=social)](https://github.com/TranslatorIIPrototypes/BLComplianceService)
+### Knowledge Graph Exchange
 
-* [Biolink Compliance wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Biolink-Compliance)
-* Open API: https://monarch-sandbox.cgrb.oregonstate.edu/docs
-* [BLCompliance Jupyter Notebook](https://github.com/TranslatorIIPrototypes/BLComplianceService/blob/master/documentation/BLCompliance.ipynb) for documentation
+[![KGX](https://img.shields.io/github/stars/biolink/kgx?label=KGX&style=social)](https://github.com/biolink/kgx) KGX
+
+### Biolink Model Lookup Service
+
+[![BiolinkModelLookupService](https://img.shields.io/github/stars/TranslatorIIPrototypes/bl_lookup?label=bl_lookup&style=social)](https://github.com/TranslatorIIPrototypes/bl_lookup) Biolink Model Lookup Service
+  * [Biolink Model Lookup Service wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Biolink-Lookup-Service)
+  * Open API: https://bl-lookup-sri.renci.org/apidocs/
 
 ### TRAPI conversion
 * [Reasoner Converter](https://github.com/TranslatorSRI/reasoner-converter)
