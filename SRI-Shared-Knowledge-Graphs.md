@@ -1,8 +1,3 @@
-## Semantic Medline Database (June 2020 Release)
-
-The June 2020 release 4.2 release of the Semantic Medline Knowledge graph, which included COVID19 literature, was imported (using a [SemMedDb KG processing pipeline applying some filtering](https://github.com/NCATS-Tangerine/semmed-biolink)) into a [Semantic Medline Database KGX-formatted Knowledge Graph](https://github.com/NCATSTranslator/semmeddb-biolink-kg).
-
-
 ## Monarch Knowledge Graph (Translator SRI Reference Knowledge Graph)
 
 ### Overview
