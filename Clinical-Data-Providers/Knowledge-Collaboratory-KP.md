@@ -1,23 +1,27 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-**[The Knowledge Collaboratory API](https://api.collaboratory.semanticscience.org/)** is maintained by the Clinical Data Knowledge Provider
+# Description
 
-- Publish and query Translator compliant claims, such as clinical drug indications and off-label drug uses in the Nanopublications network
-  - A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublication network](http://nanopub.org/wordpress/), such as drug indications with their medical context.
-  - A [Translator Reasoner API](https://api.collaboratory.semanticscience.org/) `v1.0.0` to query the published claimed
-  - Experimental: retrieve data from the Nanopublications network as `KGX` dumps
-  - Currently includes data signed and published in the Nanopublications network:
+The Knowledge Collaboratory KP allows users to publish and query Translator compliant claims, such as clinical drug indications and off-label drug uses, in the Nanopublications network. The Knowledge Collaboratory includes: 
+- A [Translator Reasoner API](https://api.collaboratory.semanticscience.org/) `v1.4.0` to query the published claimed
+- A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublication network](http://nanopub.org/wordpress/), such as drug indications with their medical context.
+- Experimental: retrieve data from the Nanopublications network as `KGX` dumps
+
+## Data sources
+
+- The [Nanopublications network](http://nanopub.org/wordpress/) to store and query claims for the Knowledge Collaboratory
+  - Currently includes data signed and published in the Nanopublications network, including:
     - Drug actions with their medical context
     - Drug-disease associations claims
+
+# Technical User Guide
+
+**[The Knowledge Collaboratory API](https://api.collaboratory.semanticscience.org/)** is maintained by the Clinical Data Knowledge Provider
 
 * Issues can be consulted and created in the `knowledge-collaboratory-api` GitHub repository: https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api/issues
 * You can easily deploy your own instance using the Docker image and `docker-compose.yml` provided, instructions can be found in the [README.md](https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api#start-with-docker-).
 
-**Technical User Guide**
-
 <!-- instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process) -->
-
-* 
 
 **Mode of Access**
 
