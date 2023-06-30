@@ -16,11 +16,7 @@ Max Wang, Abrar Mesbah, Carrie Pasfield, Gaurav Vaidya, Kenny Morton, Yaphet Keb
 [![NodeNormalization](https://img.shields.io/github/stars/TranslatorIIPrototypes/NodeNormalization?label=NodeNormalization&style=social)]
 (https://github.com/TranslatorIIPrototypes/NodeNormalization)
 
-Node normalization takes a CURIE, and returns:
-
-* The preferred CURIE for this entity
-* All other known equivalent identifiers for the entity
-* Semantic types for the entity as defined by the [Biolink Model](https://biolink.github.io/biolink-model/)
+Node normalization takes a CURIE, and returns, the preferred CURIE for this entity, all other known equivalent identifiers for the entity, and semantic types for the entity as defined by the [Biolink Model](https://biolink.github.io/biolink-model/)
 
 * [Node Normalizer wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Node-Normalizer)
 * Open API: https://nodenormalization-sri.renci.org/1.1/docs
