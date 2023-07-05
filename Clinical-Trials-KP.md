@@ -14,10 +14,10 @@
 
 **Regulatory requirement(s) and/or restriction(s) on data use and/or user consideration(s)**: The AACT database is publicly available at https://aact.ctti-clinicaltrials.org/.
 
-**Knowledge Sources Accessed** - 
+**Knowledge Sources Accessed**: 
 * clinicaltrials.gov, via AACT
 
-**Wiki URL** - 
+**Wiki URL**:
 [https://github.com/Hadlock-Lab/Multiomics_ClinicalTrials_KP](https://github.com/Hadlock-Lab/Multiomics_ClinicalTrials_KP)
 
 
