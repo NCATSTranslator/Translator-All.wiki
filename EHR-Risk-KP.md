@@ -10,7 +10,9 @@
 
 **High-level description of data source(s)**: Providence St. Joseph-Swedish Electronic health records, access provided by Providence Swedish Health Alliance ([https://www.providence.org/lp/swedish](https://www.providence.org/lp/swedish))
 
-**Key methodologic metrics provided on edges**: N/A
+**Key methodologic metrics provided on edges**: For each edge, this KG provides the regression coefficient/log odds ratio, p-value, AUROC, total sample size of patients in that model, age range of patients, and the year range of the electronic health records from which data is extracted.    
+
+The KP presents, for each correlation, statistical metrics like the strength of the correlation (Spearman rho), the p-value (Bonferroni-corrected for multiple testing), the number of individuals that contributed to the calculation (N), and details on what stratification was used, if any.
 
 **Regulatory requirement(s) and/or restriction(s) on data use and/or user consideration(s)**: Institute for Systems Biology partnership with Providence/Swedish Health Alliance (please email data-access@isbscience.org for more information) 
 
