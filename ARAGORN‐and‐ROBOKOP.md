@@ -1,6 +1,6 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-## ARAGORN Knowledge Provider Wiki Page
+## ARAGORN and ROBOKOP ARAs
 
 ### Autonomous Relay Agent for Generation Of Ranked Networks (ARAGORN)
 
@@ -74,8 +74,8 @@ The query can be placed in a text file (query.json) and sent to ARAGORN using e.
 
 A usage guide examining the results of this query can be found [here](https://github.com/ranking-agent/aragorn/blob/main/documentation/ARAGORN_Usage.ipynb).
 
-## ROBOKOP
-ARAGORN is thorough - it hits every KP it can that might hold the proverbial needle in the haystack.  This means that it can sometimes be slow.  ROBOKOP uses all the same reasoning and ranking as ARAGORN, but limits its queries to the still-broad ROBOKOP KG, so that it can return much more rapidly, if less comprehensively.
+## Reasoning Over Biomedical Objects linked in Knowledge Oriented Pathways (ROBOKOP)
+ARAGORN is thorough - it hits every KP it can that might hold the proverbial needle in the haystack.  This means that it can sometimes be slow.  ROBOKOP uses all the same reasoning and ranking as ARAGORN, but limits its queries to the still-broad [ROBOKOP KG](https://github.com/NCATSTranslator/Translator-All/wiki/Automat#robokopkg), so that it can return much more rapidly, if less comprehensively.
 
 ## Issue support
 To declare an issue with this software: 
