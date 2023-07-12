@@ -4,7 +4,7 @@
 
 # Overview
 
-[Automat](https://robokop.renci.org/api-docs/docs/category/automat) was created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team. Automat hosts a diverse set of knowledge sources, represented as knowledge graphs (KGs) and derived from largely curated data sources. 
+[Automat](https://robokop.renci.org/api-docs/docs/category/automat) was created by the [Ranking Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Ranking-Agent) team. Automat hosts a diverse set of knowledge sources, represented as knowledge graphs (KGs) and derived largely from curated data sources. 
 
 <!-- Brief tool description ------------------------------------------------------------------------------------------->
 
