@@ -2,12 +2,12 @@
 
 # Description
 
-Services to explore and validate implementations against the Translator standards.
+The SRI Team is tasked with developing and implementing the standards and references necessary to support R&D of the Translator system.
 
 ## Team Contact:
 PIs - Chris Bizon, Chris Mungall, Matt Brush
  
-Max Wang, Abrar Mesbah, Carrie Pasfield, Gaurav Vaidya, Kenny Morton, Yaphet Kebede, Tim Putman, Kevin Schaper, Nomi Harris, Sierra Moxon, Matt Brush, Tursynay Issabekova, Richard Bruskiewich, Stan Ahalt, Jim Balhoff, Kara Fecho. 
+Max Wang, Abrar Mesbah, Carrie Pasfield, Gaurav Vaidya, Kenny Morton, Yaphet Kebede, Tim Putman, Kevin Schaper, Nomi Harris, Sierra Moxon, Tursynay Issabekova, Richard Bruskiewich, Jim Balhoff, Kara Fecho. 
 
 ## SRI Supported Tools
 
