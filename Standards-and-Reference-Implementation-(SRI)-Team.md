@@ -90,8 +90,8 @@ Suppose you have constructed a biolink-compliant knowledge graph, and want to de
 ### SRI Services
 * [SRI Ontology Services wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service)
 
-### SRI Knowledge Graphs
+### SRI Reference Knowledge Graph
 
 Monarch Initiative provides a reference knowledge graph that transforms human and non-human data sources to a Biolink Model compliant knowledge graph.  
 
-* [Shared Knowledge Graphs wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Shared-Knowledge-Graphs)
+* [SRI Reference Knowledge Graph wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Reference-Knowledge-Graph)
