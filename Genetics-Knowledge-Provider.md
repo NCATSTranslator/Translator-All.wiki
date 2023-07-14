@@ -41,9 +41,10 @@ https://genetics-kp.test.transltr.io/genetics_provider/trapi/v1.4/
 
 # Source Code
 
-_GeneticsKP_ https://github.com/broadinstitute/genetics-kp-dev
+* _GeneticsKP_ https://github.com/broadinstitute/genetics-kp-dev
 
 # External Documentation
 
-[Additional Genetics KP documentation in GitGub](https://github.com/broadinstitute/genetics-kp-dev)
-
+* _Additional Genetics KP documentation in GitGub_ https://github.com/broadinstitute/genetics-kp-dev
+* _Gene Level Meta Analysis Method_ https://hugeamp.org:8000/help.html?page=955
+* _Calculating Gene/Disease Probability Method_ https://hugeamp.org:8000/help.html?page=961
