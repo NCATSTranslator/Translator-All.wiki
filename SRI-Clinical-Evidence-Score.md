@@ -6,25 +6,25 @@ The SRI Clinical Evidence Score provides an indication of the degree to which ob
 
 The SRI Clinical Evidence Score is calculated as a weighted average of the natural logarithm of the odds ratio for a disease given a drug. The specific formula is:
 
-`icees-kg: log_odds_ratio = OR1`
+    icees-kg: log_odds_ratio = OR1
 
-`total_sample_size =  N1`
+    total_sample_size =  N1
 
-`weight = W1 = N1/(N1 + N2 + N3)`
+    weight = W1 = N1/(N1 + N2 + N3)
 
-`cohd: log_odds_ratio`
+    cohd: log_odds_ratio
 
-`total_sample_size =  N2`
+    total_sample_size =  N2
 
-`weight = W2 = N2/(N1 + N2 + N3)`
+    weight = W2 = N2/(N1 + N2 + N3)
 
-`multiomics-ehr-risk-provider: log_odds_ratio = OR3`
+    multiomics-ehr-risk-provider: log_odds_ratio = OR3
 
-`total_sample_size =  N3`
+    total_sample_size =  N3
 
-`weight = W3  = N3/(N1 + N2 + N3)`
+    weight = W3  = N3/(N1 + N2 + N3)
 
-`clinical_evidence_score = (W1 * OR1 + W2 * OR2 + W3 * OR3) / (W1 + W2 + W3)`
+    clinical_evidence_score = (W1 * OR1 + W2 * OR2 + W3 * OR3) / (W1 + W2 + W3)
 
 
 A cap of 10 is imposed on the log_odds_ratio for each clinical knowledge provider, and the overall score is normalized [0,1] using the `arc tangent` function.
