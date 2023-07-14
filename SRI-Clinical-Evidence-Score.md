@@ -12,7 +12,7 @@ The SRI Clinical Evidence Score is calculated as a weighted average of the natur
 
     weight = W1 = N1/(N1 + N2 + N3)
 
-    cohd: log_odds_ratio
+    cohd: log_odds_ratio = OR2
 
     total_sample_size =  N2
 
