@@ -6,7 +6,7 @@ PharmacotherapyDB is a catalog of medical indications between small molecule com
 
 PharmacotherapyDB differentiates between disease-modifying and symptomatic treatments. Each indication has been reviewed by multiple physicians. We use standardized vocabularies (the [Disease Ontology](http://disease-ontology.org/) and [DrugBank](http://www.drugbank.ca/)) to facilitate data integration.
 
-Indications were classified by physician curators into three categories:
+### Indications were classified by physician curators into three categories:
 
 DM -- disease modifying
 SYM -- symptomatic
