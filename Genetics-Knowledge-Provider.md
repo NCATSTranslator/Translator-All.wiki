@@ -36,7 +36,7 @@ We bring to the Translator project computational genetics expertise, and using s
 * _ClinGen_	
   * https://clinicalgenome.org/
 * _GWAS Dataset List_ 
-  * Downloaded and normalized 200+ GWAS studies; data is used with Magma gene aggregation method
+  * Downloaded and harmonized 200+ GWAS studies; data is used with Magma gene aggregation method
   * Studies mostly pertaining to metabolic and musculoskeletal diseases
   * https://hugeamp.org:8000/datasets.html
 
