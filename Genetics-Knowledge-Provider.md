@@ -5,7 +5,7 @@
 ## General Description
 We developed the Genetics Knowledge Provider (KP), a knowledge-centric data provider for computation based genetic association results, 
 as part of the NCATS Biomedical Data Translator (“Translator”). The Genetics KP aims to 
-* integrate Genome Wide Association Studies (GWAS) data sources in an unbiased way
+* integrate Genome Wide Association Studies (GWAS) data sources in an unbiased way.
 * provide a curated, unified framework for genetic associations to deepen our understanding of gene/disease biology. 
 
 The Genetics KP takes advantage of broad access to disease specific GWAS datasets, portals, and computational tools, 
