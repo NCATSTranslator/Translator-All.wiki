@@ -22,7 +22,7 @@ We bring to the Translator project computational genetics expertise, and using s
 * Maria Costanzo - Manager, Knowledge Portals
 
 ## Genetics KP Translator Reasoner API
-https://genetics-kp.transltr.io/genetics_provider/trapi/v1.4/
+* https://genetics-kp.transltr.io/genetics_provider/trapi/v1.4/
 
 ## Description of Genetics KP’s data resources
 * _Genebass_ 
