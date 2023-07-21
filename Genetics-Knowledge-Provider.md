@@ -21,11 +21,8 @@ We bring to the Translator project computational genetics expertise, and using s
 * Ryan Koesterer - Senior Computational Analyst
 * Maria Costanzo - Manager, Knowledge Portals
 
-# Interfaces
-
-### Genetics KP Translator Reasoner API
-
-https://genetics-kp.test.transltr.io/genetics_provider/trapi/v1.4/
+## Genetics KP Translator Reasoner API
+https://genetics-kp.transltr.io/genetics_provider/trapi/v1.4/
 
 ## Description of Genetics KP’s data resources
 * _Genebass_ 
@@ -43,20 +40,18 @@ https://genetics-kp.test.transltr.io/genetics_provider/trapi/v1.4/
   * Studies mostly pertaining to metabolic and musculoskeletal diseases
   * https://hugeamp.org:8000/datasets.html
 
-# Computational Tools
-
+## Computational Tools
 * _Magma_ - for Gene/Disease variant pvalue aggregation using GWAS 
   * https://ctg.cncr.nl/software/magma
 * _HuGE Calculator_ - For calculating the probability a gene is associated to a disease using common and rare variants
   * https://hugeamp.org:8000/hugecalculator.html
 
 
-# Source Code
-
+## Source Code
 * _GeneticsKP_ https://github.com/broadinstitute/genetics-kp-dev
 
-# External Documentation
-
+## External Documentation
 * _Additional Genetics KP documentation in GitHub_ https://github.com/broadinstitute/genetics-kp-dev
 * _Gene Level Meta Analysis Method_ https://hugeamp.org:8000/help.html?page=955
 * _Calculating Gene/Disease Probability Method_ https://hugeamp.org:8000/help.html?page=961
+* _Selecting and Processing of GWAS Datasets_ https://hugeamp.org:8000/help.html?page=935
