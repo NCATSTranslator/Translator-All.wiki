@@ -36,7 +36,7 @@ https://genetics-kp.test.transltr.io/genetics_provider/trapi/v1.4/
 
 # Computational Tools
 
-* _Magma_ https://ctg.cncr.nl/software/magma
+* _Magma - for Gene/Disease variant pvalue aggegation usign GWAS_ https://ctg.cncr.nl/software/magma
 
 
 # Source Code
