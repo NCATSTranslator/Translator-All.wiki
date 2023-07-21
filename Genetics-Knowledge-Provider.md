@@ -36,7 +36,7 @@ https://genetics-kp.transltr.io/genetics_provider/trapi/v1.4/
 * _ClinGen_	
   * https://clinicalgenome.org/
 * _GWAS Dataset List_ 
-  * Downloaded and normalized 200+ GWAS studies; data is used in our Magma gene aggregation method
+  * Downloaded and normalized 200+ GWAS studies; data is used with Magma gene aggregation method
   * Studies mostly pertaining to metabolic and musculoskeletal diseases
   * https://hugeamp.org:8000/datasets.html
 
