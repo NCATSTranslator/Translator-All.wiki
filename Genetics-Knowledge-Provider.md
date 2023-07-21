@@ -1,7 +1,8 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# Description
+# Genetics Knowledge Provider (KP)
 
+## General Description
 We developed the Genetics Knowledge Provider (KP), a knowledge-centric data provider for computation based genetic association results, 
 as part of the NCATS Biomedical Data Translator (“Translator”). The Genetics KP aims to 
 * integrate Genome Wide Association Studies (GWAS) data sources in an unbiased way
@@ -13,7 +14,7 @@ procedure to avoid expert bias, including data scouting and recording data prove
 
 We bring to the Translator project computational genetics expertise, and using signal aggregating algorithms and tools to combine genetic signals across GWAS studies.
 
-#_Team Members_
+## Team Members
 * Jason Flannick - Principal Investigator and Team Lead
 * Noel Burt -  Director, Operations and Development, Knowledge Portals
 * Marc Duby (mduby@broadinstitute.org) - Principal Software Engineer - (_contact with questions_)
@@ -26,18 +27,28 @@ We bring to the Translator project computational genetics expertise, and using s
 
 https://genetics-kp.test.transltr.io/genetics_provider/trapi/v1.4/
 
-# Knowledge Sources
-
-* _Genebass_ https://app.genebass.org/
-* _GenCC_ https://thegencc.org/
-* _ClinVar_	https://www.ncbi.nlm.nih.gov/clinvar/
-* _ClinGen_	https://clinicalgenome.org/
-* _GWAS Dataset List_ https://hugeamp.org:8000/datasets.html
+## Description of Genetics KP’s data resources
+* _Genebass_ 
+  * Downloaded loss of function (LoF) gene/disease association data
+  * https://app.genebass.org/
+* _GenCC_ 
+  * Curated gene/disease association statistics
+  * https://thegencc.org/
+* _ClinVar_	
+  * https://www.ncbi.nlm.nih.gov/clinvar/
+* _ClinGen_	
+  * https://clinicalgenome.org/
+* _GWAS Dataset List_ 
+  * Downloaded and normalized 200+ GWAS studies; data is used in our Magma gene aggregation method
+  * Studies mostly pertaining to metabolic and musculoskeletal diseases
+  * https://hugeamp.org:8000/datasets.html
 
 # Computational Tools
 
-* _Magma_ - for Gene/Disease variant pvalue aggregation using GWAS - https://ctg.cncr.nl/software/magma
-* _HUGECal;culator_ - For calculating probability gene is associated to a disease - https://hugeamp.org:8000/help.html?page=961
+* _Magma_ - for Gene/Disease variant pvalue aggregation using GWAS 
+  * https://ctg.cncr.nl/software/magma
+* _HuGE Calculator_ - For calculating the probability a gene is associated to a disease using common and rare variants
+  * https://hugeamp.org:8000/hugecalculator.html
 
 
 # Source Code
