@@ -36,7 +36,8 @@ https://genetics-kp.test.transltr.io/genetics_provider/trapi/v1.4/
 
 # Computational Tools
 
-* _Magma - for Gene/Disease variant pvalue aggegation usign GWAS_ https://ctg.cncr.nl/software/magma
+* _Magma_ - for Gene/Disease variant pvalue aggregation using GWAS - https://ctg.cncr.nl/software/magma
+* _HUGECal;culator_ - For calculating probability gene is associated to a disease - https://hugeamp.org:8000/help.html?page=961
 
 
 # Source Code
