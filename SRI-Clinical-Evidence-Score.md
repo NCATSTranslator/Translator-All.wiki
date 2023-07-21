@@ -27,7 +27,7 @@ The SRI Clinical Evidence Score is calculated as a weighted average of the natur
     clinical_evidence_score = (W1 * OR1 + W2 * OR2 + W3 * OR3) / (W1 + W2 + W3)
 
 
-A cap of 10 is imposed on the |log_odds_ratio| for each clinical knowledge provider in order to avoid skewing the overall score due to extremely high log_odds_ratio values, which are uncommon and often reflect very large sample sizes. Finally, the overall score is normalized [0,1] using the 'logistic normalization` function. The key code block is:
+A cap of 10 is imposed on the |log_odds_ratio| for each clinical knowledge provider in order to avoid skewing the overall score due to extremely high log_odds_ratio values, which are uncommon and often reflect very large sample sizes. Finally, the overall score is normalized [0,1] using the `logistic normalization function` in Python. The key code block is:
 
 `import numpy as np`
 
