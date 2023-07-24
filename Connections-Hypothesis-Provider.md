@@ -16,13 +16,13 @@ Tom Zisk – Developer (Tufts)
 
 Dan Corkill – AI Research Scientist (Tufts)
 
-Keumjoo Kim – Researcher
+Keumjoo Kim – Researcher (Dartmouth)
 
 Chase Yakaboski – Graduate Assistant (Dartmouth)
 
 Gregory Hyde – Graduate Assistant (Dartmouth)
 
-Anthony Ragazzi - Graduate Assistant
+Anthony Ragazzi - Graduate Assistant (Dartmouth)
 
 
 # Interfacing
