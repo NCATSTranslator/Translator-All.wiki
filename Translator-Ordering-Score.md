@@ -15,4 +15,4 @@ The Sugeno Integral uses as input the scores and the importance values for the s
 
 For further details and reading please refer to the following sources below:
 1. [Video Tutorial](https://www.youtube.com/watch?v=467iAANUTvw) 
-2. [Ayub, Muhammed (2009) - Choquet and Sugeno Integral] (https://www.diva-portal.org/smash/get/diva2:833444/FULLTEXT01.pdf) 
+2. [Ayub, Muhammed (2009) - Choquet and Sugeno Integral](https://www.diva-portal.org/smash/get/diva2:833444/FULLTEXT01.pdf) 
