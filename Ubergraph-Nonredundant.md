@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: https://github.com/NCATSTranslator/Translator-All/wiki/Ubergraph
+**URL**: https://github.com/INCATools/ubergraph
