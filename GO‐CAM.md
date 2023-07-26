@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: 
+**URL**: http://geneontology.org/docs/gocam-overview/
