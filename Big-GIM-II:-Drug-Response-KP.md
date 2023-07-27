@@ -40,7 +40,9 @@ knowledge graph standardization and transformation <br />
 
 **External Documentation** (List of urls for documentation sites). <br />
 Deployment repo:https://github.com/IlyaLab/BigGIM/tree/main <br />
-SmartAPI link:https://biothings.ncats.io/biggim_drugresponse_kp 
-Meta graph for individual component: https://github.com/IlyaLab/BigGIM/blob/main/Graph_tables/Graph_table.csv
+SmartAPI link:https://biothings.ncats.io/biggim_drugresponse_kp <br />
+Meta graph for individual component: https://github.com/IlyaLab/BigGIM/blob/main/Graph_tables/Graph_table.csv <br />
+TRAPI ENDPOINT: https://api.bte.ncats.io/v1/smartapi/adf20dd6ff23dfe18e8e012bde686e31/query
+Example for Query: https://github.com/IlyaLab/BigGIM/blob/main/Graph_Query/Query_BigGIM_DrugResponse_KP.ipynb
 
 
