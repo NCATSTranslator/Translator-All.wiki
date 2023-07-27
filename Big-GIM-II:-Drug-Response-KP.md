@@ -38,7 +38,7 @@ knowledge graph standardization and transformation <br />
 [Parser updated in Apr 2022](https://github.com/multiomicsKP/drug_response_kp)
 
 **External Documentation** (List of urls for documentation sites). 
-Deployment repo:https://github.com/IlyaLab/BigGIM/tree/main
+Deployment repo:https://github.com/IlyaLab/BigGIM/tree/main <br />
 SmartAPI link:https://biothings.ncats.io/biggim_drugresponse_kp 
 
 
