@@ -30,7 +30,8 @@ BigGIM II - Gene Gene interactions (expression-based) is an updated version for 
 Update from the tumor-based co-expression: With the updated datasets from TCGA pancan study, we used the new version of gene expression value from the ISB-CGC PanCancer Atlas BigQuery Tables (pancancer-atlas.Filtered.EBpp_AdjustPANCAN_IlluminaHiSeq_RNASeqV2_genExp_filtered) to generate the graph (BigGIM II - Gene Gene interaction (expr-expr)). Gene co-expression correlations were computed using Pearson correlation. Gene expressions with observations in at least 25 samples were taken into consideration. Coefficient and p-value were derived from Pearson correlation analysis. 
 
 * BigGIM II - gene_associated_with_condition_Disease (Disease-Gene)
-It describes which genes are highly frequently mutated in different tumor types using the gene mutation data from TCGA-pancancer. We used TCGA data to quantify the gene mutation frequency at the patient level. Genes with mutation frequency greater than 5% and has mutated samples greater than 5 samples were selected. To further narrow down the genes, we further filtered the gene list according to the identification of cancer driver genes as published in PMID:29625053. Only driver genes were exposed to the MultiomicsBigGIM_DrugResponse_KP as of the version updated in Sep 2022.
+It describes which genes are highly frequently mutated in different tumor types using the gene mutation data from TCGA-pancancer. We used TCGA data to quantify the gene mutation frequency at the patient level. Genes with mutation frequency greater than 5% and has mutated samples greater than 5 samples were selected. To further narrow down the genes, we further filtered the gene list according to the identification of cancer driver genes as published in PMID:29625053. Only driver genes were exposed to the MultiomicsBigGIM_DrugResponse_KP as of the version updated in Sep 2022.<br />
+
 
 **Source Code** - (include links to your source code). See example below
 knowledge graph standardization and transformation <br />
@@ -40,5 +41,6 @@ knowledge graph standardization and transformation <br />
 **External Documentation** (List of urls for documentation sites). <br />
 Deployment repo:https://github.com/IlyaLab/BigGIM/tree/main <br />
 SmartAPI link:https://biothings.ncats.io/biggim_drugresponse_kp 
+Meta graph for individual component: https://github.com/IlyaLab/BigGIM/blob/main/Graph_tables/Graph_table.csv
 
 
