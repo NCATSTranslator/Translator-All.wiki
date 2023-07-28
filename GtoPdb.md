@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: http://www.guidetopharmacology.org/
+**URL**: https://gtexportal.org/home/aboutGTEx
