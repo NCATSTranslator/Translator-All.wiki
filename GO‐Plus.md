@@ -1,5 +1,9 @@
-# Gene Ontology (GO) - Plus
+**Original Source**: GO-Plus
 
-# Description 
+**High-level description of data source(s)**: 
 
-GO-Plus ...
+**Example edge**: 
+
+**License/restrictions**: 
+
+**URL**: http://obofoundry.org/ontology/go.html
