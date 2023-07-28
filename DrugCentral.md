@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: https://drugcentral.org/
+**URL**: https://drugcentral.org/about
