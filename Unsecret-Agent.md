@@ -10,7 +10,7 @@ The core language, using Scheme as the host language, is described in this [shor
 ## Team Contact:
 https://github.com/webyrd
 
-## mediKanren 2.0
+## mediKanren 2.0 Neo
 
 Based on the [miniKanren](http://minikanren.org/) logic programming language for reasoning over Knowledge Graphs.
 
@@ -18,10 +18,12 @@ Based on the [miniKanren](http://minikanren.org/) logic programming language for
 
 <!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
 
-Ingests KGX-formatted static knowledge graphs, originating from KPs and SRI, into a locally managed MediKanren knowledge graph repository.
+Ingests KGX-formatted static knowledge graphs, originating from Knowledge Providers (KPs), into a locally-managed mediKanren knowledge graph repository.
 
-<!-- Following from list extracted from https://docs.google.com/spreadsheets/d/1mLrtcS_7G3-dZk131psKmgf_vch5MQFqM1mUkrsP968/edit?pli=1#gid=166879927 -->
-* [Connections Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Connections-Provider)
+* [KG2](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
+* [ROBOKOP]
+* [TextMiningProvider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider)
+* [Node Normalization](https://nodenormalization-sri.renci.org/docs)
 
 # Source Code
 
