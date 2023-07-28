@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: hhttps://www.ebi.ac.uk/efo/
+**URL**: https://www.ebi.ac.uk/efo/
