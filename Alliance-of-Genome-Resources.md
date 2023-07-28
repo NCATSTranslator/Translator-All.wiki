@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: https://www.alliancegenome.org/
+**URL**: https://www.alliancegenome.org/about-us
