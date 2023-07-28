@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: 
+**URL**: https://www.uniprot.org/
