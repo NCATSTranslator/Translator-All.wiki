@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: http://pantherdb.org/
+**URL**: https://pantherdb.org/about.jsp
