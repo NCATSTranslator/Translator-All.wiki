@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: http://robokopkg.renci.org/browser/
+**URL**: http://robokopkg.renci.org
