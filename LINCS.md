@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: 
+**URL**: https://lincsproject.org/LINCS/about
