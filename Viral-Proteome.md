@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: https://www.ebi.ac.uk/GOA/proteomes
+**URL**: https://www.ebi.ac.uk/GOA/newto
