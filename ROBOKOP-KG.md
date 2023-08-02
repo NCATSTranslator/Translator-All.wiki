@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: http://robokopkg.renci.org
+**URL**: https://robokop.renci.org/api-docs/docs/automat/robokop-kg
