@@ -8,7 +8,7 @@ The core miniKanren language is very simple, with only three logical operators a
 The core language, using Scheme as the host language, is described in this [short, interactive tutorial](http://io.livecode.ch/learn/webyrd/webmk).
 
 ## Team Contact:
-Will Byrd (https://github.com/webyrd) (mailto:webyrd@uab.edu)
+Will Byrd (https://github.com/webyrd) (webyrd@uab.edu)
 
 ## mediKanren 2.0 Neo
 
