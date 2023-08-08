@@ -7,6 +7,11 @@ The name kanren comes from a Japanese word (関連) meaning "relation".
 The core miniKanren language is very simple, with only three logical operators and one interface operator.
 The core language, using Scheme as the host language, is described in this [short, interactive tutorial](http://io.livecode.ch/learn/webyrd/webmk).
 
+The mediKanren Reasoner goes beyond the standard miniKanren language with Datalog-like declarative database features, implemented in Greg Rosenblatt's [dbKanren](https://github.com/gregr/dbKanren) system.
+
+The entire implementation is written in Racket, an offshoot of Scheme, which is a dialect of LISP.
+
+
 ## Team Contact:
 Will Byrd (https://github.com/webyrd) (webyrd@uab.edu)
 
