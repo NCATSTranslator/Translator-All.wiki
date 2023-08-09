@@ -6,9 +6,11 @@ This code computes the novelty score for the results obtained for a 1-H response
 At the first step, the results are distinguished into so called ''known’’ whose resource_id is among inferring sources of 'infores:aragorn', 'infores:arax', 'infores:biothings-explorer', 'infores:improving-agent', 'infores:robokop' otherwise is called  ``unknown’’.
 The Novelty Score considers three factors, namely, FDA Approval, Recency and Molecular structure similarity. 
 1.	Recency:
+
 a.	The list PMID/PMC-ID of publications associated to each drug are collected from the EPC attributes where attribute_type_id is among 'biolink:publications' or 'biolink:Publication' or 'biolink:publication'.
 b.	The PMID/PMC-ID are sent to the API of Text Mining Provider KP returning the publishing date for each publication. 
 The number of publications and age of oldest publication are combined into a Sigmoid function to produce a value for recency for the result. The recency is a floating number between 0 and 1; a very recent drug would have the recency of 1. The computed recency value is used as a base value to be modified by other factors to reach the final Novelty Score.
+
 2.	FDA Approval Status:
 a.	When the result is a drug, we consider if it is either FDA approved or not (including different FDA drug stages) assigned to be 0 and 1, respectively. Please describe here how the values 0 and 1 impact the Novelty Score.
 
