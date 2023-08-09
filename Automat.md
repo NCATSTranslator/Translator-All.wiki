@@ -55,7 +55,7 @@ Add rows as necessary.
 * [STRING DB](https://robokop.renci.org/api-docs/docs/automat/string)<a name="string-db"></a>
 * [SRI Reference KG](https://robokop.renci.org/api-docs/docs/automat/renci-sri-reference-kg)<a name="sri-reference-kg"></a>
 * [Text Mining Provider KG](https://robokop.renci.org/api-docs/docs/automat/text-mining-provider-kg)<a name="text-mining-provider-kg"></a>
-* [Ubergraph](https://robokop.renci.org/api-docs/docs/automat/ubergraph)<a name="ubergraph"></a>
+* [Ubergraph](https://robokop.renci.org/api-docs/docs/automat/ubergraph)<a name="ubergraph"></a> *Also see , https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Ontology-Service 
 * [Viral Proteome](https://robokop.renci.org/api-docs/docs/automat/viral-proteome)<a name="viral-proteome"></a>
 
 
