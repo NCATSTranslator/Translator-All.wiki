@@ -8,7 +8,7 @@
 
 **Example**: The Multiomics EHR Risk KG shows that when performing a logistic regression model with outcome Cerebral ischemia on an adult population of ~ 10001614 patients during 2020 - 2022 from Providence/Swedish electronic health records, amiodarone is associated with increased likelihood of hyperosthenuria, with a log odds ratio of 0.028 (AUROC of 0.956, p-value of 0.387). 
 
-**High-level description of data source(s)**: Providence St. Joseph-Swedish Electronic health records, access provided by Providence Swedish Health Alliance ([https://www.providence.org/lp/swedish](https://www.providence.org/lp/swedish))
+**High-level description of data source(s)**: Providence St. Health Systems and affiliaties (PSHA) serves patients across seven states though 51 hospitals and 1085 clinics. Data from electronic records was analysed to determine patterns between medical conditions and drug taken by patients with those conditions.
 
 **Key methodologic metrics provided on edges**: For each edge, this KG provides the regression coefficient/log odds ratio, p-value, AUROC, total sample size of patients in that model, age range of patients, and the year range of the electronic health records from which data is extracted.    
 
