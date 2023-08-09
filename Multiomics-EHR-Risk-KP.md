@@ -1,7 +1,7 @@
 # also known as EHR Clinical Risk KP
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-The EHR Clinical Risk KP is created and maintained by the [Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider) team from the Institute for Systems Biology in Seattle, WA. Through a partnership with Providence/Swedish Health Services and Institute for Systems Biology, we are able to work with over 28 million EHRs from patients spanning 52 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, Oregon, Washington, Texas, and New Mexico. We use these records to train a large collection of interpretable machine learning models which are integrated into a single large Knowledge Graph, with directed edges pointing from risk factors to specific outcomes (diseases, phenotype, or medication exposure).
+The EHR Clinical Risk KP is created and maintained by the [Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider) team from the Institute for Systems Biology in Seattle, WA. Through a partnership with Providence/Swedish Health Services and Institute for Systems Biology, we are able to work with over 28 million EHRs from patients spanning 51 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, Oregon, Washington, Texas, and New Mexico. We use these records to train a large collection of interpretable machine learning models which are integrated into a single large Knowledge Graph, with directed edges pointing from risk factors to specific outcomes (diseases, phenotype, or medication exposure).
 
 ### The Graph
 
