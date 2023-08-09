@@ -12,10 +12,10 @@ The Novelty Score considers three factors, namely, FDA Approval, Recency and Mol
 
 The number of publications and age of oldest publication are combined into a Sigmoid function to produce a value for recency for the result. The recency is a floating number between 0 and 1; a very recent drug would have the recency of 1. The computed recency value is used as a base value to be modified by other factors to reach the final Novelty Score.
 
-1. **FDA Approval Status**:
+2. **FDA Approval Status**:
   - When the result is a drug, we consider if it is either FDA approved or not (including different FDA drug stages) assigned to be 0 and 1, respectively. Please describe here how the values 0 and 1 impact the Novelty Score.	
 
-1. **Molecular Structure Similarity**:
+3. **Molecular Structure Similarity**:
 
 When the result is a drug, the molecular similarity is computed by comparing the drug in the result against all drugs indicated in lookup (known) results produced for the same query. a pervasive concept in chemistry, it is essential to many aspects of chemical reasoning and analysis. It computes a drug entity’s pairwise structure similarity to prior drug entities. This is computed as follows:
   - The drug entity’s ID is sent to the API of Molecular Data Provider KP to extract the Simplified Molecular-Input Line-Entry system (SMILE)
