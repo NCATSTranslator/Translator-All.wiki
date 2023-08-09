@@ -3,7 +3,7 @@
 # Description
 
 This code computes the novelty score for the results obtained for a 1-H response.
-At the first step, the results are distinguished into so called ``known’’ whose resource_id is among inferring sources of 'infores:aragorn', 'infores:arax', 'infores:biothings-explorer', 'infores:improving-agent', 'infores:robokop' otherwise is called  ``unknown’’.
+At the first step, the results are distinguished into so called ''known’’ whose resource_id is among inferring sources of 'infores:aragorn', 'infores:arax', 'infores:biothings-explorer', 'infores:improving-agent', 'infores:robokop' otherwise is called  ``unknown’’.
 The Novelty Score considers three factors, namely, FDA Approval, Recency and Molecular structure similarity. 
 1.	Recency:
 a.	The list PMID/PMC-ID of publications associated to each drug are collected from the EPC attributes where attribute_type_id is among 'biolink:publications' or 'biolink:Publication' or 'biolink:publication'.
@@ -17,5 +17,5 @@ b.
 3.	Molecular Structure Similarity:
 When the result is a drug, the molecular similarity is computed by comparing the drug in the result against all drugs indicated in lookup (known) results produced for the same query. a pervasive concept in chemistry, it is essential to many aspects of chemical reasoning and analysis. It computes a drug entity’s pairwise structure similarity to prior drug entities. This is computed as follows:
 a.	The drug entity’s ID is sent to the API of Molecular Data Provider KP to extract the Simplified Molecular-Input Line-Entry system (SMILE)
-b.	The RDKI (open-source Cheminformatics software) is used to calculate the pairwise similarity between two drug entities by calculating the Jaccard coefficient. Finally, the global similarity in our study would be the highest similarity score between the target drug entity against the other existing ``known’’ drugs. The similarity score is a floating number between 0 and 1 where score 1 represents the score between two completely similar molecules. 
+b.	The RDKI (open-source Cheminformatics software) is used to calculate the pairwise similarity between two drug entities by calculating the Jaccard coefficient. Finally, the global similarity in our study would be the highest similarity score between the target drug entity against the other existing ''known’’ drugs. The similarity score is a floating number between 0 and 1 where score 1 represents the score between two completely similar molecules. 
 ...
