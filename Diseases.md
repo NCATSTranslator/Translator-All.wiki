@@ -1,9 +1,9 @@
 **Original Source**: Diseases
 
-**High-level description of data source(s)**: 
+**High-level description of data source(s)**: Disease-gene associations mined from literature
 
 **Example edge**: 
 
 **License/restrictions**: 
 
-**URL**: https://pharos.nih.gov/about
+**URL**: https://diseases.jensenlab.org/About
