@@ -12,7 +12,8 @@ The Novelty Score considers three factors, namely, FDA Approval, Recency and Mol
 1. **Recency**:
   - The list PMID/PMC-ID of publications associated to each drug are collected from the EPC attributes where attribute_type_id is among 'biolink:publications' or 'biolink:Publication' or 'biolink:publication'.
   - The PMID/PMC-ID are sent to the API of Text Mining Provider KP returning the publishing date for each publication.
-  The number of publications and age of oldest publication are combined into a Sigmoid function to produce a value for recency for the result. The recency is a floating number between 0 and 1; a very recent drug would have the recency of 1. The computed recency value is used as a base value to be modified by other factors to reach the final Novelty Score.
+  
+The number of publications and age of oldest publication are combined into a Sigmoid function to produce a value for recency for the result. The recency is a floating number between 0 and 1; a very recent drug would have the recency of 1. The computed recency value is used as a base value to be modified by other factors to reach the final Novelty Score.
 
 
 2. **FDA Approval Status**:
