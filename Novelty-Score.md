@@ -25,7 +25,6 @@ When the result is a drug, the molecular similarity is computed by comparing the
 3. **FDA Approval Status**:
   - When the result is a drug, we consider if it is either FDA approved or not (including different FDA drug stages) assigned to be 0 and 1, respectively. The novelty score of a drug entity with FDA approval, reduced by 0.85 coefficient.
 
-
 The calculation of the Novelty Score for each drug entity begins with evaluating recency, which takes into account the number of associated publications and the age of the oldest publication. Subsequently, the impact of molecular similarity and FDA approval status is applied to modify the initial Novelty Score. Specifically, if the molecular similarity is below 0.5, indicating a relatively unique molecule, the Novelty Score receives a boost via a coefficient. However, if the drug entity possesses FDA approval, the Novelty Score is reduced by a coefficient of 0.85.
 In cases where recency calculation is not feasible for a particular drug entity, the base of the Novelty Score is established using molecular similarity.
 ...
