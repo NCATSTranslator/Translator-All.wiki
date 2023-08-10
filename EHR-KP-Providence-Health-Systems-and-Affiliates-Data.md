@@ -1,0 +1,1 @@
+Providence Health Systems and Affiliates (PSHA) cares for over 28 million patients through 51 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, New Mexico, Oregon, Texas, and Washington. We use these records to train a large collection of interpretable machine learning models which are integrated into a single large knowledge graph.
