@@ -19,7 +19,7 @@ The number of publications and age of oldest publication are combined into a Sig
 2. **Molecular Structure Similarity**:
 
 When the result is a drug, the molecular similarity is computed by comparing the drug in the result against all drugs indicated in lookup (known) results produced for the same query. a pervasive concept in chemistry, it is essential to many aspects of chemical reasoning and analysis. It computes a drug entity’s pairwise structure similarity to prior drug entities. This is computed as follows:
-  - The drug entity’s ID is sent to the API of [Molecular Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider) KP to extract the Simplified Molecular-Input Line-Entry system (SMILE)
+  - The drug entity’s ID is sent to the API of [Molecular Data Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Molecular-Data-Provider) KP to extract the Simplified Molecular-Input Line-Entry system (SMILE).
   - [Open-source Cheminformatics software (RDKit)](https://www.rdkit.org/) is used to calculate the pairwise similarity between two drug entities by calculating the Jaccard coefficient. Finally, the global similarity in our study would be the highest similarity score between the target drug entity against the other existing ``known’’ drugs. The similarity score is a floating number between 0 and 1 where 1 represents the score between two completely similar molecules. Indicate how it modified the base recency number.
 
 3. **FDA Approval Status**:
