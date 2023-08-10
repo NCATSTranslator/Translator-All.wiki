@@ -6,7 +6,7 @@ The Electronic Health Record (EHR) Clinical KP is created and maintained by the 
 ### The Graph
 
 ### Data
-[Data] (https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Data)
+[Data](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Data)
 
 #### Clinical Risk Predicates
 * associated_with_increased_likelihood_of
