@@ -8,7 +8,7 @@ The Electronic Health Record (EHR) Clinical KP is created and maintained by the 
 
 **Example**: This KP provides information derived from usage patterns of medication use in regular healthcare. For example, methylprednisone is associated with multiple sclerosis.
 
-**High-level description of data source(s)**: Providence Health Systems and Affiliates (PSHA), which cares for patients through 51 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, New Mexico, Oregon, Texas, and Washington. We conduct analysis under IRB-approved protocols using data from over 28 million EHRs. We use these records to train a large collection of interpretable machine learning models which are integrated into a single large knowledge graph.
+**High-level description of data source(s)**: Providence Health Systems and Affiliates (PSHA), which cares for patients through 51 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, New Mexico, Oregon, Texas, and Washington. We conduct analysis under IRB-approved protocols using data from over 28 million EHRs. We develop interpretable machine learning models to analysis associations between medical conditions and patterns of medication use. The associations observed from those models are integrated into a knowledge graph.
 
 **Key methodologic metrics provided on edges**: For each edge, this KG provides the regression coefficient/log odds ratio, confidence interval, p-value, AUROC, total sample size of patients in that model, age range of patients, and the year range of the electronic health records from which data is extracted.    
 
