@@ -1,10 +1,12 @@
-# SRI Novelty Score
+# Novelty Score
 
 # Description
 
-This code computes the novelty score for the results obtained for a 1-H response.
-At the first step, the results are distinguished into so called ''known’’ whose resource_id is among inferring sources of 'infores:aragorn', 'infores:arax', 'infores:biothings-explorer', 'infores:improving-agent', 'infores:robokop' otherwise is called  ``unknown’’.
-The Novelty Score considers three factors, namely, FDA Approval, Recency and Molecular structure similarity. 
+This code computes the novelty score for the results obtained for a 1 hop response. This is computed inside the [SRI answer appraiser](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI)-Team).
+The Novelty Score calculation would be skipped for a drug entity with available [Clinical Evidence](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Clinical-Evidence-Score). 
+At the first step, the results are distinguished into so called ``known’’ whose resource_id is among inferring sources of 'infores:aragorn', 'infores:arax', 'infores:biothings-explorer', 'infores:improving-agent', 'infores:robokop' otherwise is called  ``unknown’’.
+The Novelty Score considers three factors, namely, FDA Approval, Recency and Molecular structure similarity.
+
 1. **Recency**:
 
   - The list PMID/PMC-ID of publications associated to each drug are collected from the EPC attributes where attribute_type_id is among 'biolink:publications' or 'biolink:Publication' or 'biolink:publication'.
