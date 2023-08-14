@@ -43,7 +43,7 @@ Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sin
   * Drug-induced liver injury
   * Coronavirus infection
 
-## Knowledge Sources Supporting Use Cases
+## Supporting Data Sources
 
 * [UNC Health electronic health record system data](https://www.unchealthcare.org/)
 * [NIEHS Personalized Environment and Genes Study (PEGS) participant data (formerly known as Environmental Polymorphisms Registry](https://www.niehs.nih.gov/research/clinical/studies/pegs/index.cfm)
