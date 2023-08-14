@@ -45,7 +45,7 @@ Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sin
 
 ## Supporting Data Sources
 
-* [UNC Health electronic health record system data](https://www.unchealthcare.org/)
+* [UNC Health Carolina Data Warehouse for Health data](https://tracs.unc.edu/index.php/services/informatics-and-data-science/cdw-h)
 * [NIEHS Personalized Environment and Genes Study (PEGS) participant data (formerly known as Environmental Polymorphisms Registry](https://www.niehs.nih.gov/research/clinical/studies/pegs/index.cfm)
 * [DILI Network participant data](https://repository.niddk.nih.gov/studies/dilin/)
 * [US Environmental Protection Agency airborne pollutant exposures data](https://www.epa.gov/hesc/rsig-related-downloadable-data-files)
