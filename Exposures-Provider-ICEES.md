@@ -45,16 +45,16 @@ Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sin
 
 ## Supporting Data Sources
 
-* [UNC Health Carolina Data Warehouse for Health data](https://tracs.unc.edu/index.php/services/informatics-and-data-science/cdw-h)
-* [NIEHS Personalized Environment and Genes Study (PEGS) participant data (formerly known as Environmental Polymorphisms Registry](https://www.niehs.nih.gov/research/clinical/studies/pegs/index.cfm)
-* [DILI Network participant data](https://repository.niddk.nih.gov/studies/dilin/)
-* [US Environmental Protection Agency airborne pollutant exposures data](https://www.epa.gov/hesc/rsig-related-downloadable-data-files)
-* [US Department of Transportation, Federal Highway Administration, Highway Performance Monitoring System major roadway/highway exposures data](http://www.fhwa.dot.gov/policyinformation/travel_monitoring/pubs/aadt/)
-* [US Census Bureau TIGER/line roadway data](http://www.census.gov/geo/maps-data/data/tiger-line.html)
-* [US Census Bureau American Community Survey socio-economic exposures data](https://www.census.gov/programs-surveys/acs/data.html)
-* [NC Department of Environmental Quality concentrated animal feeding operations (CAFO) exposures data](https://deq.nc.gov/cafo-map)
-* [NC Department of Environmental Quality landfill exposures data](https://www.nconemap.gov/datasets/ncdenr::active-permitted-landfills/about)
-* [National Center for Education Statistics public school exposures data](https://nces.ed.gov/datatools/) [not yet integrated]
+* [UNC Health Carolina Data Warehouse for Health (CDWH) data](https://tracs.unc.edu/index.php/services/informatics-and-data-science/cdw-h) - The CDWH is UNC Health's research copy of their EPIC electronic health record system. Select patient datasets from the CDWH support ICEES.
+* [NIEHS Personalized Environment and Genes Study (PEGS) participant data (formerly known as Environmental Polymorphisms Registry] (https://www.niehs.nih.gov/research/atniehs/labs/crb/studies/pegs/index.cfm) - PEGS is a survey-based collection of studies on roughly 20,000 participants. Select PEGS datasets support ICEES.
+* [DILI Network participant data](https://dilin.org/) - The DILI Network maintains longitudinal datasets on participants with confirmed diagnoses of drug-induced liver injury (DILI). Select datasets from the DILI Network support ICEES.
+* [US Environmental Protection Agency airborne pollutant exposures data](https://www.epa.gov/cmaq) - The US EPA maintains a collection of model-derived estimates of airborne pollutant exposures at varying spatial and temporal resolution. ICEES exposes data on a subset of available airborne pollutants such as PM2.5 and ozone.
+* [US Department of Transportation (DOT), Federal Highway Administration (FHA), Highway Performance Monitoring System (HPMS) major roadway/highway exposures data](https://www.fhwa.dot.gov/policyinformation/hpms.cfm) - ICEES exposes US DOT data on major roadway/highway exposures, including point estimates of residential distance from a major roadway or highway.
+* [US Census Bureau TIGER/line roadway data](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) - ICEES also exposes US Census Bureau data on major roadway/highway exposures. These data are used to supplement the US DOT data. 
+* [US Census Bureau American Community Survey (ACS) socio-economic exposures data](https://www.census.gov/programs-surveys/acs/data.html) - The US Census Bureau's ACS is a 5-year survey sample from the decennial nationwide US census. ICEES exposes data on a subset of the available ACS estimates, including estimated residential density, household median income, household access to health insurance, etc.
+* [NC Department of Environmental Quality (DEQ) concentrated animal feeding operations (CAFO) exposures data](https://deq.nc.gov/cafo-map) - North Carolina's DEQ maintains data on the location of all registered CAFOs across the state. ICEES exposes point estimates of residential distance from the nearest CAFO. 
+* [NC Department of Environmental Quality (DEQ) landfill exposures data](https://www.nconemap.gov/datasets/ncdenr::active-permitted-landfills/about) - North Carolina's DEQ maintains data on the location of all registered active and inactive landfills across the state. ICEES exposes point estimates of residential distance from the nearest landfill. 
+* [National Center for Education Statistics public school exposures data](https://nces.ed.gov/) [not yet integrated] - The National Center for Education Statistics maintains nationwide data on public schools, including data on age of building, water supply, history of lead and asbestos, etc. The Exposures Provider team plans to incorporate these data into ICEES, thereby providing public school exposure estimates for minor children and supporting differential analysis of health outcomes at school versus at home.
 
 ## Terms and Conditions of Use
 
