@@ -18,7 +18,7 @@ https://translator.broadinstitute.org/molecular_data_provider/api
 
 ### Translator Reasoner API
 
-https://translator.broadinstitute.org/molepro/trapi/v1.0/ui/
+https://translator.broadinstitute.org/molepro/trapi/v1.4/ui/
 
 # Knowledge Sources
 
@@ -44,6 +44,9 @@ https://translator.broadinstitute.org/molepro/trapi/v1.0/ui/
 * _BigGIM_	http://biggim.ncats.io/api/	
 * _MSigDB_	https://www.gsea-msigdb.org/gsea/msigdb/index.jsp	
 * _STRING_	https://string-db.org/	
+* _BindingBD_	https://www.bindingdb.org/
+* _SIDER_	http://sideeffects.embl.de/
+* _PharmGKB_	https://www.pharmgkb.org/
 
 
 For additional details about ingested data source see [Catalog of MolePro knowledge sources](https://translator.broadinstitute.org/molecular_data_provider/transformers) (JSON formatted output).
