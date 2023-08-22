@@ -1,9 +1,9 @@
-**Original Source**: Uberon
+### Uberon
 
-**High-level description of data source(s)**: 
+**Website**: https://obofoundry.org/ontology/uberon.html
 
-**Example edge**: 
+**High-level description of data source(s)**: Uberon is an integrated cross-species ontology covering anatomical structures in animals.
 
-**License/restrictions**: 
+**Example record**: [hyoepiglottic muscle attaches to epiglottis](http://purl.obolibrary.org/obo/UBERON_0011312)
 
-**URL**: http://www.obofoundry.org/ontology/uberon.html
+**License/restrictions**: [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/), as stated on its [website](https://obofoundry.org/ontology/uberon.html)
