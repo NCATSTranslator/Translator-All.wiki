@@ -2,7 +2,7 @@
 
 **Website**: https://hpo.jax.org/app/
 
-**High-level description of data source(s)**: The Human Phenotype Ontology (HPO) provides a standardized vocabulary of phenotypic abnormalities encountered in human disease. The HPO currently contains over 13,000 terms arranged in a directed acyclic graph and are connected by is-a (subclass-of) edges, such that a term represents a more specific or limited instance of its parent term(s). All relationships in the HPO are is-a relationships, i.e. simple class-subclass relationships. For instance, [Abnormal lens morphology](https://hpo.jax.org/app/browse/term/HP:0000517) is-a [Abnormal eye morphology](https://hpo.jax.org/app/browse/term/HP:0012372). The relationships are transitive, meaning that they are inherited up all paths to the root. [Phenotypic abnormality](https://hpo.jax.org/app/about/https:/hpo.jax.org/app/browse/term/HP:0000118) is the main subontology of the HPO and contains descriptions of clinical abnormalities. Additional subontologies are provided to describe inheritance patterns, onset/clinical course and modifiers of abnormalities.
+**High-level description of data source(s)**: The Human Phenotype Ontology (HPO) provides a standardized vocabulary of phenotypic abnormalities encountered in human disease.
 
 **Example record**: ["Cataract"](https://hpo.jax.org/app/browse/term/HP:0000518) is-a "Abnormal lens morphology" (see Hierarchy section of the linked webpage).
 
