@@ -6,4 +6,4 @@
 
 **Example record**: [IDO1 and estradiol are found together in multiple pathway figures](https://pfocr.wikipathways.org/search.html?query=IDO1%20estradiol)
 
-**License/restrictions**: CC0 “No Rights Reserved”, as stated on the bottom section of their [website](https://pfocr.wikipathways.org/)
+**License/restrictions**: [CC0 “No Rights Reserved”](https://creativecommons.org/share-your-work/public-domain/cc0/), as stated on the bottom section of their [website](https://pfocr.wikipathways.org/)
