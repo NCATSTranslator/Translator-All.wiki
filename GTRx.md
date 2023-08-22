@@ -6,7 +6,7 @@
 
 **Example record**: [Dantrolene is a mainstay of treatment in an acute episode for patients with MALIGNANT HYPERTHERMIA (SUSCEPTIBILITY TO, 1)](https://gtrx.rbsapp.net/?q=MALIGNANT%20HYPERTHERMIA,%20SUSCEPTIBILITY%20TO,%201) 
 
-**License/restrictions**: GTRx is publicly available for research use at present, as stated in the Discussion section of the paper (open-access): https://www.nature.com/articles/s41467-022-31446-6.
+**License/restrictions**: Not stated. GTRx is publicly available for research use at present, as stated in the Discussion section of the paper (open-access): https://www.nature.com/articles/s41467-022-31446-6.
 
 The text of the consent pop-up that appears when first accessing the website is included below:
 
