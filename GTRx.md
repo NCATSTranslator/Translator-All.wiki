@@ -1,6 +1,6 @@
 ### GTRx
 
-**Website**: https://gtrx.rbsapp.net/about.html
+**Website**: https://gtrx.radygenomiclab.com
 
 **High-level description of data source(s)**: The Genome-to-Treatment (GTRx™) system is a virtual, automated system for acute management guidance for seriously ill newborns, infants and children with newly diagnosed genetic diseases. One component of this system is the linked website, which is an information resource for genetic diseases and their available treatment options, which may include therapeutics, dietary changes, surgery, medical devices or other interventions. For more info, see the paper (open-access): https://www.nature.com/articles/s41467-022-31446-6.
 
