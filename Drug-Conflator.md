@@ -15,3 +15,5 @@ Given the RxCUI lists of two query cureis, we provide two metrics to determine h
 
     Jaccard Similarity $$ JS(A, B) = |A ∩ B| / |A ∪ B| $$
     Max Containment $$ MC(A, B) = |A ∩ B| / min(|A|, |B|) $$ where A is the RxCUI list of curie1 and B is the RxCUI list of curie2.
+
+To review code, see https://github.com/RTXteam/DrugConflator.
