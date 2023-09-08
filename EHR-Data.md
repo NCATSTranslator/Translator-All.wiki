@@ -1,1 +1,3 @@
+The [Electronic Health Record (EHR) Clinical KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHR-Risk-KP) is created and maintained by the [Multiomics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Provider) team from the Institute for Systems Biology in Seattle, WA.
+
 Providence Health Systems and Affiliates (PSHA), cares for patients through 51 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, New Mexico, Oregon, Texas, and Washington. We conduct analyses under IRB-approved protocols using data from over 28 million EHRs.
