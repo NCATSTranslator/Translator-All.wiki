@@ -6,4 +6,4 @@
 
 **Example record**: [GSK4069889 treats Non-small-cell lung cancer [ICD-11: 2C25]](https://db.idrblab.net/ttd/data/drug/details/dzw53x)
 
-**License/restrictions**: 
+**License/restrictions**: Not stated. [This abstract](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8728281/) has the line "The database is accessible without login requirement at: https://idrblab.org/ttd/."
