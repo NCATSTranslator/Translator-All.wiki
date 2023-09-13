@@ -7,7 +7,7 @@ The Electronic Health Record (EHR) Clinical KP is created and maintained by the 
 The [Data](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Clinical-KP-Data) consists of over 28 million EHR records Providence Health Systems and Affiliates (PSHA), which cares for patients through 51 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, New Mexico, Oregon, Texas, and Washington. 
 
 ### The Graph
-[EHR KP](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
+[EHR KP](https://github.com/NCATSTranslator/Translator-All/blob/master/EHR_KP_ceda_tools_workflow7_ps.png)
 
 #### Clinical Risk Predicates
 * associated_with_increased_likelihood_of
