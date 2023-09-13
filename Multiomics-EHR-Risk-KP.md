@@ -7,7 +7,7 @@ The Electronic Health Record (EHR) Clinical KP is created and maintained by the 
 The [Data](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Clinical-KP-Data) consists of over 28 million EHR records Providence Health Systems and Affiliates (PSHA), which cares for patients through 51 hospitals and 1085 clinics across seven states in the US, including Alaska, California, Montana, New Mexico, Oregon, Texas, and Washington. 
 
 ### The Graph
-[EHR KP](https://github.com/NCATSTranslator/Translator-All/blob/master/EHR_KP_ceda_tools_workflow7_ps.png)
+[EHR KP](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
 
 #### Clinical Risk Predicates
 * associated_with_increased_likelihood_of
@@ -21,11 +21,9 @@ Features are indicated by a binary (0/1) for whether or not they are present in 
 * Disease nodes use Monarch Disease Ontology (MONDO) or Human Phenotype Ontology (HPO) identifiers, depending on the nature of the disease.
 * Medication nodes use CHEMBL or CHEBI identifiers, depending on the nature of the medication.
 * Laboratory results use the [LOINC2HPO](https://hpo.jax.org/app/tools/loinc2hpo) tool to map LOINC codes to HPO identifiers.
-* Edge weights are given by <img src="https://github.com/NCATSTranslator/Translator-All/files/6379809/bm_theta.pdf" width=10> as explained above.
-* Edge predicates for model A are "associated_with_increased_likelihood_of" if the coefficient is positive and "associated_with_decreased_likelihood_of" if the coefficient is negative.
-* Edge predicates for model B are "associated_with_risk_for" and "biolink:related_to"
+* Edge predicates are "associated_with_increased_likelihood_of" if the coefficient is positive and "associated_with_decreased_likelihood_of" if the coefficient is negative.
 
-<img src="https://github.com/NCATSTranslator/Translator-All/blob/master/EHR_KP_ceda_tools_workflow7.png">
+<img src="https://github.com/NCATSTranslator/Translator-All/blob/master/EHR_KP_ceda_tools_workflow7_ps.png">
 
 ## [KP Associations and Evidence/Provenance Requirements](https://docs.google.com/spreadsheets/d/1WDkqNMhy7aer_3-JB4SCVhp1MZeFYZjCnYuRCnoZguo/edit#gid=1484827769)
 [Clinical KP use cases](https://docs.google.com/document/d/1zJdVFrbM5sQnDrxcsAXmhVMcFDTmjznPQIy_sPRyN5E/edit)
