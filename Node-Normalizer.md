@@ -21,12 +21,12 @@ can be easily incorporated.
 ## Basic Usage
 
 The Node Normalizer contains both TRAPI and non-TRAPI interfaces.   The simplest usage is to send a curie (or a list of curies to the `/get_normalized_nodes` endpoint.  There are both GET and POST versions of this function (Note the use of the version number in the path.
-This version will change over time. The current version, as of May 2021, is **1.1**).
+This version will change over time. The current version, as of Sep 2023, is **1.3**).
 
 CURL Example:
 ```
 curl -X 'GET' \
-  'https://nodenormalization-sri.renci.org/1.1/get_normalized_nodes?curie=MESH%3AD014867' \                    
+  'https://nodenormalization-sri.renci.org/1.3/get_normalized_nodes?curie=MESH%3AD014867' \                    
   -H 'accept: application/json'
 ```
 
@@ -54,7 +54,7 @@ Response:
   }
 }
 ```
-
+<!-- AS 2023-09-12: I don't think the /response endpoint exists in 1.3 anymore?
 ## TRAPI Interface
 
 The endpoint above can be used to send individual identifiers to be normalized.  Additionally, the Node Normalizer can accept a TRAPI message at its `/response` endpoint.  It will then normalize each node in the Knowledge Graph portion of the TRAPI message, and update the results as well.
@@ -263,6 +263,7 @@ Response:
    "status" : null
 }
 ```
+-->
 
 ## Further Usage Documentation
 
@@ -279,7 +280,7 @@ For reporting or reviewing issues related to Node Normalization, visit the [Gith
 
 # Links
 
-* **Live Interface** https://nodenormalization-sri.renci.org/1.1/docs
+* **Live Interface** https://nodenormalization-sri.renci.org/1.3/docs
 * **Github Repository** https://github.com/TranslatorSRI/NodeNormalization
 * **SmartAPI Registry** http://smart-api.info/registry?q=95b84739a360f89aff4ea1364c2ac242
 
