@@ -23,7 +23,7 @@ Features are indicated by a binary (0/1) for whether or not they are present in 
 * Laboratory results use the [LOINC2HPO](https://hpo.jax.org/app/tools/loinc2hpo) tool to map LOINC codes to HPO identifiers.
 * Edge predicates are "associated_with_increased_likelihood_of" if the coefficient is positive and "associated_with_decreased_likelihood_of" if the coefficient is negative.
 
-<img src="https://github.com/NCATSTranslator/Translator-All/blob/master/EHR_KP_ceda_tools_workflow7_ps.png">
+<img src="https://github.com/NCATSTranslator/Translator-All/blob/master/EHR_KP_ceda_tools_workflow7_ps2.png">
 
 ## [KP Associations and Evidence/Provenance Requirements](https://docs.google.com/spreadsheets/d/1WDkqNMhy7aer_3-JB4SCVhp1MZeFYZjCnYuRCnoZguo/edit#gid=1484827769)
 [Clinical KP use cases](https://docs.google.com/document/d/1zJdVFrbM5sQnDrxcsAXmhVMcFDTmjznPQIy_sPRyN5E/edit)
