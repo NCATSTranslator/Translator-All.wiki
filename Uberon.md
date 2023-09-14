@@ -2,7 +2,7 @@
 
 **Website**: https://obofoundry.org/ontology/uberon.html
 
-**High-level description of data source(s)**: Uberon is an integrated cross-species ontology covering anatomical structures in animals.
+**Description**: Uberon is an integrated cross-species ontology covering anatomical structures in animals.
 
 **Example record**: [hyoepiglottic muscle attaches to epiglottis](http://purl.obolibrary.org/obo/UBERON_0011312)
 
