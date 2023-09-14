@@ -1,6 +1,6 @@
 **Original Source**: Service Provider / BioThings Explorer
 
-**Description**: This is an endpoint that supports query of Service Provider's SmartAPI Knowledge Provider APIs (that have x-bte annotation) as individual Translator Reasoner API services.
+**Description**: This edge was derived from query of Service Provider's SmartAPI endpoints (those with x-bte annotation) by way of individual Translator Reasoner API queries.
 
 **Example edge**: N/A
 
