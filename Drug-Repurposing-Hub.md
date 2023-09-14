@@ -6,4 +6,4 @@
 
 **License/restrictions**: 
 
-**URL**: https://repo-hub.broadinstitute.org/repurposing; https://repo-hub.broadinstitute.org/repurposing#about
+**URL**: https://repo-hub.broadinstitute.org/repurposing; https://repo-hub.broadinstitute.org/repurposing#about; https://clue.io/repurposing
