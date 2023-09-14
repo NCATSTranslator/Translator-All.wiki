@@ -1,6 +1,6 @@
 **Original Source**: Diseases
 
-**High-level description of data source(s)**: Disease-gene associations mined from literature
+**Description**: Disease-gene associations mined from literature
 
 **Example edge**: 
 
