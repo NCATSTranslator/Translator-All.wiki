@@ -2,7 +2,7 @@
 
 # Description
 
-The SRI Ontology Service (aka, "SRI Ontology KP" or "SRI Ontology KG") provides a TRAPI service interface to an integrated collection of bio-ontologies. Inter-concept relations have been precomputed using an OWL reasoner and stored in the [UberGraph](https://github.com/INCATools/ubergraph) RDF triplestore. Mappings from the Biolink Model to ontology classes and properties are used to query ontology relations as TRAPI edges.
+The SRI Ontology Service (aka, "SRI Ontology KP" or "SRI Ontology KG") provides a Translator Reasoner API service interface to an integrated collection of bio-ontologies. Inter-concept relations have been precomputed using an OWL reasoner and stored in the [UberGraph](https://github.com/INCATools/ubergraph) RDF triplestore. Mappings from the Biolink Model to ontology classes and properties are used to query ontology relations as TRAPI edges.
 
 # Usage
 
