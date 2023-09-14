@@ -1,6 +1,6 @@
 **Original Source**: [DGIdb](https://www.dgidb.org/)
 
-**High-level description of data source(s)**: DGIdb provides information on drug-gene interactions and the druggable genome, mined from over thirty trusted sources 
+**Description**: DGIdb provides information on drug-gene interactions and the druggable genome, mined from over thirty trusted sources 
 
 **Example record**: Imatinib inhitibs KIT according to FDA
 
