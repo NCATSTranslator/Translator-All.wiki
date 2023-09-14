@@ -1,6 +1,6 @@
 **Original Source**: DrugBank
 
-**High-level description of data source(s)**: The DrugBank database contains comprehensive data on drugs and drug targets. DrugBank combines detailed data on drugs (i.e., chemical, pharmacological, and pharmaceutical substances) with comprehensive information on drug targets (i.e., sequence, structure, description, indications, and class). DrugBank is widely used by the drug industry, medicinal chemists, pharmacists, physicians, students, and the general public. 
+**Description**: The DrugBank database contains comprehensive data on drugs and drug targets. DrugBank combines detailed data on drugs (i.e., chemical, pharmacological, and pharmaceutical substances) with comprehensive information on drug targets (i.e., sequence, structure, description, indications, and class). DrugBank is widely used by the drug industry, medicinal chemists, pharmacists, physicians, students, and the general public. 
 
 **Example record**:
  
