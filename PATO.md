@@ -1,6 +1,6 @@
 **Original Source**: PATO
 
-**High-level description of data source(s)**: Phenotype and Trait Ontology (PATO) is ...
+**Description**: Phenotype and Trait Ontology (PATO) is ...
 
 **Example edge**: 
 
