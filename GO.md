@@ -13,3 +13,5 @@ An example GO annotation is:
 * [GO Term for Cell Cycle](https://amigo.geneontology.org/amigo/term/GO:0007049)
 
 **License/restrictions**: Gene Ontology Consortium data and data products are licensed under the [Creative Commons Attribution 4.0 Unported License](https://creativecommons.org/licenses/by/4.0/legalcode). -- http://geneontology.org/docs/go-citation-policy/
+
+*URL:** http://www.geneontology.org/
