@@ -6,6 +6,6 @@
  
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/f701dddd-f072-437d-ba20-7c3518760d05)
 
-**License/restrictions**: DrugBank Online is offered to the public as a free-to-access resource. Use and re-distribution of the content of DrugBank Online or the DrugBank Data, in whole or in part, for any purpose requires a license. NCATS has submitted a license for use of a subset of DrugBank data as part of the Translator system, and the CEO has provided verbal approval, but full execution of the license is pending.
+**License/restrictions**: DrugBank Online is offered to the public as a free-to-access resource. Use and re-distribution of the content of DrugBank Online or the DrugBank Data, in whole or in part, for any purpose requires a license. Translator awardees are in the process of negotiating a license agreement for the use of a subset of DrugBank data as part of the Translator system and have obtained provisional permission to utilize the data in the meantime.
 
 **URL**: https://go.drugbank.com/
