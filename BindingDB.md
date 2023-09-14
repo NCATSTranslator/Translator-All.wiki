@@ -2,7 +2,7 @@
 
 **Website**: https://www.bindingdb.org/
 
-**High-level description of data source(s)**: The Binding Database projects aims to make experimental data on the noncovalent association of molecules in solution searchable via the WWW.  The initial focus is on biomolecular systems, but data on host-guest and supramolecular systems are also important and being included over time.
+**Description**: The Binding Database projects aims to make experimental data on the noncovalent association of molecules in solution searchable via the WWW.  The initial focus is on biomolecular systems, but data on host-guest and supramolecular systems are also important and being included over time.
 
 **Example record**: https://www.bindingdb.org/rwd/jsp/dbsearch/Summary_ki.jsp?entryid=9912&ki_result_id=1040429&reactant_set_id=1038159&energyterm=kcal%2Fmole&kiunit=nM&icunit=nM
 
