@@ -98,9 +98,9 @@ Fecho K,* Haaland P, Krishnamurthy A, Lan B, Ramsey S, Schmitt PL, Sharma P, Sin
 
 *Environmental Exposures OpenAPIs*
 
-* [Airborne Pollutant Exposures Service](https://bdt-social.renci.org/socio_environmental_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/cmaq-exposures-api)
-* [Roadway/Highway Exposures Service](https://bdt-cmaq.renci.org/cmaq_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/roadway-proximity-api)
-* [Socio-economic Exposures Service](https://bdt-proximity.renci.org/roadway_proximity_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/socio-economic-api)
+* [Socio-economic Exposures Service](https://bdt-social.renci.org/socio_environmental_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/cmaq-exposures-api)
+* [Airborne Pollutant Exposures Service](https://bdt-cmaq.renci.org/cmaq_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/roadway-proximity-api)
+* [Roadway Exposures Service](https://bdt-proximity.renci.org/roadway_proximity_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/socio-economic-api)
 
 *SmartAPI registrations:*
 
