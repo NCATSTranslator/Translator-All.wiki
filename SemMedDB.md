@@ -1,6 +1,6 @@
 **Original Source**: SemMedDB
 
-**Description**: SemMedDB text-mined assertions from PubMed and PubMed Central, derived from natural language processing (NLP). Note that text-based assertions, while providing valuable information, must be interpreted with caution, as NLP algorithms may introduce false assertions. Moreover, SemMedDB is no longer being supported by the National Library of Medicine, so while the data are updated, the algorithms are not.
+**Description**: Semantic MEDLINE Database (SemMedDB) provides text-mined assertions from PubMed and PubMed Central, derived from natural language processing (NLP). Note that text-based assertions, while providing valuable information, must be interpreted with caution, as NLP algorithms may introduce false assertions. Moreover, SemMedDB is no longer being supported by the National Library of Medicine, so while the data are updated, the algorithms are not.
 
 **Example edge**: 
 
