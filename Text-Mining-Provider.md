@@ -4,7 +4,7 @@
 
 The Text Mining Provider surfaces subject-predicate-object assertions derived from the application of natural language processing (NLP) algorithms to the [PubMed Central](https://www.ncbi.nlm.nih.gov/pmc/) open-access collection of publications plus additional titles and abstracts from PubMed. 
 
-_Caveat: Text-mined assertions must be interpreted with caution, as NLP algorithms may introduce false assertions._
+_Caveat: Text-mined assertions must be interpreted with caution, as NLP algorithms may introduce inaccurate assertions._
 
 **Example Edge:** 
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/51286856-e6ef-4ee8-8918-967f66f437d9)
