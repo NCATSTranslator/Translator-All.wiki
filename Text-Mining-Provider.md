@@ -2,7 +2,7 @@
 
 # Brief Overview
 
-The Text Mining Provider KG contains subject-predicate-object assertions derived from the application of natural language processing (NLP) algorithms to the [PubMed Central](https://www.ncbi.nlm.nih.gov/pmc/) open-access collection of publications plus additional titles and abstracts from PubMed. 
+The Text Mining Provider surfaces subject-predicate-object assertions derived from the application of natural language processing (NLP) algorithms to the [PubMed Central](https://www.ncbi.nlm.nih.gov/pmc/) open-access collection of publications plus additional titles and abstracts from PubMed. 
 
 _Caveat: Text-mined assertions must be interpreted with caution, as NLP algorithms may introduce false assertions._
 
