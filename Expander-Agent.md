@@ -33,12 +33,13 @@ Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.0/ui/
 <!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
 
 * [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
+* [Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
 * [Exposures Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposures-Provider)
+* [Genetics Knowledge Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
 * [Multiomics Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Multiomics-Provider)
+* [Text Mining Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Text-Mining-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
-* [Genetics Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Genetics-Knowledge-Provider)
-* [Connections Hypothesis Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Connections-Hypothesis-Provider)
 * [RTX-KG2](https://github.com/NCATSTranslator/Translator-All/wiki/RTX%E2%80%90KG2)
 
 # Source Code
