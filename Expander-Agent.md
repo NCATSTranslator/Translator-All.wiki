@@ -33,7 +33,7 @@ Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.0/ui/
 <!-- List of Translator Knowledge Providers Accessed --------------------------------------------->
 
 * [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
-* [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
+* [Exposures Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposures-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
 * [Multiomics Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Multiomics-Provider)
 * [Service Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Service-Provider)
