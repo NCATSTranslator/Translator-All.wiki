@@ -74,3 +74,4 @@ The service can be built into a docker container, deployable using docker or kub
 * **Running Instance**: https://name-resolution-sri.renci.org/docs
 * **Github Repository**: https://github.com/TranslatorSRI/NameResolution
 * **SmartAPI Registration**: http://smart-api.info/registry?q=55510544e95386a5a8ac3b88f9d00d21
+* **Translator PROD Instance**: https://name-lookup.transltr.io/lookup?string=CDK2
