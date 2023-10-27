@@ -1,5 +1,5 @@
 
-## EHR KP
+
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
 **Source**: Multiomics EHR KP
