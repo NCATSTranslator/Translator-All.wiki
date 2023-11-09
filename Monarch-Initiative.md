@@ -1,4 +1,6 @@
-## Monarch Knowledge Graph (Translator SRI Reference Knowledge Graph)
+## Monarch Initiative
+
+## Monarch Knowledge Graph (aka, SRI Reference Knowledge Graph)
 
 ### Overview
 
