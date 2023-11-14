@@ -7,7 +7,7 @@ The Translator Ordering Score is computed using the concepts of fuzzy measures a
 The main steps summarizing the computation are listed below:
 The Sugeno Integral uses as input the values obtained for each of the factors and an importance weight for each. The first consideration is to order the factors based on their scores. Based on their order, the approach creates subsets combining the factors differently depending on the values attributed to each factor. These combination subsets (such as confidence and novelty) also have to receive importance weights. The technique we use to compute the importance weights of different subsets is based on the [fuzzy measure](https://en.wikipedia.org/wiki/Fuzzy_measure_theory).
 
-1. Defining the fuzzy measure: The fuzzy measure (also called lambda measure) is used to assign importance to different subsets of the input space. It is represented by a function that takes subsets of input space as inputs and outputs their corresponding fuzzy values.
+1. Defining the fuzzy measure: The fuzzy measure (also called lambda measure) is used to assign importance weights to different subsets of the input space. It is represented by a function that takes subsets of the input space as inputs and produces their corresponding fuzzy values.
 
 2. Evaluating Fuzzy Sets: Each input criterion is represented as a fuzzy set, which captures the uncertainty and vagueness associated with it. These fuzzy sets are characterized by membership functions that describe the degree of membership of each element in the input space to the fuzzy set.
 
