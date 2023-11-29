@@ -1,5 +1,6 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
+[ARAX Translator Reasoner](https://arax.ncats.io/)
 ## Expander Agent Tool Description- ARAX is an Expander Agent tool. View [this page](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent) for other Team Expander Agent resources. ARAX is an automated reasoning agent that exposes the following features:
 
 * Accepts queries via TRAPI (Translator API) format that triggers automated answering and ranking.
