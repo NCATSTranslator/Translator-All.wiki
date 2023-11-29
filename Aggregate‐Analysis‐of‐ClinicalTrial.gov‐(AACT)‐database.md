@@ -11,4 +11,4 @@
 **Example edge:**
 
 
-**URL:** [http://doi.org/10.1038/sdata.2016.26; FAERS: https://www.fda.gov/drugs/questions-and-answers-fdas-adverse-event-reporting-system-faers/fda-adverse-event-reporting-system-faers-public-dashboard](https://aact.ctti-clinicaltrials.org/)
+**URL:** [aact.ctti-clinicaltrials.org](https://aact.ctti-clinicaltrials.org/)
