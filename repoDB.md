@@ -1,6 +1,6 @@
 **Original Source**: repoDB
 
-**High-level description of data source(s)**: 
+**Description**: 
 
 **Example edge**: 
 
