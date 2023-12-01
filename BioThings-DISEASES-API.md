@@ -4,6 +4,4 @@
 
 **Example record**: LRRK2 is associated with Parkinson's Disease according to https://www.ncbi.nlm.nih.gov/pubmed/37348876 (and many others)
 
-**License/restrictions**: DISEASES is licensed under CC-BY-4.0. The BioThings API serving DISEASES data imposes no additional restrictions.
-
 **Website**: https://biothings.ncats.io/diseases
