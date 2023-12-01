@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: All data in the database is non-proprietary or is derived from a non-proprietary source. It is thus freely accessible and available to anyone. In addition, each data item is fully traceable and explicitly referenced to the original source. The data is available under the[ Creative Commons License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0).
-
 **URL**: https://pubchem.ncbi.nlm.nih.gov/source/ChEBI
