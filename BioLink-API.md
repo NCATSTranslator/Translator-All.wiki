@@ -4,4 +4,4 @@
 
 **Example edge:**
 
-**URL:** https://api.monarchinitiative.org/api/
+**URL:** https://api.monarchinitiative.org/api/, https://github.com/monarch-initiative/biolink-api
