@@ -1,7 +1,7 @@
 **Original Source:** BioLink API
 
-**Description: **
+**Description:**
 
 **Example edge:**
 
-**URL:**
+**URL:** https://api.monarchinitiative.org/api/
