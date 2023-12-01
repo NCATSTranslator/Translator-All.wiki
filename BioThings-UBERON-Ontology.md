@@ -1,9 +1,7 @@
 **Original Source**: Uberon
 
-**High-level description of data source(s)**: 
+**Description**: 
 
 **Example edge**: 
-
-**License/restrictions**: 
 
 **URL**: http://www.obofoundry.org/ontology/uberon.html
