@@ -1,7 +1,7 @@
-**Original Source:** Original Source: AEOLUS
+**Original Source:** BioThings SEMMED DB
 
 **Description:**
 
 **Example edge:**
 
-**URL: **
+**URL:**
