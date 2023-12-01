@@ -6,5 +6,3 @@
 
 **Example record**: [Cell Cycle](https://tripod.nih.gov/bioplanet/detail.jsp?pid=bioplanet_1025&target=pathway)
 
-**License/restrictions**: Not stated
-
