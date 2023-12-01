@@ -6,6 +6,4 @@ The primary mission of the Alliance of Genome Resources (the Alliance) is to dev
 
 **Example edge**: Genes like [ABCB1](https://www.alliancegenome.org/gene/HGNC:40) associated with asthma: https://www.alliancegenome.org/disease/DOID:2841#associated-genes 
 
-**License/restrictions**: All annotations and data produced by Alliance members that are accessible from alliancegenome.org are distributed under a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. (pasted from https://www.alliancegenome.org/privacy-warranty-licensing#data)
-
 **URL**: https://www.alliancegenome.org/about-us
