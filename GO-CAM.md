@@ -10,6 +10,4 @@ All connections in a GO-CAM model are made using clearly defined semantic relati
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: http://geneontology.org/docs/gocam-overview/
