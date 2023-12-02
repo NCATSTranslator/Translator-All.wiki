@@ -8,6 +8,4 @@ GO-Plus includes cross-ontology relationships (axioms) and imports additional re
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: http://obofoundry.org/ontology/go.html
