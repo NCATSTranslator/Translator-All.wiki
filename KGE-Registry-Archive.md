@@ -12,4 +12,4 @@ Access to the archive requires a user account, which which must be created upon 
 
 **Example edge:**
 
-**URL:** 
+**URL:** https://archive.translator.ncats.io/
