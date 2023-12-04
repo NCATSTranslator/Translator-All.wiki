@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: https://pubmed.ncbi.nlm.nih.gov/help/#using-mesh-database; https://www.ncbi.nlm.nih.gov/mesh
