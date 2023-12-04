@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
-**URL**: hthttps://gtexportal.org/home/
+**URL**: https://gtexportal.org/home/
