@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: https://www.nlm.nih.gov/research/umls/sourcereleasedocs/current/MTH/index.html; https://www.nlm.nih.gov/research/umls/index.html
