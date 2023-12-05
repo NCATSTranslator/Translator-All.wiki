@@ -1,10 +1,6 @@
-[back to home](https://github.com/NCATSTranslator/Translator-All/wiki)
+**Original Source:** Strider
 
-[definitions](https://docs.google.com/spreadsheets/d/1C8hKXacxtQC5UzXI4opQs1r4pBJ_5hqgXrZH_raYQ4w/edit#gid=1581951609)
-
-## About
-
-Strider is an ARA that implements the [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI#readme). It is the KP-querying, result-assembling module of ARAGORN. Strider is developed by the Ranking Agent team.
+**Description:** Strider is an ARA that implements the [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI#readme). It is the KP-querying, result-assembling module of ARAGORN. Strider is developed by the Ranking Agent team.
 
 * Documentation about running and deploying Strider is on [GitHub](https://github.com/ranking-agent/strider)
 * To contribute to Strider, see the [guidelines](https://github.com/ranking-agent/strider/).
@@ -57,9 +53,6 @@ Clients should POST a TRAPI Request to the /query Strider's endpoint. When a que
   * robokopkg
   * covidkopkg
 
-## Source Code
-* [GitHub](https://github.com/ranking-agent/strider)
-
-## External Documentation
-* [SmartAPI](http://strider.smart-api.info/)
-* [Swagger UI](https://strider.renci.org/docs)
+**URLs:**
+Source Code: [GitHub](https://github.com/ranking-agent/strider)
+External Documentation: [SmartAPI](http://strider.smart-api.info/), [Swagger UI](https://strider.renci.org/docs)
