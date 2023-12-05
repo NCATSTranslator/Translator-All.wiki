@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider
