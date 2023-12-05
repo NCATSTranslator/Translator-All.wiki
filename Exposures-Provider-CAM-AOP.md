@@ -62,7 +62,7 @@ See the user guide above.
 ## Source Code
 
 * [CAM-KP TRAPI API](https://automat.transltr.io/#/cam-kp/reasoner_api_1_4_query_post)
-* CAM ingest/processing pipeline [README](https://github.com/NCATS-Tangerine/cam-pipeline)
+* [CAM ingest/processing pipeline](https://github.com/ExposuresProvider/cam-pipeline)
 
 ## Team Contact:
 Jim Balhoff
