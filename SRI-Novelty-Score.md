@@ -1,6 +1,6 @@
-# Description
+**Original Source:** SRI Novelty Score
 
-This code computes the novelty score for the results obtained for a 1 hop response. This is computed inside the [SRI answer appraiser](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI)-Team).
+**Description:** This code computes the novelty score for the results obtained for a 1 hop response. This is computed inside the [SRI answer appraiser](https://github.com/NCATSTranslator/Translator-All/wiki/Standards-and-Reference-Implementation-(SRI)-Team).
 
 The Novelty Score calculation would be skipped for a drug entity with available [Clinical Evidence](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Clinical-Evidence-Score).  
 At the first step, the results are distinguished into so called ''known’’ whose resource_id is among inferring sources of 'infores:aragorn', 'infores:arax', 'infores:biothings-explorer', 'infores:improving-agent', 'infores:robokop' otherwise is called  ``unknown’’.  
@@ -12,7 +12,6 @@ The Novelty Score considers three factors, namely, **Recency**, **Molecular stru
   - The PMID/PMC-ID are sent to the API of [Text Mining Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider) KP returning the publishing date for each publication    
   
 The number of publications and age of oldest publication are combined into a Sigmoid function to produce a value for recency for the result. The recency is a floating number between 0 and 1; a very recent drug would have the recency of 1. The computed recency value is used as a base value to be modified by other factors to reach the final Novelty Score.	
-
 
 2. **Molecular Structure Similarity**:
 
