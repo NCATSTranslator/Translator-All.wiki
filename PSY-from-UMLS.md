@@ -10,6 +10,7 @@
 1. Statistical
 1. Tests and Testing
 1. Treatment
+
 The nine clusters represent terms frequently used in psychological research and are not meant to cover all subject areas of psychology.
 
 **Example edge:**
