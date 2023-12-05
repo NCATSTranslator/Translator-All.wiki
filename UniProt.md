@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: https://www.uniprot.org/help/about 
