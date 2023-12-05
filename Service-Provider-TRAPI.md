@@ -4,6 +4,4 @@
 
 **Example edge**: N/A
 
-**License/restrictions**: None.
-
 **URL**: http://smart-api.info/registry?q=36f82f05705c317bac17ddae3a0ea2f0
