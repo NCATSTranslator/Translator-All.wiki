@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: https://ncithesaurus.nci.nih.gov/; https://ncit.nci.nih.gov/ncitbrowser/
