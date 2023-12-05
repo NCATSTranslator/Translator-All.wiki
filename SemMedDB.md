@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: https://lhncbc.nlm.nih.gov/ii/tools/SemRep_SemMedDB_SKR.html
