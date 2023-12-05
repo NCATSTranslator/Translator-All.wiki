@@ -4,4 +4,4 @@
 
 **Example edge:**
 
-**URL:** scigraph-data.monarchinitiative.org/scigraph/docs/
+**URL:** https://scigraph-data.monarchinitiative.org/scigraph/docs/#
