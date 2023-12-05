@@ -3,9 +3,9 @@
 **Description:** KG2 is the second-generation knowledge graph for the [ARAX](https://github.com/RTXteam/RTX) biomedical reasoning system. 
 Knowledge sources: A list of knowledge sources, including descriptions of each, can be found [here](https://docs.google.com/spreadsheets/d/1drFbUdk0brRsnUtIFIjvTeV3d2zv8UYBaPR3T1tlJXI/edit?usp=sharing).
 
-**Technical details** 
+**Technical details:** This [Github repository](https://github.com/RTXteam/RTX-KG2) contains all of the code for building KG2 as well as all of the documentation about how to build, host, access, and use KG2. The KG2 build system produces knowledge graphs in a [Biolink model](https://biolink.github.io/biolink-model/) standard-compliant JSON format and in a tab-separated value (TSV) format that can be imported into a [Neo4j](https://neo4j.com/) graph database system. Through additional scripts in the ARAX kg2c subdirectory, the build system can produce a "canonicalized" knowledge graph where synonym concepts (nodes) are identified. Through additional scripts in the mediKanren subdirectory, the build system can produce an export of the KG2 knowledge graph that is suitable for importing into the [mediKanren](https://github.com/webyrd/mediKanren) biomedical reasoning system.
 
-This [Github repository](https://github.com/RTXteam/RTX-KG2) contains all of the code for building KG2 as well as all of the documentation about how to build, host, access, and use KG2. The KG2 build system produces knowledge graphs in a [Biolink model](https://biolink.github.io/biolink-model/) standard-compliant JSON format and in a tab-separated value (TSV) format that can be imported into a [Neo4j](https://neo4j.com/) graph database system. Through additional scripts in the ARAX kg2c subdirectory, the build system can produce a "canonicalized" knowledge graph where synonym concepts (nodes) are identified. Through additional scripts in the mediKanren subdirectory, the build system can produce an export of the KG2 knowledge graph that is suitable for importing into the [mediKanren](https://github.com/webyrd/mediKanren) biomedical reasoning system.
+**Example edge:**
 
 **URL:** https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent 
 
