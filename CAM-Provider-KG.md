@@ -23,9 +23,9 @@ The CAM/AOP KP is a product of the [Exposures Provider team](https://github.com/
 
 Click [here](https://github.com/ExposuresProvider/cam-kp-api) to view the CAM-KP GitHub repo.
 
-* _Technical User Guide to CAM-KP_- Anyone can query the database by posting the query here: [CAM-KP API](https://automat.transltr.io/#/cam-kp/reasoner_api_1_4_query_post). Click here for some [example queries](https://github.com/ExposuresProvider/cam-kp-api/wiki/Example-Queries).
+* _Technical User Guide to CAM-KP_- Anyone can query the database by posting the query here: [CAM-KP API](https://automat.transltr.io/#/) (/cam-kp/1.4/query endpoint). Click here for some [example queries](https://github.com/ExposuresProvider/cam-kp-api/wiki/Example-Queries).
 * _Modes of Access_- CAM-KP API v0.1, SmartAPI Registry
-  * [CAM-KP API](https://automat.transltr.io/#/cam-kp/reasoner_api_1_4_query_post)
+  * [CAM-KP API](https://automat.transltr.io/#/) (/cam-kp/1.4/query)
   * [SmartAPI Registration](https://smart-api.info/registry?q=230691056df158545fd38bb73379d9c3)
 * _Issue Management_- Anyone can create new issues by clicking on "New issue" button on the [issues](https://github.com/ExposuresProvider/cam-kp-api/issues) page of this repository.
 * _Building_- The CAM-KP API project is written in Scala.  The build tool used to execute numerous development tasks is the Scala Build Tool ([SBT](https://www.scala-sbt.org/)).  
