@@ -1,7 +1,7 @@
-Original Source: Automat SRI Reference Knowledge Graph
+**Original Source:** SRI Reference Knowledge Graph
 
-Description: 
+**Description:** 
 
-Example edge:
+**Example edge:**
 
-URL: 
+**URL:** 
