@@ -1,6 +1,6 @@
 **Original Source**: OWLSim Ontology Based Profile Matching
 
-**High-level description of data source(s)**: 
+**Description**: 
 
 **Example edge**: 
 
