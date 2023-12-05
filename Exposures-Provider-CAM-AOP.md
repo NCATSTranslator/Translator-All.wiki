@@ -21,13 +21,13 @@ _Note that CAM KP will eventually serve causal data on Adverse Outcome Pathways 
 
 The CAM/AOP KP is a product of the [Exposures Provider team](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider).
 
-Click [here](https://github.com/NCATS-Tangerine/cam-kp-api) to view the CAM-KP GitHub repo.
+Click [here](https://github.com/ExposuresProvider/cam-kp-api) to view the CAM-KP GitHub repo.
 
-* _Technical User Guide to CAM-KP_- Anyone can query the database by posting the query here: [CAM-KP API](https://stars-app.renci.org/cam-kp/docs/index.html?url=docs.yaml#/default/postQuery). Click here for some [example queries](https://github.com/NCATS-Tangerine/cam-kp-api/wiki/Example-Queries).
+* _Technical User Guide to CAM-KP_- Anyone can query the database by posting the query here: [CAM-KP API](https://automat.transltr.io/#/cam-kp/reasoner_api_1_4_query_post). Click here for some [example queries](https://github.com/ExposuresProvider/cam-kp-api/wiki/Example-Queries).
 * _Modes of Access_- CAM-KP API v0.1, SmartAPI Registry
-  * [CAM-KP API](https://stars-app.renci.org/cam-kp/docs/index.html?url=docs.yaml#/)
+  * [CAM-KP API](https://automat.transltr.io/#/cam-kp/reasoner_api_1_4_query_post)
   * [SmartAPI Registration](https://smart-api.info/registry?q=230691056df158545fd38bb73379d9c3)
-* _Issue Management_- Anyone can create new issues by clicking on "New issue" button on the [issues](https://github.com/NCATS-Tangerine/cam-kp-api/issues) page of this repository. Click here for the [current issues](https://github.com/NCATS-Tangerine/cam-kp-api/issues).
+* _Issue Management_- Anyone can create new issues by clicking on "New issue" button on the [issues](https://github.com/ExposuresProvider/cam-kp-api/issues) page of this repository.
 * _Building_- The CAM-KP API project is written in Scala.  The build tool used to execute numerous development tasks is the Scala Build Tool ([SBT](https://www.scala-sbt.org/)).  
 
   ## Compiling
@@ -61,8 +61,8 @@ See the user guide above.
 
 ## Source Code
 
-* [CAM-KP TRAPI API](https://github.com/NCATS-Tangerine/cam-kp-api)
-* [CAM ingest/processing pipeline](https://github.com/NCATS-Tangerine/cam-pipeline)
+* [CAM-KP TRAPI API](https://automat.transltr.io/#/cam-kp/reasoner_api_1_4_query_post)
+* CAM ingest/processing pipeline [README](https://github.com/NCATS-Tangerine/cam-pipeline)
 
 ## Team Contact:
 Jim Balhoff
