@@ -1,4 +1,4 @@
-**Original Source**: NBO
+**Original Source**: Neuro Behavior Ontology (NBO)
 
 **Description**: An ontology of human and animal behaviors and behavioral phenotypes
 
