@@ -4,6 +4,4 @@
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: http://berkeleybop.github.io/software/owlsim/
