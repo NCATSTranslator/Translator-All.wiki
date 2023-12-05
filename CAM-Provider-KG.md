@@ -1,6 +1,6 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# Causal Activity Model (CAM)- Adverse Outcome Pathway (AOP) Knowledge Provider (KP)
+# Causal Activity Model (CAM) Provider Knowledge Graph (KG)
 
 ## Brief Overview
 
