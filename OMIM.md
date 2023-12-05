@@ -1,9 +1,7 @@
 **Original Source**: OMIM
 
-**High-level description of data source(s)**: 
+**Description**: An Online Catalog of Human Genes and Genetic Disorders
 
 **Example edge**: 
-
-**License/restrictions**: 
 
 **URL**: https://www.omim.org/
