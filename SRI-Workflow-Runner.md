@@ -1,5 +1,5 @@
-# SRI Workflow Runner
+**Original Source:** SRI Workflow Runner
 
-# Description
+**Description:** The SRI Workflow Runner sequentially executes defined workflow operations (e.g., `score`) as part of a TRAPI query. 
 
-The SRI Workflow Runner sequentially executes defined workflow operations (e.g., `score`) as part of a TRAPI query. See https://github.com/NCATSTranslator/workflow-runner and https://github.com/NCATSTranslator/OperationsAndWorkflows for additional information.
+**URLs:** See https://github.com/NCATSTranslator/workflow-runner and https://github.com/NCATSTranslator/OperationsAndWorkflows for additional information.
