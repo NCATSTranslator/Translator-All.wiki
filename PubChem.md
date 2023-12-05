@@ -5,6 +5,4 @@ PubChem mostly contains data on small molecules, but it also contains data on la
 
 **Example edge**: 
 
-**License/restrictions**: 
-
 **URL**: https://pubchem.ncbi.nlm.nih.gov/docs/about
