@@ -21,11 +21,11 @@ David Koslicki: dmk333@psu.edu
 Should be a Reasoner API vX.X.X
 -->
 
-Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.0/ui/
+Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.4/ui/
 
 ## Supporting Bespoke APIs
 
-* [ARAX API](https://arax.ncats.io/api/arax/v1.2/ui/)
+* [ARAX API][(https://arax.ncats.io/api/arax/v1.2/ui/](https://arax.ncats.io/api/arax/v1.4/ui/))
 * [ARAX GUI](https://arax.ncats.io/)
 
 # Knowledge Providers Accessed
@@ -53,4 +53,8 @@ Reasoner API v0.9.3 accessible via https://arax.ncats.io/api/arax/v1.0/ui/
 * [ARAX examples Notebook](https://github.com/RTXteam/RTX/tree/master/code/ARAX/Examples)
 * [ARAXi documentation](https://github.com/RTXteam/RTX/blob/master/code/ARAX/Documentation/DSL_Documentation.md)
 * [Team/Tool/Code Readme](https://github.com/RTXteam/RTX/blob/master/README.md)
+
+# Associated publications
+
+* [ARAX: a graph-based modular reasoning tool for translational biomedicine](https://academic.oup.com/bioinformatics/article/39/3/btad082/7031241)
 
