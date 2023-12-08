@@ -4,7 +4,7 @@
 
 **High-level description of data source(s)**: The Human Metabolome DataBase (HMDB) is an openly accessible database containing detailed information about small molecule metabolites found in the human body, with links between chemical data, clinical data, and molecular biology/biochemistry data, including protein sequences (enzymes and transporters).
 
-**Example record**: [Pentoxifylline (HMDB0014944) is associated with the protein 5'-nucleotidase (UniProtKB:P21589, gene NT5E](https://hmdb.ca/metabolites/HMDB0014944/metabolite_protein_links) 
+**Example record**: [Pentoxifylline (HMDB0014944) is associated with the protein 5'-nucleotidase (UniProtKB:P21589, gene NT5E](https://hmdb.ca/metabolites/HMDB0014944/metabolite_protein_links))
 
 **License/restrictions**: Seems freely available for non-commercial purposes.
 
