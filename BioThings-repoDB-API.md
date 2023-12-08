@@ -1,4 +1,4 @@
-**Original Source:** BioThings DDInter API
+**Original Source:** BioThings repoDB API
 
 **Description:** 
 
