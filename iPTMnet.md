@@ -1,4 +1,4 @@
-### InnateDB
+### iPTMnet
 
 **Website**: https://research.bioinformatics.udel.edu/iptmnet/
 
