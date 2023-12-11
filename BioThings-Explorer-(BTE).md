@@ -1,9 +1,7 @@
-[Home](https://github.com/NCATSTranslator/Translator-All/wiki) / [Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent/) / BioThings Explorer (BTE)
+**Homepage URL**: https://explorer.biothings.io
 
-
-## BioThings Explorer
-
-BioThings Explorer is an application that can query a virtual, federated knowledge graph derived from the aggregated information in a network of biomedical web services. BioThings Explorer leverages semantically precise annotations of the inputs and outputs for each resource (captured in the [SmartAPI registry](https://smart-api.info/)), and automates the chaining of web service calls to execute multi-step graph queries. Because there is no large, centralized knowledge graph to maintain, BioThings Explorer is distributed as a lightweight application that dynamically retrieves information at query time. More information about BioThings Explorer can be found at https://explorer.biothings.io.
+## Description
+BioThings Explorer (BTE) is an application supported by Exploring Agent. The service queries a virtual, federated knowledge graph derived from the aggregated information in a network of biomedical web services. BTE leverages semantically precise annotations of the inputs and outputs for each resource (captured in the [SmartAPI registry](https://smart-api.info/)) and automates the chaining of web service calls to execute multi-step graph queries. Because there is no large, centralized knowledge graph to maintain, BTE is distributed as a lightweight application that dynamically retrieves information at query time. More information about BioThings Explorer can be found at https://explorer.biothings.io.
 
 BTE's "creative mode" (which is called by the Tranlator UI to generate inferred relationships) is based on a series of explicitly-defined query templates, available [here](https://github.com/biothings/bte_trapi_query_graph_handler/tree/main/data/templates).  
 
@@ -21,6 +19,7 @@ The scoring/ranking of results in BTE incorporates a number of factors, includin
 ### Source Code
 * https://github.com/biothings/biothings_explorer - Primary code repository for BioThings Explorer
 
-### External Documentation
+### Additional Links
+* [Exploring Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent/)
 * Preprint: [BioThings Explorer: a query engine for a federated knowledge graph of biomedical APIs](https://arxiv.org/abs/2304.09344)
 * [BioThings Explorer Home Page](https://explorer.biothings.io/)
