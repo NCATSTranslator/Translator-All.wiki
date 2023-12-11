@@ -1,4 +1,4 @@
-**Original Source**: GO-CAM
+**Homepage URL**: http://geneontology.org/docs/gocam-overview/; https://geneontology.cloud/home
 
 **Description**: A Gene Ontology - Causal Activity Model (GO-CAM) is a combination of standard Gene Ontology (GO) annotations to produce a network of annotations (“model”) that is a more complete model of biological function than the separate annotations. GO is an ontology for describing the function of genes and gene products. An example GO annotation is:
 
@@ -8,6 +8,12 @@ A GO-CAM can represent how the activities of different gene products work togeth
 
 All connections in a GO-CAM model are made using clearly defined semantic relations from the [Relations Ontology](https://obofoundry.org/ontology/ro.html). Browse existing models on the [GO-CAM public site](https://geneontology.org/go-cam/).
 
-**Example edge**: 
+**Example record**:
+ 
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/13fc5c35-fecd-44b9-8320-170144eca181)
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/4515d436-544d-4156-97d6-e338c1a50dd4)
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/d55f67f8-d02a-4f3d-ae98-887233b5a4e2)
 
-**URL**: http://geneontology.org/docs/gocam-overview/
+
+**Additional links**: 
+* Gene Ontology Resources: https://geneontology.org/
