@@ -5,4 +5,5 @@
 **Example record**:
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/d7487175-b71b-4936-83bc-af8b924c21f9)
 
-**Additional links**: FAERS: https://www.fda.gov/drugs/questions-and-answers-fdas-adverse-event-reporting-system-faers/fda-adverse-event-reporting-system-faers-public-dashboard
+**Additional links**: 
+* FAERS: https://www.fda.gov/drugs/questions-and-answers-fdas-adverse-event-reporting-system-faers/fda-adverse-event-reporting-system-faers-public-dashboard
