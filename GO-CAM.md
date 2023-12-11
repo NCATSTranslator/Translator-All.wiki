@@ -12,8 +12,7 @@ All connections in a GO-CAM model are made using clearly defined semantic relati
  
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/13fc5c35-fecd-44b9-8320-170144eca181)
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/4515d436-544d-4156-97d6-e338c1a50dd4)
-![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/d55f67f8-d02a-4f3d-ae98-887233b5a4e2)
-
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/72b291ab-cbd4-4fbb-b2f4-5c922c48d405)
 
 **Additional links**: 
 * Gene Ontology Resources: https://geneontology.org/
