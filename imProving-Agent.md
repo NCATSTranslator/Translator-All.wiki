@@ -1,5 +1,4 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
-# imProving Agent
 
 ## General Description
 imProving Agent is Autonomous Reasoning Agent built on top of
@@ -10,7 +9,7 @@ that contains >25M "concepts" (the nodes) and >50M "factual" relationships
 (the edges) between the nodes.
 
 It aims to improve user queries by utilizing data from EHR, clinical data
-sets and multi-omic studies of large cohorts to extract empirical
+sets, and multi-omic studies of large cohorts to extract empirical
 relevance of a given concept (node) for a particular context 
 (e.g. the disease contained in a query).
 
