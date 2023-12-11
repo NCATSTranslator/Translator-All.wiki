@@ -1,7 +1,7 @@
-**Original Source**: ChEMBL
+**Homepage URL**: https://www.ebi.ac.uk/chembl/
 
-**Description**: ChEMBL is a manually curated database on biological compounds with drug-like activities. ChEMBL contains data on over 2 million compounds and includes data on potential targets, assays, cells, and tissues.
+**Description**: ChEMBL is a manually curated database on biological compounds with drug-like activities. ChEMBL contains data on over 2 million compounds, including data on potential targets, assays, cells, and tissues.
 
-**Example edge**: 
-
-**URL**: https://www.ebi.ac.uk/chembl/
+**Example record**:
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/707f481c-e3b3-45c9-b219-e4a27e2ffc4d)
+ 
