@@ -1,9 +1,7 @@
-**Original Source**: IntAct
+**Homepage URL**: https://www.ebi.ac.uk/intact/home
 
-**High-level description of data source(s)**: The IntAct Molecular Interaction Database provides open access to molecular interactions data derived from literature curation or direct user submission.
+**Description**: The IntAct Molecular Interaction Database provides open access to molecular interactions data derived from literature curation or direct user submission.
 
 **Example edge**: 
-
-**License/restrictions**: 
-
-**URL**: https://www.ebi.ac.uk/intact/home
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/9903b4d1-6320-4925-b7dc-d2b122cb0e7b)
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/d753e263-1938-4d84-9653-9525ab2e18da)
