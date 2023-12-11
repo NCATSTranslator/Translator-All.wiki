@@ -1,4 +1,4 @@
-**URL**: http://www.guidetopharmacology.org/
+**Homepage URL**: http://www.guidetopharmacology.org/
 
 **Description**: The International Union of Basic and Clinical Pharmacology (IUPHAR) / British Pharmacological Society (BPS) Guide to Pharmacology database (GtoPdb) provides searchable open-source quantitative information on drug targets and the prescription medicines and experimental drugs that act on them.
 
