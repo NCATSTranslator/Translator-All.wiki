@@ -10,4 +10,3 @@ Tdark - targets about which virtually nothing is known
 **Example record (summary of available data):**
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/4bcf8df4-a9c7-4b94-bc08-a91cdb3d41be)
 
-**URL:** http://juniper.health.unm.edu/tcrd/
