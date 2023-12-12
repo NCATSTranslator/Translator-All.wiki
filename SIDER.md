@@ -1,7 +1,11 @@
-**Original Source**: SIDER
+**Homepage URL**: http://sideeffects.embl.de/about/
 
-**Description**: The SIDER Side Effect Resource represents an effort to aggregate dispersed public information on side effects. To our knowledge, no such resource exist in machine-readable form despite the importance of research on drugs and their effects. The creation of this resource was motivated by the many requests for data that we received related to our paper ([Campillos, Kuhn et al., Science, 2008, 321(5886):263-6.](http://www.ncbi.nlm.nih.gov/pubmed/18621671)) on the utilization of side effects for drug target prediction. Inclusion of side effects as readouts for drug treatment should have many applications and we hope to be able to enhance the respective research with this resource.
+**Description**: The Side Effect Resource (SIDER) exposes public information on side effects. Specifically, SIDER exposes data on marketed medicines and their recorded adverse drug reactions. The information is extracted from public documents and package inserts. The available information include side effect frequency, drug and side effect classifications as well as links to further information, for example drug–target relations.
 
-**Example edge**: 
+**Example record (partial view)**:
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/c4558645-ee06-4315-9b8e-043df4106ede) 
 
-**URL**: http://sideeffects.embl.de/about/
+**Additional links**:
+* http://sideeffects.embl.de
+* http://www.ncbi.nlm.nih.gov/pubmed/18621671
+* http://www.ncbi.nlm.nih.gov/pubmed/26481350
