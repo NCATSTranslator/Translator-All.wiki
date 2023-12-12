@@ -1,6 +1,4 @@
-**Original Source**: Service Provider / BioThings Explorer
-
-**Description**: This edge was derived from query of Service Provider's SmartAPI endpoints (those with x-bte annotation) by way of individual Translator Reasoner API queries.
+**Description**: This edge was derived from query of Service Provider's SmartAPI endpoints (i.e., those with x-bte annotation) by way of individual Translator Reasoner API queries.
 
 **Example edge**: N/A
 
