@@ -1,17 +1,15 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# Brief Overview
+**Homepage URL (SmartAPI registration):** http://smart-api.info/registry?q=978fe380a147a8641caf72320862697b; http://smart-api.info/registry?q=71fa2e0f0f1fe1ec67f4ddb719db5ef3
+
+# Description
 
 The Text Mining Provider surfaces subject-predicate-object assertions derived from the application of natural language processing (NLP) algorithms to the [PubMed Central](https://www.ncbi.nlm.nih.gov/pmc/) open-access collection of publications plus additional titles and abstracts from PubMed. Note that text-based assertions, while providing valuable information, must be interpreted with caution, as NLP algorithms may introduce inaccurate assertions.
 
 **Example Edge:** 
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/51286856-e6ef-4ee8-8918-967f66f437d9)
 
-**License/Restrictions:** None.
-
-**URL:** http://smart-api.info/registry?q=978fe380a147a8641caf72320862697b; http://smart-api.info/registry?q=71fa2e0f0f1fe1ec67f4ddb719db5ef3
-
-# Detailed Description
+# Detailed Overview
 
 The Text Mining Provider aims to provide an up-to-date, Biolink-compatible, knowledge graphs (KGs) composed of assertions mined from the available biomedical literature. Two flavors of KGs are provided:
 1. A concept cooccurrence KG where nodes are ontology concepts and links between nodes reflect the cooccurrence of the concepts in text, e.g. in the same sentence or abstract. Edges are scored using the Normalized Google Distance metric.
