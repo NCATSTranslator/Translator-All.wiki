@@ -1,4 +1,4 @@
-**Original Source:** Aggregate Analysis of ClinicalTrial.gov (AACT) database
+**Homepage URL:** [aact.ctti-clinicaltrials.org](https://aact.ctti-clinicaltrials.org/)
 
 **Description:** AACT is a publicly available relational database that contains all information (protocol and result data elements) about every study registered in ClinicalTrials.gov. Content is downloaded from ClinicalTrials.gov daily and loaded into AACT. The Clinical Trials Transformation Initiative (CTTI) enhanced AACT in October, 2016 to include the following features:
 
@@ -10,5 +10,3 @@
 
 **Example edge:**
 
-
-**URL:** [aact.ctti-clinicaltrials.org](https://aact.ctti-clinicaltrials.org/)
