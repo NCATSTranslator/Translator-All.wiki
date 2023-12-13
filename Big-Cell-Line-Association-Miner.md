@@ -1,5 +1,3 @@
-**Original Source:** Big Cell Line Association Miner (BigCLAM)
-
 **Description:** Big GIM stands for Gene Interaction Miner. Big GIM is a set of Google BigQuery tables that contain interaction data for pairs of genes in 4 areas:
 
 1. tissue-specific gene expression correlations from healthy tissue (GTEx)
@@ -13,4 +11,4 @@ BigGIM_70 = R value of .7 to be kept BigGIM_80 = R value of .8 to be kept BigGIM
 
 **Example edge:**
 
-**URL:** [github.com/PriceLab/translator-bigquery-api](https://github.com/PriceLab/translator-bigquery-api)
+**Additional Links:** [github.com/PriceLab/translator-bigquery-api](https://github.com/PriceLab/translator-bigquery-api)
