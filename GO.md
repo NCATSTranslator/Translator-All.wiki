@@ -1,7 +1,6 @@
+*Homepage Link:** http://www.geneontology.org/
 
-**Original Source**: Gene Ontology
-
-**Description**: The mission of the GO Consortium is to develop a comprehensive, computational model of biological systems, ranging from the molecular to the organism level, across the multiplicity of species in the tree of life. The Gene Ontology (GO) knowledgebase is the world’s largest source of information on the functions of genes. This knowledge is both human-readable and machine-readable, and is a foundation for computational analysis of large-scale molecular biology and genetics experiments in biomedical research.
+**Description**: The Gene Ontology (GO) knowledgebase is the world’s largest source of information on the functions of genes. This knowledge is both human-readable and machine-readable, and is a foundation for computational analysis of large-scale molecular biology and genetics experiments in biomedical research.
 
 An example GO annotation is:
 
@@ -10,5 +9,3 @@ An example GO annotation is:
 **Example record**: 
 * [GO Terms for CDK2](https://amigo.geneontology.org/amigo/gene_product/UniProtKB:P24941)
 * [GO Term for Cell Cycle](https://amigo.geneontology.org/amigo/term/GO:0007049)
-
-*URL:** http://www.geneontology.org/
