@@ -45,7 +45,7 @@ To interact with the web service, you may send queries directly or via the Smart
   * [MyDisease.info](https://github.com/biothings/mydisease.info)
 * [Exposures Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider)
   * [ICEES+KP](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-ICEES)
-  * [CAM KP](https://github.com/NCATSTranslator/Translator-All/wiki/CAM-KP)
+  * [[CAM Provider KG]]
 * [Text Mining Provider](https://github.com/NCATSTranslator/Translator-All/wiki/Text-Mining-Provider)
 * [SPOKE KP](https://github.com/NCATSTranslator/Translator-All/wiki/Ranking-Agent)
 * [RTX-KG2](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)
