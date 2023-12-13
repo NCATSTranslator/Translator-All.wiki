@@ -1,7 +1,7 @@
-**Original Source:** SciGraph-Monarch-Data
+**Homepage Link:**
 
-**Description:** 
+**Description:** SciGraph-Monarch-Data
 
 **Example edge:**
 
-**URL:** https://scigraph-data.monarchinitiative.org/scigraph/docs/#
+**Additional Link:** https://scigraph-data.monarchinitiative.org/scigraph/docs/#
