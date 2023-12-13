@@ -1,4 +1,4 @@
-**Original Source:** Pathway Commons
+**Homepage Link:** https://www.pathwaycommons.org/
 
 **Description:** Access and discover data integrated from [public pathway and interactions databases](https://www.pathwaycommons.org/pc2/datasources). 5772 Pathways -- 2424055 Interactions -- 22 Databases
 
@@ -9,4 +9,3 @@ Pathways Example: Transcriptional activation of cell cycle inhibitor p21
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/65674466/f5454c2e-516b-47c9-a7ff-4f56d8ae3500)
 
 
-**URL:** https://www.pathwaycommons.org/
