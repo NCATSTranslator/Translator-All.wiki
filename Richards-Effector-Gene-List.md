@@ -1,7 +1,6 @@
-**Original Source:** Richards Effector Gene List
+**Homepage Link:** https://www.mcgill.ca/genepi/
 
-**Description:** 
+**Description:** Richards Effector Gene List
 
 **Example edge:**
 
-**URL:** https://www.mcgill.ca/genepi/
