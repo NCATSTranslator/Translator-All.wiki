@@ -1,4 +1,4 @@
-**Original Source**: [DISEASES](https://diseases.jensenlab.org/) from the Jensen Lab
+
 
 **High-level description of data source(s)**: DISEASES provides disease-gene associations from automatic text mining of the biomedical literature, manually curated database annotations, cancer mutation data, and genome-wide association studies.
 
