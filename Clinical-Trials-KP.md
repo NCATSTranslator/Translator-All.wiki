@@ -5,7 +5,7 @@
 **Knowledge Sources Accessed**: 
 * clinicaltrials.gov, via AACT
 
-*Additional Links**:
+**Additional Links**:
 [https://github.com/Hadlock-Lab/Multiomics_ClinicalTrials_KP](https://github.com/Hadlock-Lab/Multiomics_ClinicalTrials_KP)
 
 
