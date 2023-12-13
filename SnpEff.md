@@ -1,4 +1,4 @@
-**Original Source:** SnpEff
+**Homepage Link:** https://pcingola.github.io/SnpEff/
 
 **Description:** Genetic variant annotation, and functional effect prediction toolbox. It annotates and predicts the effects of genetic variants on genes and proteins (such as amino acid changes). Features:
 
@@ -11,5 +11,3 @@
 * Implements [VCF annotation standard ANN field](https://pcingola.github.io/SnpEff/adds/VCFannotationformat_v1.0.pdf).
 
 **Example edge:**
-
-**URL:** https://pcingola.github.io/SnpEff/
