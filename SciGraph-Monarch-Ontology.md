@@ -1,7 +1,7 @@
-**Original Source:** SciGraph-Monarch-Ontology
+**Homepage Link:**
 
-**Description:** 
+**Description:** SciGraph-Monarch-Ontology
 
 **Example edge:**
 
-**URL:** https://scigraph-ontology.monarchinitiative.org/scigraph/docs/
+**Additional Link:** https://scigraph-ontology.monarchinitiative.org/scigraph/docs/
