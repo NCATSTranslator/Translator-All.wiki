@@ -1,7 +1,6 @@
-**Original Source:** Systemized Nomenclature of Medicine (SNOMED)
+**Homepage Link:** http://www.snomed.org/
 
-**Description:** SNOMED International is a not-for-profit organization that owns, administers and develops SNOMED CT, the world’s most comprehensive clinical terminology.
+**Description:** Systemized Nomenclature of Medicine (SNOMED) International is a not-for-profit organization that owns, administers and develops SNOMED CT, the world’s most comprehensive clinical terminology.
 
 **Example edge:** 
 
-**URL:** http://www.snomed.org/
