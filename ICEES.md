@@ -148,5 +148,5 @@ Sinha M, Haaland P, Krishnamurthy A, Lan B, Ramsey SA, Schmitt PL, Sharma P, Xu 
 
 # CAM/AOP KP
 
-Exposures Provider also supports the CAM (Causal Activity Model)/AOP (Adverse Outcome Pathway) Knowledge Provider (KP). See wiki page [here](https://github.com/NCATSTranslator/Translator-All/wiki/Exposures-Provider-CAM-AOP).
+Exposures Provider also supports the CAM (Causal Activity Model)/AOP (Adverse Outcome Pathway) Knowledge Provider (KP), described at [[CAM Provider KG]].
 
