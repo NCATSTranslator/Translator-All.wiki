@@ -1,4 +1,4 @@
-**Original Source:** Smart API Registry
+**Homepage Link:**
 
 **Description:** The Smart API Registry contains metadata, including URLs, for all Translator knowledge sources (tagged as #Translator:component_type). 
 
