@@ -2,4 +2,4 @@
 
 **Example edge**: N/A
 
-Additional Links: [github.com/ranking-agent/AnswerCoalesce](https://github.com/ranking-agent/AnswerCoalesce)
+**Additional Links:** [github.com/ranking-agent/AnswerCoalesce](https://github.com/ranking-agent/AnswerCoalesce)
