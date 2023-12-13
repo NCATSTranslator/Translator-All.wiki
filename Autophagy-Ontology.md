@@ -1,7 +1,5 @@
-Original Source: Autophagy Ontology
+**Description:** 
 
-Description: 
+**Example edge:**
 
-Example edge:
-
-URL: https://pubmed.ncbi.nlm.nih.gov/28132844/
+**Additional Links:** https://pubmed.ncbi.nlm.nih.gov/28132844/
