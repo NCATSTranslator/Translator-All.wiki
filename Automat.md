@@ -36,7 +36,7 @@ Add rows as necessary.
 
 * [ROBOKOP KG](https://robokop.renci.org/api-docs/docs/automat/robokop-kg)<a name="robokopkg"></a>
 * [Alliance of Genome Resources](https://robokop.renci.org/api-docs/docs/automat/alliance-of-genome-resources-orthology)<a name="genome-alliance"></a>
-* [CAM-KP](https://robokop.renci.org/api-docs/docs/automat/cam-kp)<a name="cam-kp"></a>
+* [CAM-KP](https://robokop.renci.org/api-docs/docs/automat/cam-provider-kg)<a name="cam-kp"></a>
 * [CTD](https://robokop.renci.org/api-docs/docs/automat/ctd)<a name="ctd"></a>
 * [DrugCentral](https://robokop.renci.org/api-docs/docs/automat/drug-central)<a name="drugcentral"></a>
 * FoodDB - Not yet available, see https://foodb.ca/ for additional information
