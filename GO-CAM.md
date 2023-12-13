@@ -8,6 +8,8 @@ A GO-CAM can represent how the activities of different gene products work togeth
 
 All connections in a GO-CAM model are made using clearly defined semantic relations from the [Relations Ontology](https://obofoundry.org/ontology/ro.html). Browse existing models on the [GO-CAM public site](https://geneontology.org/go-cam/).
 
+**Ingested by**: [[CAM Provider KG]]
+
 **Example record**:
  
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/13fc5c35-fecd-44b9-8320-170144eca181)
