@@ -1,7 +1,6 @@
-**Original Source:** MyGene.info API
+**Homepage Link:** https://mygene.info/
 
 **Description:** Gene Annotation as a Service
 
 **Example edge:**
 
-**URL:** https://mygene.info/
