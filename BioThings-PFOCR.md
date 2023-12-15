@@ -1,7 +1,5 @@
-**Original Source:** 
+**Homepage Link:** 
 
 **Description:** 
 
 **Example edge:**
-
-**URL:**
