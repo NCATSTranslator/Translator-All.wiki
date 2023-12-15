@@ -1,7 +1,5 @@
-**Original Source:** BioThings TTD API
+**Homepage Link:**
 
 **Description:**
 
 **Example edge:**
-
-**URL:** 
