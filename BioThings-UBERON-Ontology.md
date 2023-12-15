@@ -1,7 +1,6 @@
-**Original Source**: Uberon
+**Homepage Link**: http://www.obofoundry.org/ontology/uberon.html
 
-**Description**: 
+**Description**: Uberon is an integrated cross-species ontology covering anatomical structures in animals.
 
 **Example edge**: 
 
-**URL**: http://www.obofoundry.org/ontology/uberon.html
