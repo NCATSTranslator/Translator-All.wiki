@@ -1,12 +1,9 @@
-[Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
+**Homepage Link**: 
 
-**Homepage URL**: 
-
-# Description
-The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions (e.g., potential drugs treating a given disease or the potential diseases a given drug could treat) or similarity scores (e.g., drugs similar to a given drug or diseases similar to a given disease)
+**Description**: The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions (e.g., potential drugs treating a given disease or the potential diseases a given drug could treat) or similarity scores (e.g., drugs similar to a given drug or diseases similar to a given disease)
 from graphs embeddings
 
-## Data sources
+**Data sources**
 The current model includes embeddings from:
   - DrugBank-OMIM [Predict reference dataset](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3159979/)
   - The [NeuroDKG](https://github.com/MaastrichtU-IDS/neuro_dkg), a curated database of neurological diseases and the drugs that can be used to treat them
@@ -19,11 +16,11 @@ Work in progress:
   - Curated drug indication dataset from DailyMed.
   - A curated database of repositioned drugs used off-label curated from the literature
 
-## Key metrics
+**Key metrics**
 - Prediction score from machine learning model (range: [0-1])
 - Embedding similarity score (range: [0-1])
 
-# Technical User Guide
+**Technical User Guide**
 
 **[The OpenPredict API](https://openpredict.semanticscience.org/)** is maintained by the Clinical Data Knowledge Provider
 
