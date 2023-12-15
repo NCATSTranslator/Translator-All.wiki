@@ -1,4 +1,4 @@
-**Original Source:** Phenio Overview
+**Homepage Link:**
 
 **Description:** Phenio is a tool created, supported, and maintained by the Monarch Initiative. An ontology for accessing and comparing knowledge concerning phenotypes across species and genetic backgrounds.
 
@@ -51,7 +51,7 @@ Please use this GitHub repository's [Issue tracker](https://github.com/monarch-i
 
 **Example edge:**
 
-**URL:** 
+**Additional Links:** 
 Source Code: https://github.com/monarch-initiative/phenio/tree/main
 See [Documentation Requirements for Translator Tools from 2021 Program Milestones](https://docs.google.com/document/d/1jGIjN36-LxUyFR0ZtryCsuLe3pr0MR_xJvPr4juvJEw/edit) from 2021 Program Milestones for more information. 
 
