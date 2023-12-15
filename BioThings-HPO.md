@@ -1,7 +1,5 @@
-**Original Source**: Human Phenotype Ontology (HPO)
+**Homepage Link**: https://hpo.jax.org/app/
 
-**Description**: 
+**Description**: The Human Phenotype Ontology (HPO) provides a standardized vocabulary of phenotypic abnormalities encountered in human disease. Each term in the HPO describes a phenotypic abnormality, such as [Atrial septal defect](https://hpo.jax.org/app/browse/term/HP:0001631). The HPO is currently being developed using the medical literature, Orphanet, DECIPHER, and OMIM. HPO currently contains over 13,000 terms and over 156,000 annotations to hereditary diseases. The HPO project and others have developed software for phenotype-driven differential diagnostics, genomic diagnostics, and translational research. The HPO is a flagship product of the [Monarch Initiative](https://monarchinitiative.org/), an NIH-supported international consortium dedicated to semantic integration of biomedical and model organism data with the ultimate goal of improving biomedical research. The HPO, as a part of the Monarch Initiative, is a central component of one of the [13 driver projects](https://www.ga4gh.org/howwework/driver-projects.html) in the [Global Alliance for Genomics and Health](https://www.ga4gh.org/) (GA4GH) [strategic roadmap](https://www.ga4gh.org/howwework/strategic-roadmap.html).
 
 **Example edge**: 
-
-**URL**: https://hpo.jax.org/app/
