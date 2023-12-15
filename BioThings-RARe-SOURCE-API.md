@@ -1,7 +1,6 @@
-**Original Source:** BioThings RARe SOURCE API
+**Homepage Link:**
 
 **Description:** 
 
 **Example edge:**
 
-**URL:**
