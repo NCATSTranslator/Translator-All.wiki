@@ -1,7 +1,7 @@
-**Original Source:** BioThings MGI G2P
+**Homepage Link:**
 
 **Description:** 
 
 **Example edge:**
 
-**URL:** 
+**Additional Link:** 
