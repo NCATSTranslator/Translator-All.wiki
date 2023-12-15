@@ -1,7 +1,6 @@
-**Original Source:** MyChem.info API
+**Homepage Link:** http://mychem.info
 
 **Description:** Chemical and Drug Annotation as a Service.
 
 **Example edge:**
 
-**URL:** http://mychem.info
