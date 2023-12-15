@@ -1,7 +1,6 @@
-**Original Source**: OWLSim Ontology Based Profile Matching
+**Homepage Link**: http://berkeleybop.github.io/software/owlsim/
 
-**Description**: 
+**Description**: OwlSim is a tool for ontology-based profile matching, used by the Monarch Initiative and other projects.
 
 **Example edge**: 
 
-**URL**: http://berkeleybop.github.io/software/owlsim/
