@@ -1,4 +1,4 @@
-**Original Source:** Pharmacotherapy DB Overview
+**Homepage Link:**
 
 **Description:** PharmacotherapyDB is a catalog of medical indications between small molecule compounds and complex human diseases. We created the resource as part of our network-based drug repurposing project. However, PharmacotherapyDB is designed to be broadly applicable as a gold standard of drug indications for computational approaches. The catalog adheres to pathophysiological principals first. Therefore, the catalog includes indications with a poor risk–benefit ratio that are rarely used in the modern clinic.
 
