@@ -1,4 +1,4 @@
-**Original Source:** Global Network of Biomedical Relationships
+**Homepage Link:**
 
 **Description:** This repository contains labeled, weighted networks of chemical-gene, gene-gene, gene-disease, and chemical-disease relationships based on single sentences in PubMed abstracts. All raw dependency paths are provided in addition to the labeled relationships.
 
@@ -8,4 +8,4 @@ PART II: Connects sentences to dependency paths. It consists of sentences and as
 
 **Example edge:**
 
-**URL:** https://zenodo.org/record/1035500
+**Additional Links:** https://zenodo.org/record/1035500
