@@ -1,7 +1,7 @@
-**Original Source:** BioThings SEMMED DB
+**Homepage Link:** 
 
 **Description:**
 
 **Example edge:**
 
-**URL:**
+
