@@ -1,4 +1,4 @@
-**Original Source:** ICD10 (from UMLS)
+**Homepage Link:** https://www.nlm.nih.gov/research/umls/sourcereleasedocs/current/ICD10/index.html
 
 **Description:** CD-10 is used to promote international comparability in the collection, processing, classification, and presentation of mortality statistics from death certificates.ICD-10 consists of:
 * tabular lists containing cause-of-death titles and codes;
@@ -7,5 +7,3 @@
 * description, guidelines, and coding rules.
 
 **Example edge:**
-
-**URL:** https://www.nlm.nih.gov/research/umls/sourcereleasedocs/current/ICD10/index.html
