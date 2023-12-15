@@ -1,4 +1,4 @@
-**Original Source:** Ensembl gene
+**Homepage Link:** https://www.ebi.ac.uk/training/online/courses/ensembl-browsing-genomes/exploring-sources-of-biological-data/ensembl-genes/
 
 **Description:** A wealth of biological data can be viewed, downloaded and compared such as:
 * genes
@@ -9,4 +9,3 @@ As well as performing genomic annotation, Ensembl also brings together informati
 
 **Example edge:**
 
-**URL:** https://www.ebi.ac.uk/training/online/courses/ensembl-browsing-genomes/exploring-sources-of-biological-data/ensembl-genes/
