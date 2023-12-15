@@ -1,4 +1,4 @@
-**Original Source:** Chemotext
+**Homepage Link:** http://chemotext.mml.unc.edu/
 
 **Description:** Chemotext is a publicly-available Webserver that mines the published literature in PubMed in the form of [Medical Subject Headings (MeSH) terms.](https://meshb.nlm.nih.gov/search)
 The goal of Chemotext is to enable text-based drug-target-disease relationships in order to identify novel drug repurposing candidates and discovery targets.
@@ -7,4 +7,3 @@ Through text-mining the published literature, complex connections between MeSH t
 
 **Example edge:**
 
-**URL:** http://chemotext.mml.unc.edu/
