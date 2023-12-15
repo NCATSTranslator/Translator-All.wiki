@@ -1,7 +1,6 @@
-**Original Source:** BioThings EBI Gene2Phenotype
+**Homepage Link:**
 
 **Description:** 
 
 **Example edge:**
 
-**URL:**
