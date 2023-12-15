@@ -1,4 +1,4 @@
-**Original Source:** OpenAPI for indigo NCATS Biomedical Translator Reasoner (TRAPI)
+**Homepage Link:**
 
 **Description:** The Translator Reasoner API (TRAPI) defines a standard HTTP API for communicating biomedical questions and answers. It leverages the [Biolink model](https://github.com/biolink/biolink-model/) to precisely describe the semantics of biological entities and relationships. TRAPI's graph-based query-knowledge-binding structure enables expressive yet concise description of biomedical questions and answers.
 
@@ -6,4 +6,4 @@ TRAPI is described primarily by an [OpenAPI](https://github.com/OAI/OpenAPI-Spec
 
 **Example edge:** 
 
-**URL:** https://github.com/NCATSTranslator/ReasonerAPI
+**Additional Link:** https://github.com/NCATSTranslator/ReasonerAPI
