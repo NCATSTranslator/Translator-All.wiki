@@ -1,4 +1,4 @@
-**Original Source:** ClinicalTrials.gov
+**Homepage Link:** https://clinicaltrials.gov
 
 **Description:** ClinicalTrials.gov is a website and online database of clinical research studies and information about their results. The purpose of ClinicalTrials.gov is to provide information about clinical research studies to the public, researchers, and health care professionals. The U.S. government does not review or approve the safety and science of all studies listed on this website.
 
@@ -10,4 +10,3 @@ ClinicalTrials.gov:
 
 **Example edge:**
 
-**URL:** https://clinicaltrials.gov
