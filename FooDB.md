@@ -1,7 +1,6 @@
-**Original Source:** FooDB
+**Homepage Link**: https://foodb.ca/
 
 **Description**: FooDB is the world’s largest and most comprehensive resource on food constituents, chemistry and biology. It provides information on both macronutrients and micronutrients, including many of the constituents that give foods their flavor, color, taste, texture and aroma. Each chemical entry in the FooDB contains more than 100 separate data fields covering detailed compositional, biochemical and physiological information (obtained from the literature). This includes data on the compound’s nomenclature, its description, information on its structure, chemical class, its physico-chemical data, its food source(s), its color, its aroma, its taste, its physiological effect, presumptive health effects (from published studies), and concentrations in various foods. Users are able to browse or search FooDB by food source, name, descriptors, function or concentrations. Depending on individual preferences users are able to view the content of FooDB from the [Food Browse](https://foodb.ca/foods) (listing foods by their chemical composition) or the [Compound Browse](https://foodb.ca/compounds) (listing chemicals by their food sources).
 
 **Example record**: [Soybean oil contains beta-Sitosterol (look under the "Composition" tab)](https://www.foodb.ca/foods/FOOD00914)
 
-**URL**: https://foodb.ca/
