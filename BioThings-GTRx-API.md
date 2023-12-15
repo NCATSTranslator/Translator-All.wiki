@@ -1,7 +1,7 @@
-**Original Source:** BioThings GTRx API
+**Homepage Link:**
 
 **Description:** 
 
 **Example edge:**
 
-**URL**
+**Additional Link**
