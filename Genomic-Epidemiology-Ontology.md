@@ -1,7 +1,6 @@
-**Original Source:** Genomic Epidemiology Ontology
+**Homepage Link:** https://genepio.org/
 
 **Description:** The Genomic Epidemiology Ontology (GenEpiO) project aims to develop a more comprehensive controlled vocabulary for infectious disease surveillance and outbreak investigations. Recognizing that GenEpiO encompasses many domains, we have formed a [GenEpiO consortium](http://genepio.org/consortium/) for enhancing its content via interested parties that need particular domain terminology.
 
 **Example edge:**
 
-**URL:** https://genepio.org/
