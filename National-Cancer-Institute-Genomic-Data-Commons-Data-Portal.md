@@ -1,7 +1,6 @@
-**Original Source:** National Cancer Institute Genomic Data Commons Data Portal
+**Homepage Link:** https://portal.gdc.cancer.gov/projects/
 
-**Description:** 
+**Description:** National Cancer Institute Genomic Data Commons Data Portal
 
 **Example edge:**
 
-**URL:** https://portal.gdc.cancer.gov/projects/
