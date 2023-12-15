@@ -1,7 +1,7 @@
-**Original Source:** BioThings GO CC
+**Homepage Link:**
 
 **Description:** 
 
 **Example edge:**
 
-**URL:**
+**Additional Link:**
