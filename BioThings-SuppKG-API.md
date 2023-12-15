@@ -1,7 +1,6 @@
-**Original Source:** BioThings SuppKG API
+**Homepage Link:** 
 
 **Description:**
 
 **Example edge:**
 
-**URL:** 
