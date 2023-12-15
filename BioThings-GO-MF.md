@@ -1,7 +1,7 @@
-**Original Source:** BioThings GO MF
+**Homepage Link:**
 
 **Description:** 
 
 **Example edge:**
 
-**URL:**
+**Additional Links:**
