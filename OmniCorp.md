@@ -1,4 +1,4 @@
-**Original Source:** OmniCorp
+**Homepage Link:** 
 
 **Description:** OmniCorp is a literature co-occurrence database created by ranking team.  It runs a named entity recognizer and entity linking system over publicly available pubmed abstracts to find all biolink-relevant entities that occur within each abstract.   It then normalizes these entities using the node normalizer.   
 
@@ -8,4 +8,4 @@ The database then contains the number of publications that each entity appears i
 
 **Example edge:**
 
-**URL:** https://github.com/NCATS-Gamma/omnicorp
+**Additional Links:** https://github.com/NCATS-Gamma/omnicorp
