@@ -1,4 +1,4 @@
-**Original Source:** Knowledge Graph Exchange (KGE) Archive and Registry Working Group
+**Homepage Link:** https://archive.translator.ncats.io/
 
 **Description:** The NCATS Biomedical Translator Consortium has a goal to share knowledge graphs in the form of [KGX formatted Knowledge Graph files](https://github.com/biolink/kgx/blob/master/specification/kgx-format.md), indexed in a global registry with agreed upon [Translator Registry metadata](https://github.com/NCATSTranslator/TranslatorArchitecture/blob/master/RegistryMetadata.md).
 
@@ -11,5 +11,3 @@ As of July 2021, a NCATS Translator-hosted production instance of the Archive is
 Access to the archive requires a user account, which which must be created upon request by NCATS or the site administrator.
 
 **Example edge:**
-
-**URL:** https://archive.translator.ncats.io/
