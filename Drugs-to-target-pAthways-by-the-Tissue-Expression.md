@@ -1,4 +1,4 @@
-**Original Source:** Drugs to target pAthways by the Tissue Expression
+**Homepage Link:** https://www.tatonettilab.org/
 
 **Description:** Downstream effects of targeted proteins is essential to drug design. We introduce a data-driven method named DATE, which integrates drug-target relationships with gene expression, protein-protein interaction, and pathway annotation data to connect Drugs to target pAthways by the Tissue Expression. Links drugs to tissue-specific target pathways.
 
@@ -6,4 +6,4 @@
 
 **Example edge:**
 
-**URL:** https://www.tatonettilab.org/, https://www.tatonettilab.org/date/
+**Additional Links:** https://www.tatonettilab.org/date/
