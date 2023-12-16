@@ -1,7 +1,6 @@
-**Original Source:** BioThings repoDB API
+**Homepage Link:** 
 
-**Description:** 
+**Description:**
 
 **Example edge:**
 
-**URL:**
