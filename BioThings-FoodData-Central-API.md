@@ -1,7 +1,6 @@
-**Original Source:** BioThings FoodData Central API
+**Homepage Link:** 
 
-**Description:** 
+**Description:**
 
 **Example edge:**
 
-**URL:**
