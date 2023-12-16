@@ -1,7 +1,6 @@
-**Original Source:** BioThings FooDB API
+**Homepage Link:** 
 
-**Description:** 
+**Description:**
 
 **Example edge:**
 
-**URL:**
