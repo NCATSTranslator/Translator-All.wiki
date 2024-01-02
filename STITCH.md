@@ -1,4 +1,4 @@
-**Homepage Link:** http://stitch.embl.de/cgi/about.pl?UserId=dXN76G6gSOEC&sessionId=FGOkphwMbfwy
+**Homepage link:** http://stitch.embl.de/cgi/about.pl?UserId=dXN76G6gSOEC&sessionId=FGOkphwMbfwy
 
 **Description:** STITCH is a database of known and predicted interactions between chemicals and proteins. The interactions include direct (physical) and indirect (functional) associations; they stem from computational prediction, knowledge transfer between organisms, and interactions aggregated from other (primary) databases.
 
