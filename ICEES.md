@@ -4,6 +4,8 @@
 
 ## Brief Overview
 
+**Homepage URL:** https://robokop.renci.org/api-docs/docs/automat/icees-kg
+
 **Description:** ICEES Knowledge Graph (KG) is an open service that exposes clinical data (i.e., electronic health records, clinical study data) that have been integrated at the patient level with public exposures data (e.g., airborne pollutants, major roadways/highways, concentrated animal feeding operations, landfills), with pairwise positive and negative correlations between feature variables reported on edges.
 
 **Example edge (interpretation):** ICEES KG shows that cystic fibrosis is correlated with average daily exposure to PM2.5, with a Chi Square statistic of 19.55 and a P value of 0.0006 (N = 1296) in a cohort of patients from UNC Health in year 2010. 
