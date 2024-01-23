@@ -1,4 +1,4 @@
-**Homepage URL:** https://robokop.renci.org/api-docs/docs/automat/icees-kg https://github.com/NCATSTranslator/Translator-All/wiki/ICEES
+**Homepage URL:** https://robokop.renci.org/api-docs/docs/automat/icees-kg
 
 **Description:** The Integrated Clinical and Environmental Exposures Service (ICEES) Knowledge Graph (KG) is an open service that exposes clinical data (i.e., electronic health records, clinical study data) that have been integrated at the patient level with public exposures data (e.g., airborne pollutants, major roadways/highways, concentrated animal feeding operations, landfills), with pairwise positive and negative correlations between feature variables reported on edges.
 
