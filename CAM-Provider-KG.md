@@ -4,7 +4,7 @@
 
 ## Brief Overview
 
-**Homepage URL: https://robokop.renci.org/api-docs/docs/automat/cam-provider-kg
+**Homepage URL:** https://robokop.renci.org/api-docs/docs/automat/cam-provider-kg
 
 **Description:** CAM KP is a service that provides access to causal activity models as part of Translator. Causal activity models are small knowledge graphs that model context-specific interactions between instances of entities defined in bio-ontologies.
 
