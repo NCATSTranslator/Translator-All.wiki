@@ -4,7 +4,9 @@
 
 ## Brief Overview
 
-**High-level description:** CAM KP is a service that provides access to causal activity models as part of Translator. Causal activity models are small knowledge graphs that model context-specific interactions between instances of entities defined in bio-ontologies.
+**Homepage URL: https://robokop.renci.org/api-docs/docs/automat/cam-provider-kg
+
+**Description:** CAM KP is a service that provides access to causal activity models as part of Translator. Causal activity models are small knowledge graphs that model context-specific interactions between instances of entities defined in bio-ontologies.
 
 **Example edge interpretation:** CAM KP shows that the ubiquitin-protein transferase activity of _NEDD4_ is part of a ubiquitin-dependent catabolic process that negatively regulates RNA polymerase II activity in the nucleus.
 
