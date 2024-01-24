@@ -14,7 +14,7 @@ The graph currently uses biolink:correlated_with as predicate. Node categories i
 
 
 **Use Cases**- A sample TRAPI formatted query:
-* `{  
+{  
   "message": {  
     "query_graph": {  
       "edges": {  
@@ -35,7 +35,7 @@ The graph currently uses biolink:correlated_with as predicate. Node categories i
       }  
     }  
   }  
-}`
+}
 
 **Knowledge Sources Accessed** - 
 * ISB's Wellness dataset
