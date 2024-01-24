@@ -6,7 +6,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 # Knowledge Providers, exposed through Service Provider
 
-* Clinical EHR Risk KP: Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
+* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP): Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
 
 * [Big GIM Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP), presents associations between mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
 
@@ -15,8 +15,6 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 * [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP): Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
 * [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme): ClinicalTrials.gov: presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
-
-* DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
 ## Team Contacts:
 Overall: Gwênlyn Glusman (gglusman@isbscience.org), EHR Risk KP, Jennifer Hadlock (jhadlock@isbscience.org), BigGIM-DrugResponse KP, Guangrong Qin (gqin@isbscience.org)
