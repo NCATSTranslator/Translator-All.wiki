@@ -14,27 +14,27 @@ The graph currently uses biolink:correlated_with as predicate. Node categories i
 
 
 **Use Cases**- A sample TRAPI formatted query:
-* `{
-  "message": {
-    "query_graph": {
-      "edges": {
-        "e0": {
-          "predicate": "biolink:correlated_with",
-          "subject": "n00",
-          "object": "n01"
-        }
-      },
-      "nodes": {
-        "n00": {
-          "category": "biolink:ClinicalFinding",
-          "id": "LOINC:1759-0"
-        },
-        "n01": {
-          "category": "biolink:ChemicalSubstance"
-        }
-      }
-    }
-  }
+* `{  
+  "message": {  
+    "query_graph": {  
+      "edges": {  
+        "e0": {  
+          "predicate": "biolink:correlated_with",  
+          "subject": "n00",  
+          "object": "n01"  
+        }  
+      },  
+      "nodes": {  
+        "n00": {  
+          "category": "biolink:ClinicalFinding",  
+          "id": "LOINC:1759-0"  
+        },  
+        "n01": {  
+          "category": "biolink:ChemicalSubstance"  
+        }  
+      }  
+    }  
+  }  
 }`
 
 **Knowledge Sources Accessed** - 
