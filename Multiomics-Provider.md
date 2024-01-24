@@ -14,7 +14,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP): Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
-* Clinical Trials KP: ClinicalTrials.gov: presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
+* [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme): ClinicalTrials.gov: presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
 
 * DOCKET: A collection of tools for extracting knowledge from multiomics data.
 
