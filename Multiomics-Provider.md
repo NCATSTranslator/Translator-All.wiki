@@ -12,7 +12,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * Big GIM II KP: Tumor gene mutation KP, presents the highly frequent mutated genes in different tumor types using the TCGA datasets in ISB-CGC. It reflects the gene - disease by analyzing the mutation frequency of each association.
 
-* Wellness KP: Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
+* [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP): Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
 * Clinical Trials KP: ClinicalTrials.gov: presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
 
