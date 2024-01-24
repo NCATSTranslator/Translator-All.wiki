@@ -4,7 +4,7 @@
 
 **Example edge (interpretation):** ICEES KG shows that cystic fibrosis is correlated with average daily exposure to PM2.5, with a Chi Square statistic of 19.55 and a P value of 0.0006 (N = 1296) in a cohort of patients from UNC Health in year 2010.
 
-**Data source(s):** ICEES KG exposes data from varied sources, including electronic health record data, clinical study data, and environmental exposures data.
+**Data sources:** ICEES KG exposes data from varied sources, including electronic health record data, clinical study data, and environmental exposures data.
 
 **Key methodologic metrics:** ICEES KG provides pairwise correlations between feature variables, with Chi Square statistic, Chi Square P value, odds ratio, log odds ratios, 95% confidence interval for log odds ratio, Fisher’s exact P value for log odds ratio, and sample size.
 
