@@ -66,6 +66,7 @@ The tooling here is partly generic but intended primarily for building the trans
 
 [![KGX](https://img.shields.io/github/stars/biolink/kgx?label=KGX&style=social)](https://github.com/biolink/kgx) KGX
 * Documentation: [KGX](https://biolink.github.io/kgx/)
+* [**KG Hub** for Shared Knowledge Graphs](https://github.com/NCATSTranslator/Translator-All/wiki/Shared-Translator-Knowledge-Graphs)
 
 ### Biolink Model Lookup Service
 
