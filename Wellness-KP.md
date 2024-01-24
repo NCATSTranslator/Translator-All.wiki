@@ -4,8 +4,6 @@
 
 **Key methodologic metrics provided on edges**: The KP presents, for each correlation, statistical metrics like the strength of the correlation (Spearman rho), the p-value (Bonferroni-corrected for multiple testing), the number of individuals that contributed to the calculation (N), and details on what stratification was used, if any.
 
-**Additional Links**: https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP
-
 The graph currently uses biolink:correlated_with as predicate. Node categories include biolink:ClinicalFinding, biolink:Protein, and biolink:SmallMolecule. 
 
 * _Modes of Access - Reasoner API v.#.#.#, SmartAPI registry,  KGX - formatted Knowledge Graph_
