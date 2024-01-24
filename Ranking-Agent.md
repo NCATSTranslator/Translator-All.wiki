@@ -10,29 +10,25 @@ The Ranking Agent team is a group of scientists, developers, and professionals c
 *Principal Investigators*
 
 * Alex Tropsha
-* Patrick Wang - contact with questions
+* Kenny Morton
 
 *Core Scientific and Technical Team Members* 
 
 * Chris Bizon
-* Phil Owen
-* Kenny Morton
-* Daniel Korn
-* Sarah Seitanakis
-* Robert Hubal
-* Kara Fecho
-* Alon Greyber
+* Abrar Mesbah
 * Max Wang
+* Evan Morris
+* Robert Hubal
+* Olawumi Olasunkanmi
 * Yaphet Kebede
 
 *Project Managers*
 
-* Marian Mersmann
-* Jeremy Zollars
+* Carrie Pasfield
+* Terese Camp
 
 **Team Tools** 
 * ARAGORN - https://github.com/NCATSTranslator/Translator-All/wiki/ARAGORN
-* Strider - https://github.com/NCATSTranslator/Translator-All/wiki/Strider
 
 <!--# Description
 
