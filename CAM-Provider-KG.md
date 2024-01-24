@@ -10,7 +10,7 @@
 
 **Example edge interpretation:** CAM KP shows that the ubiquitin-protein transferase activity of _NEDD4_ is part of a ubiquitin-dependent catabolic process that negatively regulates RNA polymerase II activity in the nucleus.
 
-**Data source(s):** CAM KP exposes causal activity models curated by the Gene Ontology Consortium, as well as models translated from the Reactome database.
+**Data source:** CAM KP exposes causal activity models curated by the Gene Ontology Consortium, as well as models translated from the Reactome database.
 
 **Key methodologic metrics:** CAM KP models are described in the Web Ontology Language (OWL), allowing logical consistency checking and deduction of inferred statements.
 
