@@ -17,7 +17,9 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 * [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme): ClinicalTrials.gov: presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
 
 ## Team Contacts:
-Overall: Gwênlyn Glusman (gglusman@isbscience.org), EHR Risk KP, Jennifer Hadlock (jhadlock@isbscience.org), BigGIM-DrugResponse KP, Guangrong Qin (gqin@isbscience.org)
+Overall: Gwênlyn Glusman (gglusman@isbscience.org)
+EHR Risk KP: Jennifer Hadlock (jhadlock@isbscience.org)
+BigGIM-DrugResponse KP: Guangrong Qin (gqin@isbscience.org)
 
 # Interfaces
 
