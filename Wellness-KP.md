@@ -10,32 +10,5 @@ The graph currently uses biolink:correlated_with as predicate. Node categories i
     * BioThings Explorer: https://biothings.ncats.io/multiomics_wellness_kp
     * SmartAPI: https://smart-api.info/ui/02af7d098ab304e80d6f4806c3527027
 
-
-**Use Cases**- A sample TRAPI formatted query:
-```
-{  
-  "message": {
-    "query_graph": {
-      "edges": {
-        "e0": {
-          "predicate": "biolink:correlated_with",
-          "subject": "n00",
-          "object": "n01"
-        }
-      },
-      "nodes": {
-        "n00": {
-          "category": "biolink:ClinicalFinding",
-          "id": "LOINC:1759-0"
-        },
-        "n01": {
-          "category": "biolink:ChemicalSubstance"
-        }
-      }
-    }
-  }
-}
-```
-
-**Knowledge Sources Accessed** - 
+**Data Sources Used** - 
 * ISB's Wellness dataset
