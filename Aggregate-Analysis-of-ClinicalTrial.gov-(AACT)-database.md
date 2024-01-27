@@ -10,5 +10,8 @@
 
 **Example edge:**
 atorvastatin --- [related_to](NTCID:NCT02496962) --- sleep-deprivation
+Atorvastatin is an intervention used in trial identified by NCT ID NCT02496962 for the condition of Sleep Deprivation. 
 
 **Additional Links:** [Multiomics Clinical Trials](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP)
+
+
