@@ -9,4 +9,5 @@
 * Source code available via [Github](https://github.com/ctti-clinicaltrials/aact)
 
 **Example edge:**
+atorvastatin --- [related_to](NTCID:NCT02496962) --- sleep-deprivation
 
