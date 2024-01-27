@@ -11,3 +11,4 @@
 **Example edge:**
 atorvastatin --- [related_to](NTCID:NCT02496962) --- sleep-deprivation
 
+**Additional Links:** [Multiomics Clinical Trials](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP)
