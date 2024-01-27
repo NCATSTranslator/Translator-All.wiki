@@ -8,5 +8,6 @@ ClinicalTrials.gov:
 * Includes studies that take place in all 50 states and over 200 countries
 * Supports laws, regulations, and policies that require sponsors and investigators to publicly share information about clinical trials, including results
 
-**Example edge:**
+**Example edge:** atorvastatin --- related_to --- sleep-deprivation
 
+**Additional Links:** [Multiomics Clinical Trials](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP)
