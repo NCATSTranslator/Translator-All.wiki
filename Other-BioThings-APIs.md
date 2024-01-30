@@ -1,6 +1,6 @@
 # Overview
 
-[Multiple BioThings APIs](https://biothings.transltr.io/) are created and maintained by the [Service Provider team](https://github.com/NCATSTranslator/Translator-All/wiki/Service-Provider) to make knowledge-source data accessible through high-performance [BioThings APIs](https://doi.org/10.1093/bioinformatics/btac017). All knowledge-source data is "open-source", but please look at the licensing information for each individual knowledge-source for full details. 
+Multiple BioThings APIs are created and maintained by the [Service Provider team](https://github.com/NCATSTranslator/Translator-All/wiki/Service-Provider) to make knowledge-source data accessible through high-performance [BioThings APIs](https://doi.org/10.1093/bioinformatics/btac017). All knowledge-source data is "open-source", but please look at the licensing information for each individual knowledge-source for full details. 
 
 Each knowledge-source's data is:
 * cleaned up and processed. The data is often organized by unique entity (ex: by individual gene) or by unique association (ex: unique combo of subject-predicate-object)
@@ -8,13 +8,13 @@ Each knowledge-source's data is:
 
 # Access / Interfaces
 
-**These BioThings APIs are not TRAPI**, and more information on how to query each API directly is provided in [their SmartAPI registrations](https://smart-api.info/registry?tags=biothings). Their individual pages in https://biothings.transltr.io/ also have examples of how to query each API directly. 
+**These BioThings APIs do not comply to the [TRAPI standard](https://github.com/NCATSTranslator/ReasonerAPI)**. More information on how to query each API directly is provided in [their SmartAPI registrations](https://smart-api.info/registry?tags=biothings). Their individual pages in https://biothings.transltr.io/ also have examples of how to query each API directly. 
 
 However, in collaboration with the Exploring Agent team, these BioThings APIs are accessible as TRAPI KP services through:
 - the `/team/` and `/smartapi/` endpoints of [BioThings Explorer](https://github.com/NCATSTranslator/Translator-All/wiki/BioThings-Explorer-(BTE)) (see [SmartAPI registration](https://smart-api.info/ui/dc91716f44207d2e1287c727f281d339) for details)
 - the [Service-Provider TRAPI registration](https://smart-api.info/ui/36f82f05705c317bac17ddae3a0ea2f0)
 
-In these situations, BioThings Explorer acts as a "TRAPI wrapper/transformer" that queries the BioThings APIs and processes their responses into knowledge-graphs that follow TRAPI and biolink-model standards (for node categories, edge predicates, etc). 
+In these situations, BioThings Explorer acts as a "TRAPI wrapper/transformer" that queries the BioThings APIs and processes their responses into knowledge-graphs that follow TRAPI and [biolink-model](https://github.com/biolink/biolink-model/) standards (for node categories, edge predicates, etc). 
 
 # Knowledge Sources
 
@@ -29,7 +29,7 @@ This list includes the server url for each BioThings API, the SmartAPI registrat
 | BioThings BioPlanet Pathway-Gene | https://biothings.transltr.io/bioplanet_pathway_gene | [Link](https://smart-api.info/ui/b99c6dd64abcefe87dcd0a51c249ee6d)  | [BioPlanet](https://github.com/NCATSTranslator/Translator-All/wiki/BioPlanet) |
 | BioThings DDInter | https://biothings.transltr.io/ddinter | [Link](https://smart-api.info/ui/00fb85fc776279163199e6c50f6ddfc6) | [DDInter](https://github.com/NCATSTranslator/Translator-All/wiki/DDInter) |
 | BioThings DGIdb | https://biothings.transltr.io/dgidb | [Link](https://smart-api.info/ui/e3edd325c76f2992a111b43a907a4870) | [DGIdb](https://github.com/NCATSTranslator/Translator-All/wiki/DGIdb) |
-| BioThings DISEASES | https://biothings.transltr.io/DISEASES | [Link](https://smart-api.info/ui/a7f784626a426d054885a5f33f17d3f8) | [DISEASES](https://github.com/NCATSTranslator/Translator-All/wiki/Diseases) |
+| BioThings DISEASES | https://biothings.ncats.io/DISEASES | [Link](https://smart-api.info/ui/a7f784626a426d054885a5f33f17d3f8) | [DISEASES](https://github.com/NCATSTranslator/Translator-All/wiki/Diseases) |
 | BioThings EBIgene2phenotype | https://biothings.transltr.io/ebigene2phenotype | [Link](https://smart-api.info/ui/1f47552dabd67351d4c625adb0a10d00) | [EBIgene2phenotype](https://github.com/NCATSTranslator/Translator-All/wiki/EBI-Gene2Phenotype) |
 | BioThings Gene Ontology Biological Process | https://biothings.transltr.io/go_bp | [Link](https://smart-api.info/ui/cc857d5b7c8b7609b5bbb38ff990bfff) | [GO](https://github.com/NCATSTranslator/Translator-All/wiki/GO) |
 | BioThings Gene Ontology Cellular Component | https://biothings.transltr.io/go_cc | [Link](https://smart-api.info/ui/f339b28426e7bf72028f60feefcd7465) | [GO](https://github.com/NCATSTranslator/Translator-All/wiki/GO) |
