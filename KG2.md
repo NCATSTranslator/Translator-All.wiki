@@ -1,7 +1,8 @@
 ## RTX-KG2 Knowledge Provider Wiki Page
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-_RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained by [Team Expander Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent). It can answer Translator queries that are expressed in [TRAPI](https://github.com/NCATSTranslator/ReasonerAPI) format, with query graphs that contain one node or two nodes connected by an edge (i.e., a "one-hop" query). RTX-KG2 is backed by the RTX-KG2 knowledge graph, which integrates dozens of upstream knowledge sources into a Biolink-compliant system hosted in a custom in-memory database (PloverDB). For more information about the RTX-KG2 knowledge graph and how we built it, see the [RTX-KG2 build system GitHub project area](https://github.com/RTXteam/RTX-KG2). For more information about the PloverDB database, see the [PloverDB GitHub project area](https://github.com/RTXteam/PloverDB). RTX-KG2 is one of the KPs that is used by the Translator reasoning agent, **ARAX**. For more information about ARAX, see the [Expander Agent Wiki Page](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent)._
+_RTX-KG2 is a Translator System Knowledge Provider created/supported/maintained by [Team Expander Agent](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent). RTX-KG2 can answer Translator queries that are expressed in the JSON-based [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI) format, with query graphs that contain one node or two nodes connected by an edge (i.e., a "one-hop" query). RTX-KG2 is backed by the [RTX-KG2c knowledge graph](https://doi.org/10.1186/s12859-022-04932-3), which integrates dozens of upstream knowledge sources into a Biolink-compliant system hosted in a custom in-memory database called PloverDB. For more information about the RTX-KG2c knowledge graph and how we built it, see the [RTX-KG2 build system GitHub project area](https://github.com/RTXteam/RTX-KG2). For more information about the PloverDB database, see the [PloverDB GitHub project area](https://github.com/RTXteam/PloverDB). RTX-KG2 is one of the KPs that is used by the Translator reasoning agent, **ARAX**. For more information about ARAX, see the [Expander Agent Wiki Page](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent).
+For more information about Translator Knowledge Providers, see [this page (biothings.ncats.io)](https://biothings.ncats.io/)._
 
 * _Technical User Guide to RTX-KG2 - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)  For information on the RTX-KG2 API, see [the SmartAPI registry](https://smart-api.info/ui/00bab7d59abe031098d5cb1597f7f1c4)_
 * _Modes of Access (provide a link) - Reasoner API v.1.0.0, SmartAPI registry,  KGX - formatted Knowledge Graph_
@@ -53,7 +54,7 @@ cat <<EOF >onehop.json
 EOF
 
 curl -X POST \
-     "https://arax.ncats.io/api/rtxkg2/v1.3/query?bypass_cache=false" \
+     "https://arax.ncats.io/api/rtxkg2/v1.4/query?bypass_cache=false" \
      -H  "accept: application/json" \
      -H  "Content-Type: application/json" \
      -d @onehop.json
