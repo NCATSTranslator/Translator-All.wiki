@@ -4,3 +4,5 @@
 
 **Example edge**: [RAB1B protein (human)](https://string-db.org/network/9606.ENSP00000310226) is homologous to [ARF5 protein (human)](https://string-db.org/network/9606.ENSP00000000233)
 
+**Data sources**:  https://string-db.org/
+
