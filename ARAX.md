@@ -1,5 +1,7 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
+# ARAX Autonomous Relay Agent Wiki Page
+
 _ARAX is a web-based software service and tool for exploring structured biomedical knowledge graphs from multiple sources, to answer translational questions. ARAX can answer can answer Translator queries that are expressed in the JSON-based [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI) format, with query graphs that nodes and edges, as well as additional query metadata about the user's intent. An open-access [article](https://doi.org/10.1093/bioinformatics/btad082) describing ARAX has been published in the journal Bioinformatics. ARAX is integrated with numerous Knowledge Sources and Knowledge Providers, and it can automatically determine (though the user can override) which knowledge sources and providers are utilized to answer a given user query._
  
 ARAX can be queried using either of two query representations:
