@@ -1,11 +1,21 @@
 [Back to Home](https://github.com/NCATSTranslator/Translator-All/wiki)
 
-[ARAX Translator Reasoner](https://arax.ncats.io/)
-## Expander Agent Tool Description- ARAX is an Expander Agent tool. View [this page](https://github.com/NCATSTranslator/Translator-All/wiki/Expander-Agent) for other Team Expander Agent resources. ARAX is an automated reasoning agent that exposes the following features:
+_ARAX is a web-based software service and tool for exploring structured biomedical knowledge graphs from multiple sources, to answer translational questions. ARAX can answer can answer Translator queries that are expressed in the JSON-based [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI) format, with query graphs that nodes and edges, as well as additional query metadata about the user's intent. An open-access [article](https://doi.org/10.1093/bioinformatics/btad082) describing ARAX has been published in the journal Bioinformatics. ARAX is integrated with numerous Knowledge Sources and Knowledge Providers, and it can automatically determine (though the user can override) which knowledge sources and providers are utilized to answer a given user query._
+ 
+ARAX can be queried using either of two query representations:
 
-* Accepts queries via TRAPI (Translator API) format that triggers automated answering and ranking.
-* Accepts queries using ARAXi: a domain-specific language that allows users more fine-grained control on what algorithms are utilized and how when asking their questions.
-* Integrated with numerous Knowledge Sources and Knowledge Providers, with automatic (or optionally, manual) specification of what sources and providers are utilized. 
+* Via TRAPI (Translator API) format, which triggers automated answering and ranking.
+* Using ARAXi, a domain-specific language that allows users more fine-grained control on what algorithms are utilized and how when asking their questions.
+
+There are two ways that an end-user can post a query to ARAX:
+
+* Via the NCATS Biomedical Data Translator's (still in beta) web-based User Interface.
+* Via ARAX's [web browser interface](https://arax.ncats.io)
+
+There are two ways that a developer can post a query to ARAX:
+
+* Via ARAX's [web API](https://arax.ncats.io/api/arax/v1.4/ui/)
+* Via the NCATS Biomedical Data Translator's [Autonomous Relay System (ARS)](https://github.com/NCATSTranslator/Relay)
 
 ## Technical User Guide to ARAX
 There are two main modes for interacting with ARAX: the first is via posting TRAPI messages to the ARAX [API](https://arax.ncats.io/api/arax/v1.0/ui/). Examples of doing this are included [here](https://github.com/RTXteam/RTX/tree/master/code/ARAX/Examples).
