@@ -23,6 +23,8 @@ Features are indicated by a binary (0/1) for whether or not they are present in 
 * Laboratory results use the [LOINC2HPO](https://hpo.jax.org/app/tools/loinc2hpo) tool to map LOINC codes to HPO identifiers.
 * Edge predicates are "associated_with_increased_likelihood_of" if the coefficient is positive and "associated_with_decreased_likelihood_of" if the coefficient is negative.
 
+Example edge (interpretation): EHR KP shows that rosuvastatin is associated with an increased likelihood of chronic ischemic heart disease, with a log odds ratio of 3.4278 and a p value of < 0.001 (N = 51200) in a cohort of patients from PHSA.
+
 <img src="https://github.com/NCATSTranslator/Translator-All/blob/master/EHR_KP_ceda_tools_workflow7_ps2.png">
 
 ## [KP Associations and Evidence/Provenance Requirements](https://docs.google.com/spreadsheets/d/1WDkqNMhy7aer_3-JB4SCVhp1MZeFYZjCnYuRCnoZguo/edit#gid=1484827769)
