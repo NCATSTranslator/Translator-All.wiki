@@ -5,7 +5,7 @@ _RTX-KG2 is a [Translator System](https://ncats.nih.gov/research/research-activi
 For more information about Translator Knowledge Providers, see [this page (biothings.ncats.io)](https://biothings.ncats.io/)._
 
 * _Technical User Guide to RTX-KG2 - (instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process)  For information on the RTX-KG2 API, see [the SmartAPI registry](https://smart-api.info/ui/00bab7d59abe031098d5cb1597f7f1c4)_
-* _Modes of Access (provide a link) - Reasoner API v.1.0.0, SmartAPI registry,  KGX - formatted Knowledge Graph_
+* _Modes of Access (provide a link) - Reasoner API v.1.4, SmartAPI registry, KGX - formatted Knowledge Graph_
     * [the SmartAPI registry](https://smart-api.info/ui/00bab7d59abe031098d5cb1597f7f1c4)
     * Translator KGE archive (coming soon)
     * Build your own RTX-KG2: [instructions here](https://github.com/RTXteam/RTX-KG2#how-to-build-rtx-kg2-from-its-upstream-sources)
