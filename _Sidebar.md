@@ -17,6 +17,7 @@
 * [Exploring Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exploring-Agent)
 * [Expander Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Expander-Agent)
 * [UnSecret Agent](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/UnSecret-Agent)
+* [ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/ARAX)
 
 #### Autonomous Relay System (ARS)
 * [Link Brokers](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Autonomous-Relay-System-(ARS))
