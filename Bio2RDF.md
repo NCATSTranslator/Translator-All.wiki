@@ -1,8 +1,10 @@
-**Homepage Link:** https://bio2rdf.org/
+**Homepage Link:** https://github.com/bio2rdf/bio2rdf-scripts/wiki
 
-**Description:** [Bio2RDF](http://bio2rdf.org/) is an [open-source project](https://github.com/bio2rdf/) that uses Semantic Web technologies to build and provide the largest network of [Linked Data](http://linkeddata.org/) for the Life Sciences. Bio2RDF defines a set of [simple conventions](https://github.com/bio2rdf/bio2rdf-scripts/wiki/RDFization-Guide) to create RDF(S) compatible Linked Data from a diverse set of heterogeneously formatted sources obtained from multiple data providers. The online version of Bio2RDF is meant to be demonstrative of semantic web technologies, and is not currently kept up to date. If you want the latest version, you can check out the code and build it yourself!
+**Description:** Bio2RDF is an open-source project that uses Semantic Web technologies to build and expose a large network of "Linked Data" for the Life Sciences. Bio2RDF defines a set of conventions to create Resource Description Frameworks (RDFs) from a diverse set of formatted sources obtained from multiple data providers.
 
-**Example edge:**
+**Example record:**
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/a6de892c-6446-4b1e-91b7-c343ff7ed673)
+![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/c4130757-ca58-457e-bea7-46ee6c43bda2)
 
-
-**Additional Links:** https://github.com/bio2rdf/bio2rdf-scripts/wiki
+**Additional Links:** 
+- https://bio2rdf.org/
