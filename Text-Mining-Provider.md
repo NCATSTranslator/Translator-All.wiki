@@ -10,5 +10,5 @@ Bill Baumgartner <william . baumgartner AT cuanschutz . edu>
 
 [Text-mined assertion KP](https://github.com/NCATSTranslator/Translator-All/wiki/Text%E2%80%90mined-assertion-KP): Provides text-mined assertions between pairs of entities grounded to biomedical ontologies/terminologies. Node types include chemicals/drugs, diseases/phenotypes, and genes/proteins. Predicates are modeled using Biolink qualifiers and serve to represent the following relationships: treats, causes_or_contributes_to, positively_regulates, and negatively_regulates.
 
-[Literature cooccurrence KP](): Provides links between pairs of biomedical entities that have been mentioned together in the biomedical literature. Six different cooccurrence metrics are computed on four different document levels, e.g., abstract, paragraph, sentence, title.
+[Literature cooccurrence KP](https://github.com/NCATSTranslator/Translator-All/wiki/Literature-Cooccurrence-KP): Provides links between pairs of biomedical entities that have been mentioned together in the biomedical literature. Six different cooccurrence metrics are computed on four different document levels, e.g., abstract, paragraph, sentence, title.
 
