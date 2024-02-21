@@ -23,31 +23,29 @@ Coming soon! For now, please visit the Smart API docs linked below
 Coming soon!
 
 ## Knowledge Sources Accessed
-- BGee
-- BindingDB
-- CancerRX
-- ChEMBL
-- CIVIC
-- CMAP/LINCS
-- Disease Ontology
-- DISEASES
-- DrugCentral
-- FooDB
-- GWAS
-- Human Protein Atlas
-- InterPro
-- KEGG
-- EHR Risk Provider (Multiomics)
-- NCBI gene2go
-- NCBI PubMed
-- NCBI Taxonomy
-- OMIM
-- PathoPhenoDB
-- Pfam
-- SIDER 4.1
-- STRING
-- Uberon
-- UniProt
+- [BGee](https://github.com/NCATSTranslator/Translator-All/wiki/Bgee)
+- [BindingDB](https://github.com/NCATSTranslator/Translator-All/wiki/BindingDB)
+- [CancerRX](https://github.com/NCATSTranslator/Translator-All/wiki/Genomics-of-Drug-Sensitivity-in-Cancer)
+- [ChEMBL](https://github.com/NCATSTranslator/Translator-All/wiki/ChEMBL)
+- [CIVIC](https://github.com/NCATSTranslator/Translator-All/wiki/CIViC)
+- [CMAP/LINCS](https://github.com/NCATSTranslator/Translator-All/wiki/LINCS)
+- [Disease Ontology](https://github.com/NCATSTranslator/Translator-All/wiki/Disease-Ontology)
+- [DISEASES](https://github.com/NCATSTranslator/Translator-All/wiki/Diseases)
+- [DrugCentral](https://github.com/NCATSTranslator/Translator-All/wiki/DrugCentral)
+- [FooDB](https://github.com/NCATSTranslator/Translator-All/wiki/FooDB)
+- [GWAS](https://github.com/NCATSTranslator/Translator-All/wiki/GWAS-Catalog)
+- [Human Protein Atlas](https://github.com/NCATSTranslator/Translator-All/wiki/Human-Protein-Atlas)
+- [InterPro](https://github.com/NCATSTranslator/Translator-All/wiki/InterPro)
+- [KEGG](https://github.com/NCATSTranslator/Translator-All/wiki/KEGG)
+- [NCBI PubMed](https://github.com/NCATSTranslator/Translator-All/wiki/PubMed)
+- [NCBI Taxonomy](https://github.com/NCATSTranslator/Translator-All/wiki/NCBI-Taxonomy)
+- [OMIM](https://github.com/NCATSTranslator/Translator-All/wiki/OMIM)
+- [PathoPhenoDB](https://github.com/NCATSTranslator/Translator-All/wiki/PathoPhenoDB)
+- [Pfam](https://github.com/NCATSTranslator/Translator-All/wiki/Pfam)
+- [SIDER](https://github.com/NCATSTranslator/Translator-All/wiki/SIDER)
+- [STRING](https://github.com/NCATSTranslator/Translator-All/wiki/STRING)
+- [Uberon](https://github.com/NCATSTranslator/Translator-All/wiki/Uberon)
+- [UniProt](https://github.com/NCATSTranslator/Translator-All/wiki/UniProt)
 
 ## External Documentation
 https://spoke.ucsf.edu/
