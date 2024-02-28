@@ -6,9 +6,11 @@
 
 The graph currently uses biolink:correlated_with as predicate. Node categories include biolink:ClinicalFinding, biolink:Protein, and biolink:SmallMolecule. 
 
-* _Modes of Access - Reasoner API v.#.#.#, SmartAPI registry,  KGX - formatted Knowledge Graph_
-    * BioThings Explorer: https://biothings.ncats.io/multiomics_wellness_kp
-    * SmartAPI: https://smart-api.info/ui/02af7d098ab304e80d6f4806c3527027
+**Modes of access**: This BioThings API does not comply to the [TRAPI standard](https://github.com/NCATSTranslator/ReasonerAPI). However, in collaboration with the Exploring Agent team, this BioThings API is accessible as a TRAPI KP service through:
+- BioThings Explorer: https://biothings.ncats.io/multiomics_wellness_kp
+- SmartAPI: https://smart-api.info/ui/02af7d098ab304e80d6f4806c3527027
+
+In these situations, BioThings Explorer acts as a "TRAPI wrapper/transformer" that queries the BioThings APIs and processes their responses into knowledge-graphs that follow TRAPI and [biolink-model](https://github.com/biolink/biolink-model/) standards (for node categories, edge predicates, etc). 
 
 **Data Sources Used** - 
 * ISB's Wellness dataset
