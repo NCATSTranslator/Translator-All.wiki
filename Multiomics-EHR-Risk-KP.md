@@ -43,8 +43,10 @@ Example edge (interpretation): EHR KP shows that rosuvastatin is associated with
  
 ### Modes of Access 
 This BioThings API does not comply to the [TRAPI standard](https://github.com/NCATSTranslator/ReasonerAPI). However, in collaboration with the [Exploring Agent team](https://github.com/NCATSTranslator/Translator-All/wiki/Exploring-Agent), this BioThings API is accessible as a TRAPI KP service through:
-BioThings Explorer: https://biothings.ncats.io/multiomics_ehr_risk_kp
-SmartAPI: https://biothings.ncats.io/clinical_risk_kp
+
+* BioThings Explorer: https://biothings.ncats.io/multiomics_ehr_risk_kp
+* SmartAPI: https://biothings.ncats.io/clinical_risk_kp
+
 In these situations, BioThings Explorer acts as a “TRAPI wrapper/transformer” that queries the BioThings APIs and processes their responses into knowledge-graphs that follow TRAPI and [biolink-model](https://github.com/biolink/biolink-model/) standards (for node categories, edge predicates, etc).
 
 ### Knowledge Sources Accessed 
