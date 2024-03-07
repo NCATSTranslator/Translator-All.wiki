@@ -6,7 +6,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 # Knowledge Providers, exposed through Service Provider
 
-* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP): Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
+* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHR-Risk-KP): Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
 
 * [BigGIM Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP), presents associations between mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
 
@@ -23,7 +23,7 @@ BigGIM-DrugResponse KP: Guangrong Qin (gqin@isbscience.org)
 # Interfaces
 
 ## Clinical EHR Risk Data
-* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/EHR-Risk-KP)
+* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHR-Risk-KP)
   * Smart API: https://biothings.ncats.io/multiomics_ehr_risk_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
 
