@@ -1,7 +1,10 @@
 **Homepage Link**: 
 
-**Description**: The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions (e.g., potential drugs treating a given disease or the potential diseases a given drug could treat) or similarity scores (e.g., drugs similar to a given drug or diseases similar to a given disease)
-from graphs embeddings
+**Description**: The OpenPredict API can be queried for a pre-computed set of drug-disease pair predictions (e.g., potential drugs treating a given disease or the potential diseases a given drug could treat) or similarity scores (e.g., drugs similar to a given drug or diseases similar to a given disease) from graphs embeddings.
+
+Get predicted targets for a given entity.  The potential drugs treating a given disease, or the potential diseases a given drug could treat. 
+Use the `/predict` operation to easily retrieve predictions for a given entity. (operation annotated for the [BioThings Explorer](https://x-bte-extension.readthedocs.io/en/latest/x-bte-kgs-operations.html)). 
+Predictions are currently produced using the [PREDICT method](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3159979/) from the [fair-workflows/openpredict](https://github.com/fair-workflows/openpredict) project.  You can also install the [OpenPredict Python package] (https://pypi.org/project/openpredict/) to train and serve a new model yourself. More documentation available at https://github.com/MaastrichtU-IDS/translator-openpredict/actions/workflows/run-tests-prod.yml. Service supported by the [NCATS Translator project](https://ncats.nih.gov/translator/about)
 
 **Data sources**
 The current model includes embeddings from:
@@ -51,7 +54,7 @@ Work in progress:
 
 * The testing process is described at https://github.com/MaastrichtU-IDS/translator-openpredict/blob/master/TESTING.md
 * Documentation to contribute: https://github.com/MaastrichtU-IDS/translator-openpredict/blob/master/CONTRIBUTING.md
-
+* GitHub: https://github.com/fair-workflows/openpredict
 **Contact**
 
 * Vincent Emonet
