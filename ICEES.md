@@ -97,8 +97,8 @@ Sinha M, Haaland P, Krishnamurthy A, Lan B, Ramsey SA, Schmitt PL, Sharma P, Xu 
 * [ICEES+ DILI API - production](https://icees-dili.renci.org/apidocs) ([PermaLink](https://perma.cc/Q5S4-XW5U))
 * [ICEES+ PCD API - development](https://icees-pcd-dev.apps.renci.org/apidocs) ([PermaLink](https://perma.cc/N3YE-975T))
 * [ICEES+ PCD API - production](https://icees-pcd.renci.org/apidocs) ([PermaLink](https://perma.cc/9MBG-PAY7))
-* [ICEES+ COVID API - development](https://perma.cc/T5L4-RJDG)
-* [ICEES+ COVID API - production](https://perma.cc/2EEG-X83J)
+* [ICEES+ COVID API - development](https://icees-covid-dev.apps.renci.org/apidocs) ([PermaLink](https://perma.cc/T5L4-RJDG))
+* [ICEES+ COVID API - production](https://icees-covid.renci.org/apidocs) ([PermaLink](https://perma.cc/2EEG-X83J))
 
 *ICEES+ SMC OpenAPI endpoints:*
 
@@ -113,27 +113,6 @@ Sinha M, Haaland P, Krishnamurthy A, Lan B, Ramsey SA, Schmitt PL, Sharma P, Xu 
 * [Roadway Exposures Service](https://bdt-proximity.renci.org/roadway_proximity_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/socio-economic-api)
 
 ## Issues should be posted in the [ICEES+ GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues) or the [ICEES KG GitHub repository](https://github.com/ExposuresProvider/icees-kg/issues).
-
-## ICEES KG Biolink subject-predicate-object associations
-
-* Biolink node options (subject or object):
-  * biolink:Disease
-  * biolink:PhenotypicFeature
-  * biolink:DiseaseOrPhenotypicFeature
-  * biolink:ChemicalEntity
-  * biolink:ChemicalExposure
-  * biolink:Drug
-  * biolink:SmallMolecule
-  * biolink:ActivityAndBehavior
-  * biolink:Environment
-  * biolink:EnvironmentalExposure
-  * biolink:SequenceVariant
-  * biolink:ClinicalIntervention
-
-* Biolink predicate options:
-  * biolink:correlated_with
-  * biolink:positively_correlated_with
-  * biolink:negatively_correlated_with
 
 # CAM/AOP KP
 
