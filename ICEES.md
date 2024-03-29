@@ -85,11 +85,11 @@ Sinha M, Haaland P, Krishnamurthy A, Lan B, Ramsey SA, Schmitt PL, Sharma P, Xu 
 
 ## Modes of Access
 
-*TRAPI 1.3.0 endpoints:*
+*TRAPI endpoint:*
 
-* [ICEES KG](https://automat.transltr.io/#/icees-kg/reasoner_api_1_2_query_post)
+* [ICEES KG](https://automat.transltr.io/#/icees-kg/reasoner_api_1_4_query_post)
 
-*ICEES+ OpenAPI endpoints:*
+*ICEES+ endpoints:*
 
 * [ICEES+ Asthma API - development](https://icees-asthma-dev.apps.renci.org/apidocs) ([PermaLink](https://perma.cc/296U-FU2U))
 * [ICEES+ Asthma API - production](https://icees-asthma.renci.org/apidocs) ([PermaLink](https://perma.cc/7RWE-78JL))
@@ -97,6 +97,8 @@ Sinha M, Haaland P, Krishnamurthy A, Lan B, Ramsey SA, Schmitt PL, Sharma P, Xu 
 * [ICEES+ DILI API - production](https://icees-dili.renci.org/apidocs) ([PermaLink](https://perma.cc/Q5S4-XW5U))
 * [ICEES+ PCD API - development](https://icees-pcd-dev.apps.renci.org/apidocs) ([PermaLink](https://perma.cc/N3YE-975T))
 * [ICEES+ PCD API - production](https://icees-pcd.renci.org/apidocs) ([PermaLink](https://perma.cc/9MBG-PAY7))
+* [ICEES+ COVID API - development](https://perma.cc/T5L4-RJDG)
+* [ICEES+ COVID API - production](https://perma.cc/2EEG-X83J)
 
 *ICEES+ SMC OpenAPI endpoints:*
 
@@ -109,19 +111,6 @@ Sinha M, Haaland P, Krishnamurthy A, Lan B, Ramsey SA, Schmitt PL, Sharma P, Xu 
 * [Socio-economic Exposures Service](https://bdt-social.renci.org/socio_environmental_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/cmaq-exposures-api)
 * [Airborne Pollutant Exposures Service](https://bdt-cmaq.renci.org/cmaq_exposures_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/roadway-proximity-api)
 * [Roadway Exposures Service](https://bdt-proximity.renci.org/roadway_proximity_api/v1/ui/); [GitHub repo](https://github.com/lstillwe/socio-economic-api)
-
-*SmartAPI registrations:*
-
-* [ICEES+ asthma - production](https://smart-api.info/registry?q=bb806f5c81e86fe12660fa307d4b0a97)
-* [ICEES+ DILI - production](https://smart-api.info/registry?q=749c8f527fa07964de692e0969b71a4e)
-* [ICEES+ PCD - production](https://smart-api.info/registry?q=4153c947a32e2e2a55a320d0bee22077)
-* [ICEES KG - TRAPI 1.3.0](http://smart-api.info/registry?q=f07adfc2bf90b70a12d74c018f1acec6)
-* [ICEES KG - ITRB production](http://smart-api.info/registry?q=2f2809cd56f9568529e6fc803c3ae788)
-* [ICEES KG - ITRB test](http://smart-api.info/registry?q=ec9bffd2d59c7fb21e9472d81a842054)
-* [ICEES KG - ITRB staging](http://smart-api.info/registry?q=a617a6867b9b9ccffe9361cf095519bf)
-* [Airborne Pollutant Exposures SmartAPI](http://smart-api.info/registry?q=airborne&tags=translator)
-* [Roadway Exposures SmartAPI](http://smart-api.info/registry?q=exposures&tags=translator)
-* [Socio-environmental Exposures SmartAPI](http://smart-api.info/registry?q=socio&tags=translator)
 
 ## Issues should be posted in the [ICEES+ GitHub repository](https://github.com/NCATS-Tangerine/icees-api/issues) or the [ICEES KG GitHub repository](https://github.com/ExposuresProvider/icees-kg/issues).
 
