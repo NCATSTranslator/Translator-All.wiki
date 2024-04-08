@@ -6,3 +6,5 @@
 
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/2635409/f5f7b3d2-dd2d-4579-bdaf-9e065e48dc46)
 
+**Additional links**: 
+* 2015 paper: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702793/
