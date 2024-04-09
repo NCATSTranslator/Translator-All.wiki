@@ -4,3 +4,5 @@
 
 **Example record**: [Acetylsalicylic acid](http://ddinter.scbdd.com/ddinter/drug-detail/DDInter20/)
 
+**Additional links**:
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8728114/
