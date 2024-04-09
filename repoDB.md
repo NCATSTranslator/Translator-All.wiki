@@ -7,4 +7,4 @@
 
 
 **Additional links**: 
-* Brown AS and Patel CJ. repoDB: A New Standard for Drug Repositioning Validation. Scientific Data. 170029 (2017). 
+* Brown AS and Patel CJ. repoDB: A New Standard for Drug Repositioning Validation. Scientific Data. 170029 (2017). https://www.nature.com/articles/sdata201729
