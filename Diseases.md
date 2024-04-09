@@ -6,3 +6,6 @@
 
 **Example record**: 
 ![image](https://github.com/NCATSTranslator/Translator-All/assets/26254388/166353a1-c6da-4561-b7a0-98c9451364de)
+
+**Additional links:**
+* 2022 paper: https://doi.org/10.1093/database/baac019
