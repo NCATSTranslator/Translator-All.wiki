@@ -5,6 +5,6 @@
 **Example record:** CDK2 is phosphorylated by CDK7 (a post-translational modification; see "P24941 (CDK2) as Substrate" section of this [page](https://research.bioinformatics.udel.edu/iptmnet/entry/P24941/))
 
 **Additional links**:
-* 2020 paper focusing on API: https://academic.oup.com/database/article/doi/10.1093/database/baz157/5829784
+* 2020 paper focusing on their API: https://academic.oup.com/database/article/doi/10.1093/database/baz157/5829784
 * 2018 paper https://doi.org/10.1093/nar/gkx1104
 
