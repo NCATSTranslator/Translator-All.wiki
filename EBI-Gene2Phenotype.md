@@ -4,4 +4,4 @@
 
 **Example record**: From https://www.ebi.ac.uk/gene2phenotype/gfd?dbID=916, Gene CRYBA1 is associated with Disease "CATARACT CONGENITAL ZONULAR WITH SUTURAL OPACITIES" according to https://pubmed.ncbi.nlm.nih.gov/14598164/.
 
-**Additional Links**: https://www.ebi.ac.uk/gene2phenotype
+**Additional Links**: https://www.ebi.ac.uk/gene2phenotype/about
