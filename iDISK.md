@@ -29,5 +29,5 @@ given data source.
  * `interacts_with(SDSI, SPD)`
  * `is_effective_for(SDSI, DIS)`
 
-*Additional links:*
+**Additional links:**
 * 2020 paper: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7075538/
