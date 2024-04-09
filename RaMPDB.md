@@ -4,3 +4,5 @@
 
 **Example record**: PGR (entrez:5241) is part of the ESR-mediated signaling pathway (reactome R-HSA-8939211)
 
+**Additional links**:
+* https://doi.org/10.1093/bioinformatics/btac726
