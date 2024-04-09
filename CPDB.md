@@ -1,4 +1,4 @@
-**Homepage Link**: http://cpdb.molgen.mpg.de/
+**Homepage Link**: http://cpdb.molgen.mpg.de/CPDB
 
 **Description**: ConsensusPathDB (CPDB) integrates interaction networks in _Homo sapiens_ (human), _Saccharomyces cerevisiae_ (yeast), and _Mus musculus_ (mouse). This includes binary and complex protein-protein, genetic, metabolic, signaling, gene regulatory and drug-target interactions, as well as biochemical pathways, from multiple public resources for interactions and the CPDB team's curation of the literature. The interaction data are integrated in a complementary manner (avoiding redundancies), resulting in a seamless interaction network containing different types of interactions.
 
