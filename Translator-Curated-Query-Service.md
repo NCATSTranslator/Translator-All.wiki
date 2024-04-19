@@ -34,6 +34,30 @@ list"
    
 4. Facilitates consistent specification and implementation of inference rules, by providing a centralized and transparent place to define, align, and collaborate on inference rules
 
+
+### How to Submit a New Template and into the Translator Pipeline
+
+1. Generate a valid TRAPI template
+   - Include required specifications for primary and aggregator knowledge sources
+   - Add any additional specifications such as attribute constraints or workflow parameters such as an "allowlist"
+   - Follow the CQS convention for naming files as noted in the README for the "templates" directory
+
+2. Create a new folder within a subdirectory of the "templates" directory, following the CQS naming convention and organization scheme
+   - Add the valid TRAPI template from (1) and create a PR tagging Jason R., Max W., or Kara F. for review
+   - This will move your template into DEV
+  
+3. Test the template in DEV
+   - Notify Jason R., Max W., or Kara F. after you are satisfied with the test results
+   - This will move your template into CI
+  
+4. Review the Information Radiator tests from CI on a weekly basis
+   - These tests are run each weekend at 12 pm Sat/Sun
+   - Fix any bugs that are identified for your component
+   - Notify Jason R., Max W., or Kara F. after you are satisfied with the test results
+   - This will move your template into TEST
+
+5. Work with TAQA on UI testing in TEST
+
 ## Architectural Overview
 
 ![image](https://github.com/TranslatorSRI/CQS/assets/26254388/c8989e81-a3b3-48e6-b2a0-f43e0352412e)
