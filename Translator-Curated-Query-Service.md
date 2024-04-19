@@ -36,26 +36,18 @@ list"
 
 ### How to Submit a New Template and into the Translator Pipeline
 
-1. Generate a valid TRAPI template
+1. Develop a set of "rules" specifying when a particular KP can contribute to an inferred MVP query.
+2. Apply the rules in (1) via a valid TRAPI query that can serve as a CQS template.
    - Include required specifications for primary and aggregator knowledge sources
-   - Add any additional specifications such as attribute constraints or workflow parameters such as an "allowlist"
-   - Follow the CQS convention for naming files as noted in the README for the "templates" directory
-
-2. Create a new folder within a subdirectory of the "templates" directory, following the CQS naming convention and organization scheme
-   - Add the valid TRAPI template from (1) and create a PR tagging Jason R., Max W., or Kara F. for review
-   - This will move your template into DEV
-  
-3. Test the template in DEV
-   - Notify Jason R., Max W., or Kara F. after you are satisfied with the test results
-   - This will move your template into CI
-  
-4. Review the Information Radiator tests from CI on a weekly basis
-   - These tests are run each weekend at 12 pm Sat/Sun
-   - Fix any bugs that are identified for your component
-   - Notify Jason R., Max W., or Kara F. after you are satisfied with the test results
-   - This will move your template into TEST
-
-5. Work with TAQA on UI testing in TEST
+   - Add any additional specifications such as attribute constraints or workflow parameters such as an "allowlist"   
+3. Test the CQS template by direct query of the Workflow Runner.
+4. Create a branch in the CQS repo.
+   - Add a new template folder within CQS/templates.
+   - Within that folder, add a thoroughly descriptive README with a POC and select CURIES to be used for development and testing. The CURIES should be associated with test assets that the POC has contributed to the test assets repo, using [this G-sheet](https://docs.google.com/spreadsheets/d/1wAQaFEtFqAvp2fbTZIe-2ObF9zUU_cmXILfU8SzUWe0/edit?usp=drive_link).
+   - Also add a new CQS template structured as a valid TRAPI.
+   - Create a PR.
+5. The new CQS template will then be deployed to DEV, thus entering the Translator pipeline.
+6. After the CQS is deployed to CI, it will be picked up by the Information Radiator for automated testing. The POC for a given CQS template is responsible for monitoring the testing results.
 
 ## Architectural Overview
 
