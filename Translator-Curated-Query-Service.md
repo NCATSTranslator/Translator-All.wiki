@@ -14,7 +14,8 @@ The Translator Curated Query Service (CQS) was conceptualized by the Translator 
 
 2. Inference specifications are defined as TRAPI templates, which serve as config files for a custom reasoning service / workflow
 
-- The specifications include a required field to specify knowledge level / agent type (e.g., "resource_id": "infores:biothings-explorer", "resource_role": "primary_knowledge_source") and optional fields to specify, for example, workflow parameters such as an "allow list"
+- The specifications include a required field to primary and aggregator knowledge sources (e.g., "resource_id": "infores:biothings-explorer", "resource_role": "primary_knowledge_source") and optional fields to specify, for example, workflow parameters such as an "allow
+list"
 
 4. Scoring of individual workflow templates can be customized
 
