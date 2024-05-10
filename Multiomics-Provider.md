@@ -8,12 +8,13 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHR-Risk-KP): Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
 
-* [BigGIM Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP), presents associations between mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
-
+* [BigGIM Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP): Presents associations between mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
 
 * [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP): Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
-* [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme): ClinicalTrials.gov: presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
+* [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme): ClinicalTrials.gov: Presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
+
+* [Drug Approvals KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Drug-Approvals-KP): Presents assertions about regulatory approvals of drug interventions for treating diseases, and observations of off-label use of drug interventions.
 
 ## Team Contacts:
 Overall: Gwênlyn Glusman (gglusman@isbscience.org)  
@@ -48,6 +49,11 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
 * [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme)
   * Smart API: https://biothings.ncats.io/multiomics_clinicaltrials_kp
   * TRAPI: https://bte.transltr.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
+
+## Drug Approvals
+* [Drug Approvals KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Drug-Approvals-KP)
+  * Smart API: https://biothings.ncats.io/multiomics_drug_approvals_kp (pending)
+  * TRAPI: https://api.bte.ncats.io/v1/smartapi/ ... (TBD)
 
 ## Legacy APIs - not for use with TRAPI, but available for other KP teams
 * Big GIM I function interaction data for all pairs of genes.  Data from four different sources: 1) tissue-specific gene expression correlations from healthy tissue samples (GTEx), 2) tissue-specific gene expression correlations from cancer samples (TCGA), 3) tissue-specific probabilities of function interaction (GIANT), and 4) direct interactions (BioGRID).
