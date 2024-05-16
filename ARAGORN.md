@@ -24,13 +24,13 @@ Documentation for Strider can be found [here](https://github.com/ranking-agent/s
 
 Answer Coalesce takes a completed query and analyzes the results given. It coalesces results based on propery, graph, and/or ontology.
 
-Documentation for Strider can be found [here](https://github.com/ranking-agent/AnswerCoalesce).
+Documentation for Answer Coalesce can be found [here](https://github.com/ranking-agent/AnswerCoalesce).
 
 ## ARAGORN Ranker
 
 Ranker is the ARAGORN module responsible for ranking and scoring results. Ranker also accepts a completed query. Ranker constructs the Omnicorp overlay, which is the dense graph of literature cooccurrence based on PubMed publications between all nodes in the knowledge graph. Ranker then uses this pairwise literature cooccurrence, as well as properties listed on the edges themselves, such as publication counts and p-values, to score each result. These scores are bound to be between 0 and 1, where a higher score is better.
 
-Documentation for Strider can be found [here](https://github.com/ranking-agent/aragorn-ranker).
+Documentation for ARAGORN Ranker can be found [here](https://github.com/ranking-agent/aragorn-ranker).
 
 ## LINKS
 
