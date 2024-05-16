@@ -1,7 +1,8 @@
 # ARAGORN: Autonomous Relay Agent for Generation Of Ranked Networks
 
-## General Description
 ARAGORN is a fully-federated knowledge graph querying and reasoning tool used to generate answers to medical research questions. ARAGORN communicates via the JSON-based [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI). Using this, ARAGORN can analyze a query graph, construct a knowledge graph related to that query graph, and the generate results using the knoweldge graph.
+
+## General Description
 
 ARAGORN is comprised of multiple sub-services that each handle their own role in the query process:
 
