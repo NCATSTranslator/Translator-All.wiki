@@ -37,7 +37,7 @@ Documentation for ARAGORN Ranker can be found [here](https://github.com/ranking-
 
 ARAGORN only contacts knowledge providers through Strider. The full list of KPs accessed can be found [here](https://github.com/NCATSTranslator/Translator-All/wiki/Strider)
 
-## LINKS
+## Links
 
 * A live version of the API can be found [here](https://aragorn.renci.org/docs)
 
