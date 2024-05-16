@@ -10,7 +10,7 @@ ARAGORN is comprised of multiple sub-services that each handle their own role in
  - Answer Coalesce
  - ARAGORN Ranker
 
-ARAGORN passes the query along to these separate sub-services, while also relying on a selection of external services as well, such as [Node Normalization](https://github.com/NCATSTranslator/Translator-All/wiki/Node-Normalizer) as well as Knowledge Providers.
+ARAGORN passes the query along to these separate sub-services, while also relying on a selection of external services as well, such as [Node Normalization](https://github.com/NCATSTranslator/Translator-All/wiki/Node-Normalizer), as well as Knowledge Providers through Strider.
 
 ARAGORN does accomplish a selection of tasks on its own. ARAGORN is responsible for query augmentation for creative queries, using a rule-based mechanism to create subqueries that correspond to the initial query. ARAGORN then compiles all the results for the initial query, using the results from the subqueries, as well as the necessary auxiliary graphs needed. 
 
