@@ -18,7 +18,7 @@ Strider is the ARAGORN subservice responsible for querying knoweldge graphs. ARA
 
 Strider accesses all KPs that are registered on [SmartAPI](https://github.com/NCATSTranslator/Translator-All/wiki/Smart-API).
 
-Documentation for Strider can be found [here](https://github.com/ranking-agent/strider).
+Documentation for Strider can be found [here](https://github.com/ranking-agent/strider) and [here](https://github.com/NCATSTranslator/Translator-All/wiki/Strider).
 
 ## Answer Coalesce
 
