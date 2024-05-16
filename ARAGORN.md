@@ -39,3 +39,9 @@ Documentation for ARAGORN Ranker can be found [here](https://github.com/ranking-
 * ARAGRORN is listed on SmartAPI [here](http://smart-api.info/registry?q=1dad992a6ce8f680e59a5ea09d90670d)
 
 * Additional documentation and a place to post issues can be found [here](https://github.com/ranking-agent/aragorn)
+
+## Team Contact
+
+* [Abrar Mesbah](amesbah@covar.com)
+* [Max Wang](max@covar.com)
+* [Chris Biszon](bizon@renci.org)
