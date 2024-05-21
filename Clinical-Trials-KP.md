@@ -6,6 +6,6 @@
 * clinicaltrials.gov, via AACT
 
 **Additional Links**:
-[https://github.com/Hadlock-Lab/Multiomics_ClinicalTrials_KP](https://github.com/Hadlock-Lab/Multiomics_ClinicalTrials_KP)
+[https://github.com/multiomicsKP/clinical_trials_kp](https://github.com/multiomicsKP/clinical_trials_kp)
 
 
