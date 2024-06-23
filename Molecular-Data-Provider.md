@@ -2,7 +2,7 @@
 
 # Description
 
-We developed MolePro, a knowledge-centric data provider for systems chemical biology, as part of the NCATS Biomedical Data Translator (“Translator”). MolePro aims to (1) integrate data sources in an unbiased way, and (2) provide a curated, unified framework for chemical entities to deepen our understanding of target biology. MolePro takes advantage of broad access to a powerful and diverse suite of public chemical-biology datasets, portals, and tools, to integrate information available for compounds and their protein targets, including similarity-based connections. We follow a stringent procedure to avoid expert bias, including data scouting, architecture building, and recording data provenance, to create a unified framework for compounds and their targets that can suggest new compounds or targets based on “guilt-by-association” inferences from large data corpora. We bring to the Translator project chemical-biology expertise that typically involves probe- or drug-discovery activities, flagging toxicity or other unwanted effects, and highlighting small-molecule mechanisms of action.
+We developed MolePro, a knowledge-centric data provider for systems chemical biology, as part of the NCATS Biomedical Data Translator (“Translator”). MolePro aims to (1) integrate data sources in an unbiased way, and (2) provide a curated, unified framework for chemical entities to deepen our understanding of target biology. MolePro takes advantage of broad access to a powerful and diverse suite of public chemical-biology datasets, portals, and tools, to integrate information available for compounds and their protein targets, including similarity-based connections. We follow a stringent procedure to avoid expert bias, including data scouting, architecture building, and capturing data provenance, to create a unified framework for compounds and their targets that can suggest new compounds or new targets based on “guilt-by-association” inferences from large data corpora. We bring to the Translator project chemical-biology expertise that typically involves probe- or drug-discovery activities, flagging toxicity or other unwanted effects, and highlighting small-molecule mechanisms of action.
 
 ## Team Contact:
 
@@ -18,35 +18,39 @@ https://translator.broadinstitute.org/molecular_data_provider/api
 
 ### Translator Reasoner API
 
-https://translator.broadinstitute.org/molepro/trapi/v1.4/ui/
+https://translator.broadinstitute.org/molepro/trapi/v1.5/ui/
 
 # Knowledge Sources
-
-* _PubChem_ https://pubchem.ncbi.nlm.nih.gov/
-* _ChEMBL_ https://www.ebi.ac.uk/chembl/
-* _DrugBank_	https://www.drugbank.ca/	
-* _ChemBank_	http://chembank.broadinstitute.org/	
-* _ChEBI_	https://www.ebi.ac.uk/chebi	
-* _Drug Repurposing Hub_	https://clue.io/repurposing	
-* _DGIdb_	http://dgidb.org/	
-* _GtoPdb_	https://www.guidetopharmacology.org/	
-* _HMDB_	https://www.hmdb.ca/	
-* _Inxight:Drugs_	https://drugs.ncats.io/	
-* _STITCH_	http://stitch.embl.de	
-* _RxNorm_	https://www.nlm.nih.gov/research/umls/rxnorm/index.html	
-* _DrugCentral_	http://drugcentral.org/privacy	
-* _CMAP_	https://clue.io/	
-* _CTRP_	http://portals.broadinstitute.org/ctrp/	
-* _CTD_         http://ctdbase.org/
-* _ProbeMiner_  https://probeminer.icr.ac.uk/#/
 * _BiGG Models_ http://bigg.ucsd.edu/
-* _DepMap_	https://depmap.org/portal/	
-* _BigGIM_	http://biggim.ncats.io/api/	
-* _MSigDB_	https://www.gsea-msigdb.org/gsea/msigdb/index.jsp	
-* _STRING_	https://string-db.org/	
-* _BindingBD_	https://www.bindingdb.org/
+* _BigGIM_	http://biggim.ncats.io/api/
+* _BindingDB_	https://www.bindingdb.org/
+* _ChEBI_	https://www.ebi.ac.uk/chebi
+* _ChemBank_	http://chembank.broadinstitute.org/
+* _ChEMBL_ https://www.ebi.ac.uk/chembl/
+* _CMAP_	https://clue.io/
+* _CTD_         http://ctdbase.org/
+* _CTRP_	http://portals.broadinstitute.org/ctrp/
+* _DepMap_	https://depmap.org/portal/
+* _DGIdb_	http://dgidb.org/	
+* _DrugBank_	https://www.drugbank.ca/	
+* _DrugCentral_	http://drugcentral.org/privacy	
+* _Drug Repurposing Hub_	https://clue.io/repurposing
+* _Gelinea_     https://github.com/broadinstitute/GeLiNEA
+* _GtoPdb_	https://www.guidetopharmacology.org/
+* _HGNC_        https://www.genenames.org	
+* _HMDB_	https://www.hmdb.ca/	
+* _Inxight:Drugs_	https://drugs.ncats.io/
+* _Kinomescan_  https://lincs.hms.harvard.edu/kinomescan/
+* _MSigDB_	https://www.gsea-msigdb.org/gsea/msigdb/index.jsp
+* _PharmGKB_	https://www.pharmgkb.org/ 
+* _Pharos_      https://pharos.nih.gov
+* _ProbeMiner_  https://probeminer.icr.ac.uk/#/   
+* _PubChem_ https://pubchem.ncbi.nlm.nih.gov/
+* _RxNorm_	https://www.nlm.nih.gov/research/umls/rxnorm/index.html	
 * _SIDER_	http://sideeffects.embl.de/
-* _PharmGKB_	https://www.pharmgkb.org/
+* _STITCH_	http://stitch.embl.de	
+* _STRING_	https://string-db.org/		
+	
 
 
 For additional details about ingested data source see [Catalog of MolePro knowledge sources](https://translator.broadinstitute.org/molecular_data_provider/transformers) (JSON formatted output).
@@ -57,4 +61,4 @@ For additional details about ingested data source see [Catalog of MolePro knowle
 
 # External Documentation
 
-[Additional MolePro documentation in GitGub](https://github.com/broadinstitute/molecular-data-provider)
+[Additional MolePro documentation in GitHub](https://github.com/broadinstitute/molecular-data-provider)
