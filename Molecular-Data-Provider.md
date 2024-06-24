@@ -13,7 +13,10 @@ Vlado Dancik ([@vdancik](https://github.com/vdancik))
 # Interfaces
 
 ### MolePro API
+We have made MolePro's knowledge graph available to the scientific community via API 
+hosted on an NCATS Translator server, https://molepro.transltr.io/molecular_data_provider/api
 
+as well as on a Broad Institute server:
 https://translator.broadinstitute.org/molecular_data_provider/api
 
 ### Translator Reasoner API
@@ -51,7 +54,6 @@ https://translator.broadinstitute.org/molepro/trapi/v1.5/ui/
 * _STITCH_	http://stitch.embl.de	
 * _STRING_	https://string-db.org/		
 	
-
 
 For additional details about ingested data source see [Catalog of MolePro knowledge sources](https://translator.broadinstitute.org/molecular_data_provider/transformers) (JSON formatted output).
 
