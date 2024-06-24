@@ -1,5 +1,3 @@
-# Translator Novelty Score
-
 ## Synonyms
 
 Novelty	
