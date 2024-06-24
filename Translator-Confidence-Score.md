@@ -1,5 +1,3 @@
-# Translator Confidence Score
-
 ## Synonyms
 
 g-score	
