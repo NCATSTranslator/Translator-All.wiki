@@ -1,5 +1,3 @@
-# Ordering Score 
-
 ## Synonyms 
 
 Sugeno, Sugeno Integral, f-score
