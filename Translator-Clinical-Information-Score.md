@@ -1,5 +1,3 @@
-# Translator Clinical Information Score
-
 ## Synonyms
 
 Clinical	
