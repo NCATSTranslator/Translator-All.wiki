@@ -1,4 +1,4 @@
-### Homepage Link: https://cohd.io/about.html
+**Homepage Link:** https://cohd.io/about.html
 
 ## Columbia Open Health Data (COHD)
 
