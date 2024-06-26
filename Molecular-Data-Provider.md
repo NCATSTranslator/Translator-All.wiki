@@ -21,7 +21,7 @@ https://translator.broadinstitute.org/molecular_data_provider/api
 
 ### Translator Reasoner API
 
-MolePro communicates biomedical questions and answers using the standardized Translator Reasoner API (TRAPI). Adhering to the TRAPI standard, MolePro integrates the query graph, knowledge graph, and results into a single HTTP message. The MolePro knowledge graph, formatted in TRAPI messages, is available to the scientific community through an API hosted on an NCATS Translator server. You can access it here: [MolePro TRAPI API](https://molepro-trapi.transltr.io/molepro/trapi/v1.5/ui/).
+MolePro communicates biomedical questions and answers using the standardized Translator Reasoner API (TRAPI). Adhering to the TRAPI standard, MolePro integrates the query graph, knowledge graph, and results into a single HTTP message. The MolePro knowledge graph, formatted in TRAPI messages, is available to the scientific community through an API hosted on an NCATS Translator server. You can access it here: [MolePro TRAPI API](https://molepro-trapi.transltr.io/molepro/trapi/v1.5/ui/)
 
 as well as on a Broad Institute server:
 https://translator.broadinstitute.org/molepro/trapi/v1.5/ui/
