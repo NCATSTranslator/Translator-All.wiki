@@ -33,7 +33,7 @@ We have made MolePro's knowledge graph accessible to the scientific community th
 
 ### Translator Reasoner API
 
-MolePro can communicate biomedical questions and answers using the standardized Translator Reasoner API (TRAPI). Adhering to the TRAPI standard, MolePro integrates the query graph, knowledge graph, and results into a single HTTP message. Consequently, MolePro's knowledge graph, formatted within the TRAPI message, is accessible to the scientific community through the API hosted on two servers:
+MolePro can communicate biomedical questions and answers using the standardized Translator Reasoner API (TRAPI). Adhering to the TRAPI standard, MolePro integrates the query graph, knowledge graph, and results into a single HTTP message. Consequently, MolePro's knowledge graph is accessible to the scientific community through the TRAPI hosted on two servers:
 * NCATS Translator server: https://molepro-trapi.transltr.io/molepro/trapi/v1.5/ui/
 * Broad Institute server: https://translator.broadinstitute.org/molepro/trapi/v1.5/ui/
 
