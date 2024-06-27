@@ -24,7 +24,7 @@ translator@broadinstitute.org
 Vlado Dancik ([@vdancik](https://github.com/vdancik))
 
 # Interfaces
-MolePro was designed to provide the same molecular data knowledge through two different APIs to cater to various user preferences: the MolePro API and the TRAPI.
+MolePro was designed to provide the same molecular data knowledge in a choice of two APIs to cater to various user preferences: the MolePro API and the TRAPI.
 
 ### MolePro API
 We have made MolePro's knowledge graph accessible to the scientific community through the MolePro API hosted on two servers:
