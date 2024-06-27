@@ -2,7 +2,20 @@
 
 # Description
 
-The Molecular Data Provider is known by the portmanteau, **MolePro**. We developed MolePro, a data provider of systems chemical biology knowledge, as part of the NCATS Biomedical Data Translator (“Translator”). MolePro aims to (1) integrate data sources in an unbiased way, and (2) provide a curated, unified framework for chemical entities to deepen our understanding of their effects on biological targets. MolePro exploits the broad access to powerful and diverse public chemical biology datasets, portals, and tools, to integrate information available for compounds and their protein targets, including similarity-based connections. We follow a stringent policy of avoiding expert bias that hampers innovation. Our process includes impartial data scouting, efficient architecture building, and scrupulous data provenance capturing, to create a unified framework for compounds and their targets that can suggest new compounds or new targets based on “guilt-by-association” inferences from large data corpora. We bring to the Translator project the chemical biology expertise that typically involves probe- or drug-discovery activities, flagging toxicity or other unwanted effects, and highlighting small-molecule mechanisms of action.
+The Molecular Data Provider, known as MolePro, is part of the NCATS Biomedical Data Translator project. MolePro integrates diverse chemical biology data sources and provides a curated framework for chemical entities, enhancing our understanding of their effects on biological targets.
+
+Key features of MolePro include:
+
+1. **Data Integration**: MolePro consolidates information from various public chemical biology datasets, portals, and tools to offer comprehensive insights into compounds and their protein targets. This includes similarity-based connections.
+
+2. **Unbiased Approach**: We adhere to a stringent policy to avoid expert bias, ensuring true innovation. Our process involves impartial data scouting, efficient architecture building, and meticulous data provenance capturing.
+
+3. **Unified Framework**: The result is a cohesive framework for compounds and targets, facilitating the identification of new compounds or targets through "guilt-by-association" inferences from large datasets.
+
+4. **Chemical Biology Expertise**: MolePro contributes to the Translator project with expertise with probes in drug-discovery, toxicity flagging, and small-molecule mechanism of action elucidation.
+
+MolePro harnesses powerful and diverse datasets to support research and development in chemical biology, ultimately aiming to deepen our understanding and application of chemical entities in biomedical science.
+
 
 ## Team Contact:
 
@@ -13,21 +26,18 @@ Vlado Dancik ([@vdancik](https://github.com/vdancik))
 # Interfaces
 
 ### MolePro API
-We have made MolePro's knowledge graph accessible to the scientific community via the API 
-hosted on an NCATS Translator server, [MolePro API](https://molepro.transltr.io/molecular_data_provider/api)
-
-as well as on a Broad Institute server:
-https://translator.broadinstitute.org/molecular_data_provider/api
+We have made MolePro's knowledge graph accessible to the scientific community through the MolePro API hosted on two servers:
+* NCATS Translator server: https://molepro.transltr.io/molecular_data_provider/api
+* Broad Institute server: https://translator.broadinstitute.org/molecular_data_provider/api
 
 ### Translator Reasoner API
 
-MolePro communicates biomedical questions and answers using the standardized Translator Reasoner API (TRAPI). Adhering to the TRAPI standard, MolePro integrates the query graph, knowledge graph, and results into a single HTTP message. The MolePro knowledge graph, formatted in TRAPI messages, is available to the scientific community through an API hosted on an NCATS Translator server. You can access it here: [MolePro TRAPI API](https://molepro-trapi.transltr.io/molepro/trapi/v1.5/ui/)
-
-as well as on a Broad Institute server:
-https://translator.broadinstitute.org/molepro/trapi/v1.5/ui/
+MolePro can communicate biomedical questions and answers using the standardized Translator Reasoner API (TRAPI). Adhering to the TRAPI standard, MolePro integrates the query graph, knowledge graph, and results into a single HTTP message. Consequently, the MolePro knowledge graph, formatted within the TRAPI message, is accessible to the scientific community through the API hosted on two servers:
+* NCATS Translator server: https://molepro-trapi.transltr.io/molepro/trapi/v1.5/ui/
+* Broad Institute server: https://translator.broadinstitute.org/molepro/trapi/v1.5/ui/
 
 # Knowledge Sources
-As a result of continuous data scouting and intricate data wrangling, MolePro's knowledge graph is built on information from more than two dozen knowledge sources:
+MolePro's knowledge graph is constructed through extensive data scouting and careful data wrangling, integrating information from over two dozen discovered knowledge sources, including:
 * _BiGG Models_ http://bigg.ucsd.edu/
 * _BigGIM_	http://biggim.ncats.io/api/
 * _BindingDB_	https://www.bindingdb.org/
