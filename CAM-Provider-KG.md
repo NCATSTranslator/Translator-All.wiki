@@ -1,18 +1,18 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
-# Causal Activity Model (CAM) Provider Knowledge Graph (KG)
+# Causal Activity Model (CAM) - Adverse Outcome Pathway (AOP) Knowledge Provider (KP) Service
 
 ## Brief Overview
 
 **Homepage URL:** https://robokop.renci.org/api-docs/docs/automat/cam-provider-kg
 
-**Description:** CAM Knowledge Provider (KP) is a service that provides access to causal activity models as part of Translator. Causal activity models are small knowledge graphs that model context-specific interactions between instances of entities defined in bio-ontologies.
+**Description:** CAM - AOP KP is a service that provides access to causal activity models as part of Translator. Causal activity models are small knowledge graphs that model context-specific interactions between instances of entities defined in bio-ontologies.
 
-**Example edge interpretation:** CAM KP shows that the ubiquitin-protein transferase activity of _NEDD4_ is part of a ubiquitin-dependent catabolic process that negatively regulates RNA polymerase II activity in the nucleus.
+**Example edge interpretation:** CAM - AOP KP shows that the ubiquitin-protein transferase activity of _NEDD4_ is part of a ubiquitin-dependent catabolic process that negatively regulates RNA polymerase II activity in the nucleus.
 
-**Data source:** CAM KP exposes causal activity models curated by the Gene Ontology Consortium, as well as models translated from the Reactome database.
+**Data source:** CAM - AOP KP exposes causal activity models curated by the Gene Ontology Consortium, as well as models translated from the Reactome database.
 
-**Key methodologic metrics:** CAM KP models are described in the Web Ontology Language (OWL), allowing logical consistency checking and deduction of inferred statements.
+**Key methodologic metrics:** CAM - AOP KP models are described in the Web Ontology Language (OWL), allowing logical consistency checking and deduction of inferred statements.
 
 **Regulatory requirement(s) and/or licensing restriction(s):** Service is compliant with all federal and institutional regulations.
 
@@ -28,6 +28,7 @@ Click [here](https://github.com/ExposuresProvider/cam-kp-api) to view the CAM-KP
 
 * _Technical User Guide to CAM-KP_- Anyone can query the database by posting the query here: [CAM-KP API](https://automat.transltr.io/#/) (/cam-kp/1.4/query endpoint). Click here for some [example queries](https://github.com/ExposuresProvider/cam-kp-api/wiki/Example-Queries).
 * _Modes of Access_- CAM-KP API v0.1, SmartAPI Registry
+  * [CAM-AOP Service GUI](https://exposuresprovider.github.io/cam-pipeline/)
   * [CAM-KP API](https://automat.transltr.io/#/) (/cam-kp/1.4/query)
   * [SmartAPI Registration](https://smart-api.info/registry?q=230691056df158545fd38bb73379d9c3)
 * _Issue Management_- Anyone can create new issues by clicking on "New issue" button on the [issues](https://github.com/ExposuresProvider/cam-kp-api/issues) page of this repository.
