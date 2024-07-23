@@ -1,8 +1,24 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
 ## Introduction
-
+The Annotator service is a centralized component in the Translator ecosystem. It provides rich annotation fields for any given biomedical entities. These annotations can then be consumed by multiple Translator components like ARS, UI and O&O.
+ 
 ## Usage
+
+#### Annotate single entity
+Annotator service can annotate a single entity by its CURIE ID via a GET request:
+
+```
+GET https://annotator.ci.transltr.io/NCBIGene:695
+```
+
+#### Annotate a batch of entities returned in a TRAPI response
+Annotator service can take a valid TRAPI response as the input and append the annotation fields for each node in the response:
+
+```
+POST https://annotator.ci.transltr.io/
+<TRAPI response passed as a JSON body>
+```
 
 ## Reporting an Issue
 
