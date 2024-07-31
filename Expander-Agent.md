@@ -1,5 +1,7 @@
 [**Back to Home**](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki)
 
+**Note** Expander Agent is the same as [ARAX](https://github.com/NCATSTranslator/Translator-All/wiki/ARAX)
+
 # Description
 
 Team Expander Agent: *A tool for enhancing query graphs*. ARAX exposes all graph reasoning capabilities within a domain specific language: **ARAXi**.
