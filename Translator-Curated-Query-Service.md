@@ -27,8 +27,9 @@ list"
 
 1. Supports manually-defined, SMuRF- and SME-evaluated inferred workflows to be contributed by any team or working group, or even external groups; each workflow is structured as a valid TRAPI query and serves as a CQS template
 
-2. Provides simple mechanism through which KPs can apply their expertise /resources to specify how their data are to be used for inference
+2. Provides a simple mechanism through which KPs can apply their expertise /resources to specify how their data are to be used for inference
    - This can enable a ”conservative ingest” paradigm - where KPs ingest what sources directly assert and rely on CQS services to generate desired inferences based on this more foundational knowledge
+   - For example, the CQS is supporting Biolink Model's "treats" refactoring effort such that KP (e.g., Multiomics Clinical Trials KP) can report the precise entity relationships reported by a given source (e.g., clinicaltrials.gov, biolink:in_clinical_trials_for) and the CQS can then generate a "treats" edge based on a set of rules for when such edges can be elevated to "treats" status, as defined by the KP team, with the CQS pointing to the original edge as an aux graph; in this example, the CQS predicted "treats" edge refers to `biolink:knowledge_level prediction`, `biolink:agent_type computational_model`, and the primary edge from the KP refers to `biolink:knowledge_level knowledge_assertion`, `biolink:agent_type manual_agent`, `biolink:max_research_phase clinical_trial_phase_4`
 
 2. Allows KP teams such as OpenPredict or Multiomics to avoid dealing with ARA functions such as aux graphs, ARS registration, merging, scoring, normalizing, adding literature co-occurrence
    
