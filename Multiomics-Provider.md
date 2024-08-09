@@ -8,6 +8,8 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHR-Risk-KP): Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
 
+* [EHR MLA May Treat KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHRMLA-May-Treat-KP): Provides knowledge derived from machine-learning risk models, which were developed on real-world-evidence from 20,000,000 electronic health records (EHRs) across five states. Node types include diseases, drugs and labs. Edges include predicates for risk and association.
+
 * [BigGIM Drug Response KP](https://github.com/NCATSTranslator/Translator-All/wiki/Big-GIM-II:-Drug-Response-KP): Presents associations between mutated genes and drug sensitivity (IC50) in different tumor types using the GDSC dataset (Francesco Iorio et al., Cell, 2016). It features with nodes as Gene.mut and Drug, and edges as associated with sensitivity of or associated with resistance of.
 
 * [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP): Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
@@ -27,6 +29,11 @@ BigGIM-DrugResponse KP: Guangrong Qin (gqin@isbscience.org)
 * [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHR-Risk-KP)
   * Smart API: https://biothings.ncats.io/multiomics_ehr_risk_kp
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
+
+## EHR MLA May Treat Data
+* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHRMLA-May-Treat-KP)
+  * Smart API: xxx
+  * TRAPI: xxx
 
 ## Big GIM (Gene Interaction Miner)
 All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mutation KP" will be combined to a single endpoint, same as the Big GIM II: Drug Response KP. </br>
