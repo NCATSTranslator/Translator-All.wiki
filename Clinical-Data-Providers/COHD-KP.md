@@ -57,12 +57,12 @@ Datasets from three primary cohorts are available:
 
 * Columbia Open Health Data
 
-  - Translator Reasoner API v1.0.0 and v0.9.3, registered as a [SmartAPI](http://cohd.smart-api.info/), at [http://cohd.smart-api.info](http://cohd.smart-api.info)
+  - Translator Reasoner API, registered on SmartAPI at [http://cohd.smart-api.info](http://cohd.smart-api.info)
   - Bespoke [OpenAPI](http://cohd.io/api) at [http://cohd.io/api](http://cohd.io/api)
 
 * Columbia Open Health Data for COVID-19 Research
 
-  - Translator Reasoner API v1.0.0 and v0.9.3, registered as a [SmartAPI](http://cohdcovid.smart-api.info/), at [http://cohdcovid.smart-api.info](http://cohdcovid.smart-api.info)
+  - Translator Reasoner API, registered on SmartAPI at [http://cohdcovid.smart-api.info](http://cohdcovid.smart-api.info)
   - Bespoke [OpenAPI](http://covid.cohd.io/api) at [http://covid.cohd.io/api](http://covid.cohd.io/api)
 
 **Use Cases**
