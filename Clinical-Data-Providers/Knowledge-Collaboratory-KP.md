@@ -19,7 +19,7 @@
 <!-- instructions should allow a reasonably-competent user to make a test query using a specific example, retrieve the results, then create their own query, with tips and common errors described – similar to https://github.com/NCATSTranslator/Relay/wiki/ARS-Query-Process) -->
 
 **Mode of Access**
-* Translator Reasoner API v1.0.0-beta, registered as a [SmartAPI](https://smart-api.info/ui/89054eff6ee6d91641d278d9ffdb3993)
+* Translator Reasoner API, registered as a [SmartAPI](http://knowledge-collaboratory.smart-api.info)
   * Bespoke [OpenAPI](https://api.collaboratory.semanticscience.org) at [https://api.collaboratory.semanticscience.org](https://api.collaboratory.semanticscience.org)
 
 <!-- Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg: TRAPI, biolink, Architecture Principles) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.) -->
