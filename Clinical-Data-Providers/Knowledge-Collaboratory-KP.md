@@ -2,11 +2,11 @@
 
 **Description:** The Knowledge Collaboratory KP allows users to publish and query Translator compliant claims, such as clinical drug indications and off-label drug uses, in the Nanopublications network. The Knowledge Collaboratory includes: 
 - A [Translator Reasoner API](https://api.collaboratory.semanticscience.org/) to query the published claim
-- A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublications network](http://nanopub.org/wordpress/), such as drug indications with their medical context.
+- A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublications network](https://nanopub.net/), such as drug indications with their medical context.
 - Experimental: retrieve data from the Nanopublications network as `KGX` dumps
 
 **Data sources**
-- The [Nanopublications network](http://nanopub.org/wordpress/) to store and query claims for the Knowledge Collaboratory
+- The [Nanopublications network](https://nanopub.net/) to store and query claims for the Knowledge Collaboratory
   - Currently includes data signed and published in the Nanopublications network, including:
     - Drug actions with their medical context
     - Drug-disease associations claims
@@ -25,7 +25,7 @@
 <!-- Several use cases and detailed curl commands to retrieve the results using the most current Translator standards (eg: TRAPI, biolink, Architecture Principles) (with any that are NOT using these standards marked as such) Please store these use cases in the NCATS Translator Testing Repo and provide a link to the use cases in this wiki page.) -->
 
 **Knowledge Sources Accessed**
-* The [Nanopublications network](http://nanopub.org/wordpress/) to store and query claims for the Knowledge Collaboratory
+* The [Nanopublications network](https://nanopub.net/) to store and query claims for the Knowledge Collaboratory
 * [SRI Name Resolution API](https://name-resolution-sri.renci.org/docs) to suggests relevant identifiers when a user publish a claim using the Knowledge Collaboratory web UI.
 
 **Source Code**
