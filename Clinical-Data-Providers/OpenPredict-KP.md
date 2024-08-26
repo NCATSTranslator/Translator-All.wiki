@@ -11,7 +11,8 @@ The OpenPredict API can be used to find drugs to treat a given disease and also 
 
 **Modes of Access**
 
-[The OpenPredict API](https://openpredict.semanticscience.org/) is maintained by the Clinical Data Knowledge Provider
+* [The OpenPredict API](https://openpredict.semanticscience.org/) is maintained by the Clinical Data Knowledge Provider
+* Translator Reasoner API, registered as a [SmartAPI](https://openpredict.smart-api.info/)
 
 **Use Cases**
 * [Jupyter Notebook](https://github.com/MaastrichtU-IDS/translator-openpredict/blob/master/resources/openpredict-examples.ipynb)
