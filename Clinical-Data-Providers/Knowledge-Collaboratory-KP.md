@@ -1,8 +1,8 @@
 **Original Source:** Knowledge Collaboratory KP
 
 **Description:** The Knowledge Collaboratory KP allows users to publish and query Translator compliant claims, such as clinical drug indications and off-label drug uses, in the Nanopublications network. The Knowledge Collaboratory includes: 
-- A [Translator Reasoner API](https://api.collaboratory.semanticscience.org/) `v1.4.0` to query the published claimed
-- A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublication network](http://nanopub.org/wordpress/), such as drug indications with their medical context.
+- A [Translator Reasoner API](https://api.collaboratory.semanticscience.org/) to query the published claim
+- A web UI, the [Nanobench](https://github.com/vemonet/nanobench), to publish Translator-compliant claims to the [Nanopublications network](http://nanopub.org/wordpress/), such as drug indications with their medical context.
 - Experimental: retrieve data from the Nanopublications network as `KGX` dumps
 
 **Data sources**
@@ -29,6 +29,7 @@
 * [SRI Name Resolution API](https://name-resolution-sri.renci.org/docs) to suggests relevant identifiers when a user publish a claim using the Knowledge Collaboratory web UI.
 
 **Source Code**
+* Knowledge Collaboratory: [https://github.com/MaastrichtU-IDS/knowledge-collaboratory](https://github.com/MaastrichtU-IDS/knowledge-collaboratory)
 * Knowledge Collaboratory API: [https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api](https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api)
 
 **External Documentation**
@@ -36,4 +37,4 @@
 * Documentation to contribute: https://github.com/MaastrichtU-IDS/knowledge-collaboratory-api/blob/master/CONTRIBUTING.md
 
 **Contact**
-* Vincent Emonet
+* Michel Dumontier
