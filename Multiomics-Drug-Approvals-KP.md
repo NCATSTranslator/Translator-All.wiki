@@ -3,8 +3,6 @@
 **Example**: The Multiomics Drug Approvals KP shows that [leuprolide](https://gsrs.ncats.nih.gov/ginas/app/beta/substances/37JNS02E7V) treats [prostate cancer](https://monarchinitiative.org/MONDO:0008315). This assertion is supported by 11 approved New Drug Applications, including [NDA019732](https://fda.report/NDC/0074-3642), and 7 product labels, including [LEUPROLIDE ACETATE DEPOT- leuprolide acetate kit](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1563a30b-66e0-445d-ba3e-1ccd5218133f).
 The Multiomics Drug Approvals KP also shows that [risperidone](https://gsrs.ncats.nih.gov/ginas/app/beta/substances/95270949-f3d1-440d-8635-faa62495c858) is applied to treat [ADHD](https://monarchinitiative.org/MONDO:0007743), off-label. This observation is supported by tens of thousands of case reports in FAERS.
 
-**Key methodologic metrics provided on edges**: TBD.
-
 The graph currently uses biolink:treats and biolink:applied_to_treat as predicates. Node categories include biolink:SmallMolecule, biolink:ChemicalEntity, and biolink:MolecularMixture for the interventions, and biolink:Disease and biolink:PhenotypicFeature for the conditions. 
 
 **Modes of access**: 
