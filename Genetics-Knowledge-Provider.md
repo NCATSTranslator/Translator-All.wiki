@@ -45,7 +45,8 @@ We bring to the Translator project computational genetics expertise, and using s
   * https://ctg.cncr.nl/software/magma
 * _HuGE Calculator_ - For calculating the probability a gene is associated to a disease using common and rare variants
   * https://hugeamp.org:8000/hugecalculator.html
-
+* _PIGEAN_ - A framework for gene prioritization
+  * https://www.kp4cd.org/index.php/node/1516
 
 ## Source Code
 * _GeneticsKP_ https://github.com/broadinstitute/genetics-kp-dev
