@@ -13,37 +13,26 @@ Max Wang, Abrar Mesbah, Carrie Pasfield, Gaurav Vaidya, Kenny Morton, Yaphet Keb
 
 ### NodeNormalization Service
 
-[![NodeNormalization](https://img.shields.io/github/stars/TranslatorIIPrototypes/NodeNormalization?label=NodeNormalization&style=social)]
-(https://github.com/TranslatorIIPrototypes/NodeNormalization)
+[![NodeNormalization](https://img.shields.io/github/stars/TranslatorSRI/NodeNormalization?label=NodeNormalization&style=social)]
+(https://github.com/TranslatorSRI/NodeNormalization/)
 
 Node normalization takes a CURIE, and returns, the preferred CURIE for this entity, all other known equivalent identifiers for the entity, and semantic types for the entity as defined by the [Biolink Model](https://biolink.github.io/biolink-model/)
 
 * [Node Normalizer wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Node-Normalizer)
-* Open API: https://nodenormalization-sri.renci.org/1.1/docs
-* [NodeNormalization Jupyter Notebook](https://github.com/TranslatorIIPrototypes/NodeNormalization/blob/master/documentation/NodeNormalization.ipynb) for documentation
+* Open API: https://nodenormalization-sri.renci.org/docs
+* [NodeNormalization Jupyter Notebook](https://github.com/TranslatorSRI/NodeNormalization/blob/master/documentation/NodeNormalization.ipynb) for documentation
 
-### EdgeNormalization Service
-
-[![EdgeNormalization](https://img.shields.io/github/stars/TranslatorIIPrototypes/EdgeNormalization?label=EdgeNormalization&style=social)](https://github.com/TranslatorIIPrototypes/EdgeNormalization)
-
-The [Biolink Model](https://biolink.github.io/biolink-model/) defines allowed predicates in the Translator ecosystem. Ingesting data from arbitrary sources requires mapping predicates in those sources to Translator predicates.
-
-The [Biolink Lookup Service](https://bl-lookup-sri.renci.org/apidocs/) can find predicates if they have an exact mapping in the model. The EdgeNormalization service takes this a step further, and attempts to find the best match to a Biolink predicate, even if there is not an explicit mapping.
-
-* [Edge Normalizer wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Edge-Normalizer)
-* Open API: https://edgenormalization-sri.renci.org/apidocs/
-* [EdgeNormnalization Jupyter Notebook](https://github.com/TranslatorIIPrototypes/EdgeNormalization/blob/master/documentation/EdgeNormalization.ipynb) for documentation
 
 ### NameResolution
 
 This service takes lexical strings and attempts to map them to identifiers (curies) from a vocabulary or ontology.
 The lookup is not exact, but includes partial matches.
 
-[![NameResolution](https://img.shields.io/github/stars/TranslatorIIPrototypes/NameResolution?label=NameResolution&style=social)](https://github.com/TranslatorIIPrototypes/NameResolution)
+[![NameResolution](https://img.shields.io/github/stars/TranslatorSRI/NameResolution?label=NameResolution&style=social)](https://github.com/TranslatorSRI/NameResolution)
 
 * [Name Resolution Service wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Name-Resolution-Service)
 * Open API: https://name-resolution-sri.renci.org/docs
-* [NameResolution Jupyter Notebook](https://github.com/TranslatorIIPrototypes/NameResolution/blob/master/documentation/NameResolution.ipynb) for documentation
+* [NameResolution Jupyter Notebook](https://github.com/TranslatorSRI/NameResolution/blob/master/documentation/NameResolution.ipynb) for documentation
 
 ### Biolink Model
 
