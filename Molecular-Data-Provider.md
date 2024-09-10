@@ -65,7 +65,7 @@ MolePro's knowledge graph is constructed through extensive data scouting and car
 * _Pharos_      https://pharos.nih.gov
 * _ProbeMiner_  https://probeminer.icr.ac.uk/#/   
 * _PubChem_ https://pubchem.ncbi.nlm.nih.gov/
-* _Reactome_    https://www.epa.gov/comptox-tools/distributed-structure-searchable-toxicity-dsstox-database
+* _Reactome_    https://reactome.org/
 * _RxNorm_	https://www.nlm.nih.gov/research/umls/rxnorm/index.html	
 * _SIDER_	http://sideeffects.embl.de/
 * _STITCH_	http://stitch.embl.de	
