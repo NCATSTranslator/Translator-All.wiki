@@ -28,7 +28,8 @@ Node normalization takes a CURIE, and returns, the preferred CURIE for this enti
 This service takes lexical strings and attempts to map them to identifiers (curies) from a vocabulary or ontology.
 The lookup is not exact, but includes partial matches.
 
-[![NameResolution](https://img.shields.io/github/stars/TranslatorSRI/NameResolution?label=NameResolution&style=social)](https://github.com/TranslatorSRI/NameResolution)
+[![NameResolution](https://img.shields.io/github/stars/TranslatorSRI/NameResolution?label=NameResolution&style=social)]
+(https://github.com/TranslatorSRI/NameResolution)
 
 * [Name Resolution Service wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/Name-Resolution-Service)
 * Open API: https://name-resolution-sri.renci.org/docs
