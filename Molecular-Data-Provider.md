@@ -53,6 +53,7 @@ MolePro's knowledge graph is constructed through extensive data scouting and car
 * _DrugBank_	https://www.drugbank.ca/	
 * _DrugCentral_	http://drugcentral.org/privacy	
 * _Drug Repurposing Hub_	https://clue.io/repurposing
+* _DSSTox_      https://www.epa.gov/comptox-tools/distributed-structure-searchable-toxicity-dsstox-database
 * _Gelinea_     https://github.com/broadinstitute/GeLiNEA
 * _GtoPdb_	https://www.guidetopharmacology.org/
 * _HGNC_        https://www.genenames.org	
