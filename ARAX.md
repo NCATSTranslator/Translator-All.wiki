@@ -379,6 +379,8 @@ should result in this response: (This utilizes a few different overlay commands 
 
 
 ## Knowledge Providers Accessed
+Currently, ARAX will query every SmartAPI registered, TRAPI compliant knowledge provider. These include:
+
 * [Clinical Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Clinical-Data-Provider)
 * [Exposure Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Exposure-Provider)
 * [Molecular Data Provider](https://github.com/NCATSTranslator/NCATSTranslator.github.io/wiki/Molecular-Data-Provider)
