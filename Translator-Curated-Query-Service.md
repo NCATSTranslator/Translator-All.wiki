@@ -10,7 +10,7 @@ The CQS was conceptualized by the Translator Clinical Data Committee, but initia
 
    - linking predictions to their supporting aux graphs
 
-   - attachment of provenance metadata and scores to results
+   - attachment of provenance metadata and scores to result
 
 2. Inference specifications are defined as TRAPI templates, which serve as config files for a custom reasoning service / workflow
 
@@ -19,7 +19,8 @@ list"
 
 4. Scoring of individual workflow templates can be customized
 
-   - e.g., ARAGORN’s scoring/ranking algorithm, OpenPredict’s prediction score 
+   - e.g., [ARAGORN’s scoring/ranking algorithm](https://github.com/NCATSTranslator/Translator-All/wiki/ARAGORN), [OpenPredict’s prediction score](https://github.com/NCATSTranslator/Translator-All/wiki/OpenPredict-KP) _Note that most templates currently are scored and ranked using ARAGORN's algorith_ 
+
 
    - Scoring within a result is in descending order, based on the analysis score. Scoring across results is currently based on the max analysis score, in descending order
 
