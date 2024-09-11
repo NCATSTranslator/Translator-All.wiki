@@ -4,6 +4,8 @@
 
 **Example edge:** 
 
+![image](https://github.com/user-attachments/assets/f66a78c6-92ed-4bac-a0f5-3b3d7669e1de)
+
 **Additional Links:** 
 * https://github.com/SuLab/DrugMechDB
 * https://sulab.github.io/DrugMechDB/
