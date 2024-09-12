@@ -1,6 +1,16 @@
-# Description
-Connections Hypothesis Provider (CHP) is a service built by Dartmouth College (PI – Dr. Eugene Santos) and Tufts University (Co-PI – Joseph Gormley) in collaboration with the National Center for Advancing Translational Sciences (NCATS). In its current version, CHP supports queries pertaining to tissue and gene specificity. A gene’s specificity to a tissue is determined both by its level of expression, and how specific that expression is to a particular tissue. For more detailed information on our tissue-gene specificity app see our [README](https://github.com/di2ag/gene-specificity) for that service. 
-Our long term aim is to leverage clinical data along with structured biochemical knowledge to derive a computational representation of pathway structures and molecular components to support human and machine-driven interpretation, enable pathway-based biomarker discovery, and aid in the drug development process. We represent Gene Regulatory Networks (GRNs) via a probabilistic graphical model called the Bayesian Knowledge Base (BKB). We use the BKB to interrogate the data and discover motifs of gene regulation, constrained around biochemical context. We wrap our GRN model, as well as several other state of the art GRN learning algorithms into our service, GenNIFER. For more detailed information on GenNIFER please see our [README](https://github.com/di2ag/gennifer) for that service.
+# Introduction
+Connections Hypothesis Provider (CHP) is a collaborative service developed by Dartmouth College and Tufts University, in partnership with the National Center for Advancing Translational Sciences (NCATS). CHP's mission is to utilize clinical data and structured biochemical knowledge to create computational representations of pathway structures and molecular components. This effort supports both human and machine-driven analysis, enabling pathway-based biomarker discovery and contributing to the drug development process.
+
+Currently, CHP serves as a platform for Gene Regulatory Network (GRN) discovery, allowing researchers to upload their own RNASeq data, or work with pre-existing datasets. Users can analyze, refine, and explore novel gene-to-gene regulatory relationships through our core discovery tool, GenNIFER, a web-based portal featuring state-of-the-art GRN inferencing algorithms. Additionally, the platform integrates with the Translator ecosystem, allowing users to contextualize their findings using existing knowledge sources.
+
+Through its integration with the [Knowledge Collaboratory](https://github.com/MaastrichtU-IDS/knowledge-collaboratory) team, GenNIFER also enables researchers to publish their findings back into the Translator ecosystem, facilitating further collaboration and discovery.
+
+Our team's specific tooling along with their respective repositories can be found here:
+* [CHP API](https://github.com/di2ag/chp_api/tree/production): our central API service for interacting with CHP knowledge.
+* [GenNIFER](https://github.com/di2ag/gennifer): our tool for GRN discovery.
+* [Tissue-Gene Specificity Tool](https://github.com/di2ag/gene-specificity): our tool for assessing a gene’s expression specificity to a tissue.
+
+For more information about our services or instructions on how to interact with our knowledge, please visit our [SmartAPI](http://smart-api.info/registry?q=412af63e15b73e5a30778aac84ce313f) page or refer to the [CHP API](https://github.com/di2ag/chp_api/tree/production) repository.
 
 
 ## Team Members:
@@ -16,37 +26,22 @@ Dan Corkill – AI Research Scientist (Tufts)
 
 Keumjoo Kim – Researcher (Dartmouth)
 
-Chase Yakaboski – Graduate Assistant (Dartmouth)
-
 Gregory Hyde – Graduate Assistant (Dartmouth)
 
 Anthony Ragazzi - Graduate Assistant (Dartmouth)
 
-
-# Interfacing
-All results from our services are precomputed and exposed in a [Translator Reasoner API (TRAPI)](https://github.com/NCATSTranslator/ReasonerAPI) compliant format. For details on how to use our service see our [Smart-API](http://smart-api.info/registry?q=23f770568b92b7a82063989b3ddd9706) page or reference the documentation for each of our individual services:
-
-Tissue – Gene Specificity: https://github.com/di2ag/gene-specificity
-
-GenNIFER: https://github.com/di2ag/gennifer
-
-GenNIFER also has an external interface for interrogating transcriptomic data via our BKB Learning algorithm: https://chp.thayer.dartmouth.edu/ui
-
-
-# Team Contact:
+# Team Contacts:
 Dr. Eugene Santos (PI): Eugene.Santos.Jr@dartmouth.edu
 
 Joseph Gormley (Co-PI): jgormley@tuftsmedicalcenter.org
 
-# Smart API
-http://smart-api.info/registry?q=23f770568b92b7a82063989b3ddd9706
 
-# Translator Reasoner API
-1.4.0
+# TRAPI and Biolink
+Trapi = 1.5.0
+
+Biolink = 4.2.0
 
 # Data Sources
 Genotype-Tissue Expression (GTEx) project: https://www.gtexportal.org/home/
 
 Genomic Data Commons (GDC): https://portal.gdc.cancer.gov/
-
-Reactome: https://reactome.org/
