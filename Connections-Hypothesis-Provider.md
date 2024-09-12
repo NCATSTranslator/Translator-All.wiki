@@ -14,7 +14,7 @@ For more information about our services or instructions on how to interact with 
 
 
 ## Team Members:
-Eugene Santos Jr - PI (Dartmouth
+Eugene Santos Jr - PI (Dartmouth)
 
 Joseph Gormley – Co PI (Tufts)
 
