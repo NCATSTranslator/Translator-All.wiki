@@ -137,6 +137,7 @@ Output: a list of scored answers
 5. Merge le1_3_1 and lp2_4_1, and return it as lp_5.
 6. lp_5 is processed to score the unique answers depending on the MVP it is dealing with. The scores of the edges are added up when they have the same answer, and the sum of these scores will be the score of an answer. A new list with scored unique answers la_6 is returned, and the contributing edges are stored as supporting edges.
 
+```
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 In the cases of mvp1 or mvp2-gene with the input D, for example, there are edges
              Chemical A ...-->... D has score 5
@@ -154,5 +155,6 @@ In the case of mvp2-chem with the input C, for example, there are edges
              C ...-->... Gene B has score 12
 The unique answer Gene A  would have a score of 10 = 5+2+3 and the unique answer Gene B would have a score of 13 = 1+12.
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+```
 
 7. Sort la_6 by score, producing the list la_7. Assign a normalized rank from 0 to 1 to la_7, producing la_7_1 and return la_7_1.
