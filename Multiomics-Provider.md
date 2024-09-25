@@ -14,7 +14,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * [Wellness KP](https://github.com/NCATSTranslator/Translator-All/wiki/Wellness-KP): Presents significant statistical correlations between blood analytes as measured in a cohort of largely healthy individuals.
 
-* [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme): ClinicalTrials.gov: Presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
+* [Clinical Trials KP](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Trials-KP): ClinicalTrials.gov: Presents conditions/diseases and interventions (including drugs) that were tested as part of a clinical trial registered in ClinicalTrials.gov.
 
 * [Drug Approvals KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Drug-Approvals-KP): Presents assertions about regulatory approvals of drug interventions for treating diseases, and observations of off-label use of drug interventions.
 
@@ -53,7 +53,7 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/02af7d098ab304e80d6f4806c3527027/query
 
 ## Clinical Trials
-* [Clinical Trials KP](https://github.com/GitHubbit/Multiomics_ClinicalTrials_KP#readme)
+* [Clinical Trials KP](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Trials-KP)
   * Smart API: https://biothings.ncats.io/multiomics_clinicaltrials_kp
   * TRAPI: https://bte.transltr.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
 
