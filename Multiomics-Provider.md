@@ -54,13 +54,13 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
 
 ## Clinical Trials
 * [Clinical Trials KP](https://github.com/NCATSTranslator/Translator-All/wiki/Clinical-Trials-KP)
-  * Smart API: https://biothings.ncats.io/multiomics_clinicaltrials_kp
-  * TRAPI: https://bte.transltr.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
+  * Smart API: https://smart-api.info/registry?q=e51073371d7049b9643e1edbdd61bcbd
+  * TRAPI: https://multiomics.rtx.ai:9990/ctkp
 
 ## Drug Approvals
 * [Drug Approvals KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Drug-Approvals-KP)
-  * Smart API: https://biothings.ncats.io/multiomics_drug_approvals_kp (pending)
-  * TRAPI: https://api.bte.ncats.io/v1/smartapi/ ... (TBD)
+  * Smart API: https://smart-api.info/ui/edc04feaf16c12424737988ce2e90d60
+  * TRAPI: https://multiomics.rtx.ai:9990/dakp
 
 ## Legacy APIs - not for use with TRAPI, but available for other KP teams
 * Big GIM I function interaction data for all pairs of genes.  Data from four different sources: 1) tissue-specific gene expression correlations from healthy tissue samples (GTEx), 2) tissue-specific gene expression correlations from cancer samples (TCGA), 3) tissue-specific probabilities of function interaction (GIANT), and 4) direct interactions (BioGRID).
