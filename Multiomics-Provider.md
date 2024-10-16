@@ -18,6 +18,8 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 * [Drug Approvals KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Drug-Approvals-KP): Presents assertions about regulatory approvals of drug interventions for treating diseases, and observations of off-label use of drug interventions.
 
+* [Microbiome KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Microbiome-KP): Presents relationships bridging various microbiome taxa and microbial pathways with host health.
+
 ## Team Contacts:
 Overall: Gwênlyn Glusman (gglusman@isbscience.org)  
 EHR Risk KP: Jennifer Hadlock (jhadlock@isbscience.org)  
@@ -61,6 +63,11 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
 * [Drug Approvals KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Drug-Approvals-KP)
   * Smart API: https://smart-api.info/ui/edc04feaf16c12424737988ce2e90d60
   * TRAPI: https://multiomics.rtx.ai:9990/dakp
+
+## Microbiome Approvals
+* [Microbiome KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Microbiome-KP)
+  * Smart API: https://smart-api.info/ui/a8be4ea3fe8fa80a952ead0b3c5e4bc1
+  * TRAPI: https://multiomics.ci.transltr.io/mbkp
 
 ## Legacy APIs - not for use with TRAPI, but available for other KP teams
 * Big GIM I function interaction data for all pairs of genes.  Data from four different sources: 1) tissue-specific gene expression correlations from healthy tissue samples (GTEx), 2) tissue-specific gene expression correlations from cancer samples (TCGA), 3) tissue-specific probabilities of function interaction (GIANT), and 4) direct interactions (BioGRID).
