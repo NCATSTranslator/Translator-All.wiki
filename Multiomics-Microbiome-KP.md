@@ -10,5 +10,5 @@ The graph currently uses predicates: biolink:associated_with, biolink:correlated
 - TRAPI: https://multiomics.rtx.ai:9990/ctkp
 - SmartAPI: https://smart-api.info/ui/a8be4ea3fe8fa80a952ead0b3c5e4bc1
 
-**Data Sources Used** - 
+**Data Sources Used**:
 * Supplemental tables from microbiome-related papers
