@@ -64,7 +64,7 @@ All "Big GIM I", "Big GIM II: Drug Response KP"  and "Big GIM II: Tumor gene mut
   * Smart API: https://smart-api.info/ui/edc04feaf16c12424737988ce2e90d60
   * TRAPI: https://multiomics.rtx.ai:9990/dakp
 
-## Microbiome Approvals
+## Microbiome
 * [Microbiome KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-Microbiome-KP)
   * Smart API: https://smart-api.info/ui/a8be4ea3fe8fa80a952ead0b3c5e4bc1
   * TRAPI: https://multiomics.ci.transltr.io/mbkp
