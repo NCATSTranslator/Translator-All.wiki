@@ -22,7 +22,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 
 ## Team Contacts:
 Overall: Gwênlyn Glusman (gglusman@isbscience.org)  
-EHR Risk KP: Jennifer Hadlock (jhadlock@isbscience.org)  
+EHR Risk KP and EHR MLA KPs: Jennifer Hadlock (jhadlock@isbscience.org)  
 BigGIM-DrugResponse KP: Guangrong Qin (gqin@isbscience.org)
 
 # Interfaces
@@ -33,7 +33,7 @@ BigGIM-DrugResponse KP: Guangrong Qin (gqin@isbscience.org)
   * TRAPI: https://api.bte.ncats.io/v1/smartapi/d86a24f6027ffe778f84ba10a7a1861a/query
 
 ## EHR MLA May Treat Data
-* [Clinical EHR Risk KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHRMLA-May-Treat-KP)
+* [EHR MLA May Treat KP](https://github.com/NCATSTranslator/Translator-All/wiki/Multiomics-EHRMLA-May-Treat-KP)
   * Smart API: http://smart-api.info/registry?q=eb4e66886fe5c178ae41977cea2c6307
   * TRAPI: https://trapi-openapi.apps.renci.org/trapi/infores%3Aautomat-ehr-may-treat-kp/1.5.0
 
