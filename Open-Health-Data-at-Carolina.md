@@ -18,6 +18,7 @@ The counts for each concept include the patients from all descendant concepts. F
 - Observed-expected frequency ratio (99% confidence interval) - `biolink:ObservedExpectedFrequencyAnalysisResult`  
 - Odds ratio and log odds ratio (95% confidence interval)
 - Total sample size
+- Scores: The score is essentially based off the values for the attribute with 'attribute_type_id': 'biolink:ln_ratio_confidence_interval' . This attribute has a list of 2 numbers as its value (lower and upper bounds of the confidence interval), and for the COHD API, we use the lower bound if the values are positive, but the upper bound if the values are negative (the bound of the CI closer to 0). For example, if the values are [5.861265273152199, 8.386993917460455], then the score would be 5.861265273152199.
 
 **Regulatory requirement(s) and/or licensing restriction(s):** Service is compliant with all federal and institutional regulations.
 
