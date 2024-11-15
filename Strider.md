@@ -13,6 +13,7 @@ Clients should POST a TRAPI Request to the /query or /asyncquery Strider endpoin
 ### Knowledge providers accessed:
 [KPs](https://strider.renci.org/kps)
 
-**URLs:**
-Source Code: [GitHub](https://github.com/ranking-agent/strider)
+### URLs:
+Source Code: [GitHub](https://github.com/ranking-agent/strider)\
 External Documentation: [Swagger UI](https://strider.renci.org/docs)
+
