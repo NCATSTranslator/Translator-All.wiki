@@ -10,8 +10,7 @@
 
 Clients should POST a TRAPI Request to the /query or /asyncquery Strider endpoints. When a query graph is provided, Strider will consult KPs to fill in the knowledge graph and construct (complete) results. It will return a TRAPI Response.
 
-### Knowledge providers accessed
-
+### Knowledge providers accessed:
 [KPs](https://strider.renci.org/kps)
 
 **URLs:**
