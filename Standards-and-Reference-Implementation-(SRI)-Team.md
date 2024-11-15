@@ -86,3 +86,6 @@ Suppose you have constructed a biolink-compliant knowledge graph, and want to de
 Monarch Initiative provides a reference knowledge graph that transforms human and non-human data sources to a Biolink Model compliant knowledge graph.  
 
 * [SRI Reference Knowledge Graph wiki page](https://github.com/NCATSTranslator/Translator-All/wiki/SRI-Reference-Knowledge-Graph)
+
+### Answer Appraiser
+* [Answer Appraiser](https://github.com/TranslatorSRI/answer-appraiser) is a micro-service that attaches a Confidence, Clinical Information, and Novelty score to each result of a given TRAPI message.
