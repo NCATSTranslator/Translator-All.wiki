@@ -1,6 +1,6 @@
 **Homepage Link:** http://www.geneontology.org/
 
-**Description**: The Gene Ontology (GO) knowledgebase is the world’s largest source of information on the functions of genes. This knowledge is both human-readable and machine-readable, and is a foundation for computational analysis of large-scale molecular biology and genetics experiments in biomedical research.
+**Description**: The Gene Ontology (GO) knowledgebase provides extensive information on the functions of genes in both human-readable and machine-readable formats. GO is broadly considered foundational for computational analysis of large-scale experimental data on molecular biology and genetics.
 
 An example GO annotation is:
 
