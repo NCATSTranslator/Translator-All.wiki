@@ -1,6 +1,6 @@
 **Homepage Link:** http://www.ncbi.nlm.nih.gov/taxonomy
 
-**Description:** The Taxonomy Database is a curated classification and nomenclature for all of the organisms in the public sequence databases. This currently represents about 10% of the described species of life on the planet.
+**Description:** The National Center for Biotechnology Information (NCBI)'s Taxonomy Database a curated classification system and nomenclature for the phylogenetic lineages of more than 160,000 organisms that have molecular data in NCBI's databases.
 
 **Example edge:**
 
