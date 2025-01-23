@@ -1,6 +1,6 @@
 **Homepage Link:** https://github.com/SuLab/DrugMechDB
 
-**Description:** Most drug mechanisms are described simply as a protein target, or sometimes a pathway, that then treats the disease. However, there are usually more steps across a biological knowledge graph required to traverse from the target through its mechanism to the reduction of a disease. This database attempts to catalog a subset of known drug-disease indications as a path through a network of biomedical entities.
+**Description:** The Drug Mechanism Database (DrugMechDB) focuses on filling in the biological gap between the protein targets of drugs and the diseases that they treat. To achieve this, the database exposes the biological entities and steps to traverse across a biological knowledge graph from a protein target to a disease. DrugMechDB serves as a catalog for a subset of known drug-disease indications with an established path through a network of biomedical entities.
 
 **Example edge:** 
 
