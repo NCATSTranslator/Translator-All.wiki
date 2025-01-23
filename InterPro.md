@@ -1,5 +1,5 @@
 **Homepage Link:** http://www.ebi.ac.uk/interpro/
 
-**Description:** Classification of protein families - InterPro provides functional analysis of proteins by classifying them into families and predicting domains and important sites. To classify proteins in this way, InterPro uses predictive models, known as signatures, provided by several different databases (referred to as member databases) that make up the InterPro consortium. We combine protein signatures from these member databases into a single searchable resource, capitalizing on their individual strengths to produce a powerful integrated database and diagnostic tool.
+**Description:** The InterPro database exposes data derived from functional analysis of proteins, classified into protein families and predicted funcitonal domains. The InterPro Consortium uses predictive models, known as signatures, contributed by member databases to derive the data. The InterPro database integrates the protein signatures from these member databases into a single searchable integrated resource.
 
 **Example edge:**
