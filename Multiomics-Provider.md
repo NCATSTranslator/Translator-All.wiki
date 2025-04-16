@@ -23,7 +23,7 @@ The Multiomics Provider Team provides multiple KPs. We extract knowledge graphs 
 ## Team Contacts:
 Overall: Gwênlyn Glusman (gglusman@isbscience.org)  
 Clinical Connections KP: Jennifer Hadlock (jhadlock@isbscience.org)  
-BigGIM-DrugResponse KP: Guangrong Qin (gqin@isbscience.org)
+BigGIM-DrugResponse KP: Guangrong Qin (gqin@isbscience.org)  
 Pharmacogenomics KP: Guangrong Qin (gqin@isbscience.org)
 
 # Interfaces
