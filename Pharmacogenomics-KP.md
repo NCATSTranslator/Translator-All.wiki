@@ -9,9 +9,6 @@ The categories of nodes include: Genes, Drugs (SmallMolecules), Diseases; and th
 
 ### The Pharmacogenomics KGs includes the following components:
 
-* BigGIM II - Drug response (mutation-based):
-
-
 * Pharmacogenomics KG - XXX:
 
 
