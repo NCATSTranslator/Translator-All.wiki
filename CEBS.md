@@ -2,7 +2,7 @@
 
 **Description:** CEBS (Chemical Effects in Biological Systems) is a public, web-accessible, manually curated and accessioned repository of individual study data and summarized study data from the National Toxicology Program (NTP) testing program and other toxicology programs and research teams, including studies on carcinogenicity, short-term toxicity, and genetic toxicity.
 
-**Example edge (interpretation):** CEBS shows that perfluorooctanoic acid (PFOA) administration to male rats caused an increased likelhood of hepatocellular carcinoma in the liver with clear evidence supported by publication TR-598, https://ntp.niehs.nih.gov/go/tr598abs. 
+**Example edge (interpretation):** CEBS shows that perfluorooctanoic acid (PFOA) administration to male rats caused an increased likelihood of hepatocellular carcinoma in the liver with clear evidence supported by publication TR-598, https://ntp.niehs.nih.gov/go/tr598abs. 
 
 **Data source(s):** CEBS exposes highly curated toxicological assertions derived from expert consensus review of in vivo, ex vivo, in vitro, and in silico testing.
 
