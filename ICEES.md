@@ -2,9 +2,9 @@
 
 ## Integrated Clinical and Environmental Exposures Service (ICEES)
 
-## Brief Overview
+## Brief Overview of ICEES Knowledge Graph (KG)
 
-**Description:** ICEES Knowledge Graph (KG) is an open service that exposes clinical data (i.e., electronic health records, clinical study data) that have been integrated at the patient level with public exposures data (e.g., airborne pollutants, major roadways/highways, concentrated animal feeding operations, landfills), with pairwise positive and negative correlations between feature variables reported on edges.
+**Description:** ICEES KG is an open service that exposes clinical data (i.e., electronic health records, clinical study data) that have been integrated at the patient level with public exposures data (e.g., airborne pollutants, major roadways/highways, concentrated animal feeding operations, landfills), with pairwise positive and negative correlations between feature variables reported on edges.
 
 **Example edge (interpretation):** ICEES KG shows that cystic fibrosis is correlated with average daily exposure to PM2.5, with a Chi Square statistic of 19.55 and a P value of 0.0006 (N = 1296) in a cohort of patients from UNC Health in year 2010. 
 
@@ -14,7 +14,7 @@
 
 **Regulatory requirement(s) and/or licensing restriction(s):** Service is compliant with all federal and institutional regulations.
 
-## Detailed Description
+## Detailed Description of ICEES
 
 ICEES provides a regulatory-compliant, open framework and approach for exposing and exploring sensitive patient data (e.g., electronic health records, clinical research data, survey data) that have been integrated with a variety of public environmental exposures data (e.g., airborne pollutants, major roadways/highways, landfills, concentrated animal farming operations, socio-environmental indicators). The design of ICEES is use-case driven, which means that different ICEES endpoints provision data on different cohorts and data elements, albeit with overlap in certain cases.
 
