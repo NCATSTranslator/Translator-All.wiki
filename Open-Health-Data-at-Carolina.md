@@ -6,8 +6,6 @@ Open Health Data @ Carolina provides access to counts and frequencies (i.e., EHR
 
 The counts for each concept include the patients from all descendant concepts. For example, the count for ibuprofen (ID 1177480) includes patients with Ibuprofen 600 MG Oral Tablet (ID 19019073 patients), Ibuprofen 400 MG Oral Tablet (ID 19019072), Ibuprofen 20 MG/ML Oral Suspension (ID 19019050), etc. Clinical concepts (e.g., conditions, procedures, drugs) are coded by their standard concept ID in the [OMOP Common Data Model](https://github.com/OHDSI/CommonDataModel/wiki). 
 
-**Example edge (interpretation):** to be added
-
 **Data source(s):** Open Health Data @ Carolina exposes data from UNC Health's OMOP database on a five-year cohort (~6M patients over years 2018 through 2022) of all UNC Health patients, including their inpatient and outpatient visit data.
 
 **Key methodologic metrics:** Open Health Data @ Carolina provides the following key metrics and their statistical measures of association captured inside of `biolink:StudyResult` structures:
